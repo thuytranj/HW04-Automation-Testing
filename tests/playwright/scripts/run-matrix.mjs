@@ -6,6 +6,7 @@ import { join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import project from '../data/project.json' with { type: 'json' };
 import { interruptProcesses, startIsolatedSut, startProcess, stopProcesses } from './isolated-sut.mjs';
+import { checkBrowsers, checkLoopback } from './preflight.mjs';
 import { captureRuntime, captureSource } from './run-provenance.mjs';
 
 const workspace = resolve(import.meta.dirname, '..');
@@ -62,36 +63,82 @@ async function requireFunctionalSpecs() {
   }
 }
 
+async function createFirefoxAppData(browser, output) {
+  if (browser !== 'firefox' || process.platform !== 'darwin') return undefined;
+  const directory = join(output, 'firefox-app-data');
+  await mkdir(directory, { mode: 0o700 });
+  return directory;
+}
+
+async function preflightBrowsers(runDir) {
+  process.env.PLAYWRIGHT_BROWSERS_PATH = browserEnv.PLAYWRIGHT_BROWSERS_PATH;
+  const engines = await import('@playwright/test');
+  return checkBrowsers(selectedBrowsers, async browser => {
+    shutdown.signal.throwIfAborted();
+    const directory = join(runDir, 'preflight', browser);
+    await mkdir(directory, { recursive: true });
+    const appData = await createFirefoxAppData(browser, directory);
+    try {
+      const handle = await engines[browser].launch({
+        timeout: 15_000,
+        env: appData ? { ...browserEnv, CFFIXED_USER_HOME: appData } : browserEnv,
+      });
+      try {
+        return handle.version();
+      } finally {
+        await handle.close();
+      }
+    } catch (error) {
+      const log = join(directory, 'launch.log');
+      await writeFile(log, `${error.message}\n`);
+      throw new Error(`${error.message.split('\n')[0]} See ${relative(repo, log)}.`, { cause: error });
+    }
+  });
+}
+
 async function runMatrix() {
   const startedAt = new Date().toISOString();
   const runId = `${startedAt.replace(/[:.]/g, '-')}-${randomUUID().slice(0, 8)}`;
   const runDir = join(artifacts, 'runs', runId);
   const sutDir = join(artifacts, 'sut', runId);
-  const manifest = { schemaVersion: 2, runId, mode, startedAt, planned: matrix, results: [] };
+  const manifest = { schemaVersion: 2, runId, mode, startedAt, planned: matrix, results: [], blocked: [] };
   const manifestPath = join(runDir, 'run.json');
 
   await mkdir(join(artifacts, 'runs'), { recursive: true });
   await mkdir(join(artifacts, 'sut'), { recursive: true });
   await mkdir(runDir);
-  await mkdir(sutDir);
   console.log(`Run ${runId} (${mode}): ${matrix.length} combinations · ${relative(repo, manifestPath)}`);
 
+  let checkpoint = 'source';
   try {
     manifest.source = await captureSource(repo);
     manifest.sourceRevision = manifest.source.revision;
+    checkpoint = 'runtime';
     const require = createRequire(import.meta.url);
     manifest.runtime = captureRuntime(require('@playwright/test/package.json').version);
+    checkpoint = 'loopback';
+    await checkLoopback();
+    checkpoint = 'browser';
+    manifest.browsers = await preflightBrowsers(runDir);
+    const runnable = matrix.filter(({ browser }) => manifest.browsers[browser].status === 'ready');
+    for (const pair of matrix.filter(({ browser }) => manifest.browsers[browser].status === 'blocked')) {
+      manifest.blocked.push({ ...pair, checkpoint, reason: manifest.browsers[pair.browser].error });
+    }
+    if (!runnable.length) throw new Error('No selected browser passed preflight. See run.json and the browser launch logs.');
+
+    checkpoint = 'sut';
+    await mkdir(sutDir);
     manifest.sut = await startIsolatedSut({
       repo, sutDir, inputs: manifest.source.inputs, signal: shutdown.signal,
       backendPreload: join(import.meta.dirname, 'backend-loopback.cjs'),
     });
-    for (const { feature, browser } of matrix) {
+
+    checkpoint = 'runner';
+    for (const { feature, browser } of runnable) {
       shutdown.signal.throwIfAborted();
       const output = join(runDir, feature, browser);
       await mkdir(output, { recursive: true });
-      // Keep macOS Firefox out of the user's protected Firefox app-data directory.
-      const firefoxAppData = browser === 'firefox' && process.platform === 'darwin' ? join(output, 'firefox-app-data') : undefined;
-      if (firefoxAppData) await mkdir(firefoxAppData, { mode: 0o700 });
+      const firefoxAppData = await createFirefoxAppData(browser, output);
       const combinationStart = new Date().toISOString();
       const result = await startProcess(process.execPath, [cli, 'test', '--project', browser], {
         cwd: workspace,
@@ -111,22 +158,33 @@ async function runMatrix() {
         },
       }).done;
       const report = join(output, 'html', 'index.html');
-      manifest.results.push({
+      const unit = {
         feature, browser, startedAt: combinationStart, finishedAt: new Date().toISOString(),
         exitCode: result.exitCode,
+        ...(result.signal && { signal: result.signal }),
+        ...(result.error && { processError: result.error.message }),
         ...(existsSync(report) && { html: relative(repo, report) }),
-      });
+      };
+      manifest.results.push(unit);
     }
+    checkpoint = 'source-verification';
     const finalSource = await captureSource(repo);
     if (manifest.sourceRevision !== finalSource.revision ||
         JSON.stringify(manifest.source.inputs) !== JSON.stringify(finalSource.inputs)) {
       throw new Error('Runner or SUT inputs changed during the run. Use a stable checkout for reproducible evidence.');
     }
-    process.exitCode = manifest.results.some(result => result.exitCode || !result.html) ? 1 : 0;
+    process.exitCode = manifest.blocked.length > 0 || manifest.results.some(result => result.exitCode !== 0 || !result.html) ? 1 : 0;
   } catch (error) {
     manifest.error = error.message;
+    const handled = new Set([...manifest.results, ...manifest.blocked].map(({ feature, browser }) => `${feature}/${browser}`));
+    for (const pair of matrix) {
+      if (!handled.has(`${pair.feature}/${pair.browser}`)) manifest.blocked.push({ ...pair, checkpoint, reason: error.message });
+    }
     throw error;
   } finally {
+    for (const { feature, browser, checkpoint: stage, reason } of manifest.blocked) {
+      console.error(`Blocked ${feature}/${browser} (${stage}): ${reason}`);
+    }
     manifest.finishedAt = new Date().toISOString();
     await writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
   }

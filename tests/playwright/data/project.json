@@ -3,8 +3,8 @@
   "locale": "vi-VN",
   "browsers": ["chromium", "firefox", "webkit"],
   "features": {
-    "FR-03": { "surface": "web", "smokePath": "/login" },
-    "FR-07": { "surface": "web", "smokePath": "/cart" },
-    "FR-15": { "surface": "admin", "smokePath": "/" }
+    "FR-03": { "surface": "web", "smokePath": "/login", "smokeRole": "link", "smokeName": "Quên mật khẩu?" },
+    "FR-07": { "surface": "web", "smokePath": "/cart", "smokeRole": "heading", "smokeName": "Giỏ hàng của bạn đang trống" },
+    "FR-15": { "surface": "admin", "smokePath": "/", "smokeRole": "heading", "smokeName": "Admin Login" }
   }
 }

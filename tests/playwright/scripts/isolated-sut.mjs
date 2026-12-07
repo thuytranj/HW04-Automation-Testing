@@ -5,10 +5,11 @@ import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import { dirname, join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
+import { stripVTControlCharacters } from 'node:util';
+import { loopback, probeTarget, readinessChecks } from './preflight.mjs';
 import { sha256, sutApps } from './run-provenance.mjs';
 
 const running = new Set();
-const host = '127.0.0.1';
 
 export function startProcess(command, args, { cwd, env = process.env, logPath } = {}) {
   const log = logPath ? openSync(logPath, 'a') : undefined;
@@ -57,32 +58,40 @@ export async function stopProcesses() {
   await finished;
 }
 
-async function localPorts() {
-  const sockets = Array.from({ length: 3 }, () => createServer());
+async function frontendPorts() {
+  const sockets = Array.from({ length: 2 }, () => createServer());
   try {
-    await Promise.all(sockets.map(socket => once(socket.listen(0, host), 'listening')));
+    await Promise.all(sockets.map(socket => once(socket.listen(0, loopback), 'listening')));
     return sockets.map(socket => socket.address().port);
   } finally {
     await Promise.all(sockets.map(socket => new Promise(resolve => socket.close(resolve))));
   }
 }
 
-async function waitForService(task, url, signal, check = async () => true) {
+async function waitForService(task, description, signal, check) {
   const deadline = Date.now() + 45_000;
+  let reason;
   while (Date.now() < deadline) {
     signal.throwIfAborted();
     if (!running.has(task)) {
-      throw new Error(`SUT process stopped before ${url} was ready. See ${task.logPath}.`);
+      throw new Error(`SUT process stopped before ${description}. See ${task.logPath}.`);
     }
     try {
-      const response = await fetch(url, { signal: AbortSignal.any([signal, AbortSignal.timeout(1_000)]) });
-      if (response.ok && await check(response)) return;
-    } catch {
-      // The process may have started before its socket or SQLite seed was ready.
+      const ready = await check(AbortSignal.any([signal, AbortSignal.timeout(1_000)]));
+      if (ready) return ready;
+    } catch (error) {
+      reason = error.message;
     }
     await delay(250, undefined, { signal });
   }
-  throw new Error(`SUT readiness timed out at ${url}. See ${task.logPath}.`);
+  throw new Error(`SUT readiness timed out waiting for ${description}${reason ? ` (${reason})` : ''}. See ${task.logPath}.`);
+}
+
+async function waitForOrigin(task, label, signal, originPattern) {
+  return waitForService(task, `${label} to bind`, signal, async () => {
+    const log = stripVTControlCharacters(await readFile(task.logPath, 'utf8'));
+    return originPattern.exec(log)?.[1];
+  });
 }
 
 export async function startIsolatedSut({ repo, sutDir, inputs, signal, backendPreload }) {
@@ -106,31 +115,37 @@ export async function startIsolatedSut({ repo, sutDir, inputs, signal, backendPr
   }
 
   signal.throwIfAborted();
-  const [backendPort, webPort, adminPort] = await localPorts();
-  const { api, web, admin } = {
-    api: `http://${host}:${backendPort}/api`,
-    web: `http://${host}:${webPort}`,
-    admin: `http://${host}:${adminPort}`,
-  };
+  const [webPort, adminPort] = await frontendPorts();
   const backend = startProcess(process.execPath, ['--require', backendPreload, 'server.js'], {
     cwd: join(sutDir, 'backend'),
-    env: { ...process.env, HW04_BACKEND_PORT: String(backendPort) },
     logPath: join(logs, 'backend.log'),
   });
-  await waitForService(backend, `${api}/categories`, signal, async response => {
-    const rows = await response.json();
-    return Array.isArray(rows) && rows.length > 0;
-  });
+  const backendOrigin = await waitForOrigin(backend, 'copied backend', signal, /^HW04 bound (http:\/\/127\.0\.0\.1:\d+)$/m);
+  const api = `${backendOrigin}/api`;
 
   const frontendEnv = { ...process.env, VITE_API_URL: api };
-  for (const [name, port, url] of [['frontend-web', webPort, web], ['frontend-admin', adminPort, admin]]) {
-    const task = startProcess(process.execPath, ['node_modules/vite/bin/vite.js', '--host', host, '--port', String(port), '--strictPort'], {
+  async function startFrontend(name, port) {
+    const task = startProcess(process.execPath, ['node_modules/vite/bin/vite.js', '--host', loopback, '--port', String(port), '--strictPort'], {
       cwd: join(sutDir, name), env: frontendEnv, logPath: join(logs, `${name}.log`),
     });
-    await waitForService(task, url, signal);
+    const origin = await waitForOrigin(task, name, signal, /Local:\s+(http:\/\/127\.0\.0\.1:\d+)/);
+    if (origin !== `http://${loopback}:${port}`) throw new Error(`Unexpected ${name} origin: ${origin}`);
+    return { origin, task };
+  }
+  const web = await startFrontend('frontend-web', webPort);
+  const admin = await startFrontend('frontend-admin', adminPort);
+  const origins = { api, web: web.origin, admin: admin.origin };
+  const checks = readinessChecks(origins);
+  const services = new Map([[backendOrigin, backend], [web.origin, web.task], [admin.origin, admin.task]]);
+  for (const check of checks) {
+    const task = services.get(new URL(check.url).origin);
+    await waitForService(task, check.url, signal, async timeout => {
+      await probeTarget(check, fetch, timeout);
+      return true;
+    });
   }
 
   const sqlite = join(sutDir, 'backend', 'database.sqlite');
   if (!(await stat(sqlite)).isFile()) throw new Error(`The isolated SQLite database was not created at ${sqlite}.`);
-  return { api, web, admin, sqlite };
+  return { ...origins, sqlite, readiness: checks.map(check => check.url) };
 }
