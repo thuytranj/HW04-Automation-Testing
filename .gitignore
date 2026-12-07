@@ -1,1 +1,6 @@
 .DS_Store
+
+# HW04 local evidence and dependencies
+/.hw04-private/
+/artifacts/hw04/
+/tests/playwright/node_modules/
