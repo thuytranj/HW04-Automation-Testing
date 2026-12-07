@@ -7,13 +7,13 @@ import { parseArgs } from 'node:util';
 import project from '../data/project.json' with { type: 'json' };
 import { interruptProcesses, startIsolatedSut, startProcess, stopProcesses } from './isolated-sut.mjs';
 import { checkBrowsers, checkLoopback } from './preflight.mjs';
-import { captureRuntime, captureSource } from './run-provenance.mjs';
+import { captureRuntime, captureSource, controlledReportEnv } from './run-provenance.mjs';
 
 const workspace = resolve(import.meta.dirname, '..');
 const repo = resolve(workspace, '../..');
 const artifacts = join(repo, 'artifacts', 'hw04');
 const cli = join(workspace, 'node_modules', '@playwright', 'test', 'cli.js');
-const browserEnv = { ...process.env, PLAYWRIGHT_BROWSERS_PATH: join(artifacts, 'browsers') };
+const browserEnv = { ...controlledReportEnv(process.env), PLAYWRIGHT_BROWSERS_PATH: join(artifacts, 'browsers') };
 
 const [mode, ...args] = process.argv.slice(2);
 const { values } = parseArgs({ args, options: { feature: { type: 'string' }, browser: { type: 'string' } } });
@@ -134,6 +134,7 @@ async function runMatrix() {
     });
 
     checkpoint = 'runner';
+    const { reconcileMatrix, reconcileReport } = await import('./report-reconciliation.mjs');
     for (const { feature, browser } of runnable) {
       shutdown.signal.throwIfAborted();
       const output = join(runDir, feature, browser);
@@ -166,6 +167,12 @@ async function runMatrix() {
         ...(existsSync(report) && { html: relative(repo, report) }),
       };
       manifest.results.push(unit);
+      try {
+        unit.reconciliation = { status: 'verified', ...await reconcileReport(output, manifest, unit) };
+      } catch (error) {
+        unit.reconciliation = { status: 'failed', error: error.message };
+        console.error(`${feature}/${browser}: ${error.message}`);
+      }
     }
     checkpoint = 'source-verification';
     const finalSource = await captureSource(repo);
@@ -173,7 +180,11 @@ async function runMatrix() {
         JSON.stringify(manifest.source.inputs) !== JSON.stringify(finalSource.inputs)) {
       throw new Error('Runner or SUT inputs changed during the run. Use a stable checkout for reproducible evidence.');
     }
-    process.exitCode = manifest.blocked.length > 0 || manifest.results.some(result => result.exitCode !== 0 || !result.html) ? 1 : 0;
+    checkpoint = 'report-reconciliation';
+    const missing = reconcileMatrix(manifest);
+    if (missing.length) throw new Error(`Run manifest is missing units: ${missing.join(', ')}`);
+    process.exitCode = manifest.blocked.length > 0 || manifest.results.some(result =>
+      result.exitCode !== 0 || result.reconciliation.status !== 'verified') ? 1 : 0;
   } catch (error) {
     manifest.error = error.message;
     const handled = new Set([...manifest.results, ...manifest.blocked].map(({ feature, browser }) => `${feature}/${browser}`));

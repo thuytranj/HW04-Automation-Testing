@@ -4,6 +4,7 @@ import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
+import zip from 'playwright-core/lib/utilsBundle';
 
 async function tempDirectory(t) {
   const directory = await mkdtemp(join(tmpdir(), 'hw04-runner-'));
@@ -85,4 +86,66 @@ test('backend preload binds an ephemeral loopback port and logs the actual addre
   assert.deepEqual(output.trim().split('\n'), [
     '{"port":0,"host":"127.0.0.1"}', 'original callback', 'HW04 bound http://127.0.0.1:49152',
   ]);
+});
+
+const startedAt = '2026-12-07T15:00:00.000Z';
+const unit = { feature: 'FR-03', browser: 'chromium', startedAt, exitCode: 0 };
+const run = { runId: 'runner-test', mode: 'smoke', sourceRevision: 'test-revision' };
+const title = `Framework smoke · FR-03 · chromium · Run by: 23120367 · ${startedAt}`;
+const metadata = { ...unit, runId: run.runId, sourceRevision: run.sourceRevision, operator: 'Run by: 23120367', locale: 'vi-VN', runKind: 'Framework smoke' };
+delete metadata.exitCode;
+const stats = { expected: 1, unexpected: 0, flaky: 0, skipped: 0 };
+
+async function writeReports(directory, changes = {}) {
+  const { htmlTitle = title, htmlStats = stats, project = unit.browser, attemptStatus = 'passed', omitDetails = false } = changes;
+  const html = new zip.yazl.ZipFile();
+  const files = [{ fileId: 'file-id', tests: [{ testId: 'test-id', projectName: unit.browser, outcome: 'expected', results: [{ retry: 0, status: attemptStatus }] }] }];
+  if (!omitDetails) html.addBuffer(Buffer.from(JSON.stringify(files[0])), 'file-id.json');
+  html.addBuffer(Buffer.from(JSON.stringify({ options: { title: htmlTitle }, metadata, stats: { ...htmlStats, total: 1 }, projectNames: [unit.browser], files })), 'report.json');
+  html.end();
+  const archive = [];
+  for await (const chunk of html.outputStream) archive.push(chunk);
+  await mkdir(join(directory, 'html'), { recursive: true });
+  await writeFile(join(directory, 'html/index.html'), `<!doctype html><template id="playwrightReportBase64">data:application/zip;base64,${Buffer.concat(archive).toString('base64')}</template>`);
+  const suites = [{ specs: [{ id: 'test-id', tests: [{ projectName: project, status: 'expected', results: [{ retry: 0, status: 'passed' }] }] }] }];
+  await writeFile(join(directory, 'results.json'), JSON.stringify({ suites, stats, config: { metadata } }));
+}
+
+test('report reconciliation detects mismatched metadata, totals, project and absent files', async t => {
+  const { reconcileReport } = await import('../scripts/report-reconciliation.mjs');
+  const directory = await tempDirectory(t);
+  await assert.rejects(reconcileReport(directory, run, unit), /report.*missing/i);
+  await writeReports(directory);
+  assert.deepEqual((await reconcileReport(directory, run, unit)).counts, stats);
+  await writeReports(directory, { htmlTitle: 'wrong title' });
+  await assert.rejects(reconcileReport(directory, run, unit), /HTML title/);
+  await writeReports(directory, { htmlStats: { ...stats, expected: 0 } });
+  await assert.rejects(reconcileReport(directory, run, unit), /HTML count/);
+  await writeReports(directory, { project: 'firefox' });
+  await assert.rejects(reconcileReport(directory, run, unit), /JSON project/);
+  await writeReports(directory, { attemptStatus: 'failed' });
+  await assert.rejects(reconcileReport(directory, run, unit), /HTML attempt status/);
+  await writeReports(directory, { omitDetails: true });
+  await assert.rejects(reconcileReport(directory, run, unit), /HTML case details missing/);
+  await writeFile(join(directory, 'html/index.html'), '<script>const fake = "data:application/zip;base64,AAAA";</script>');
+  await assert.rejects(reconcileReport(directory, run, unit), /no embedded Playwright data/);
+});
+
+test('matrix bookkeeping distinguishes blocked and missing units and rejects duplicates', async () => {
+  const { reconcileMatrix } = await import('../scripts/report-reconciliation.mjs');
+  const firefox = { ...unit, browser: 'firefox' };
+  const planned = [unit, firefox];
+  assert.deepEqual(reconcileMatrix({ planned, results: [unit] }), ['FR-03/firefox']);
+  assert.deepEqual(reconcileMatrix({ planned, results: [unit], blocked: [firefox] }), []);
+  assert.throws(() => reconcileMatrix({ planned, results: [unit], blocked: [unit] }), /duplicate run unit/);
+});
+
+test('inherited reporter options cannot redirect output or open a browser', async () => {
+  const { controlledReportEnv } = await import('../scripts/run-provenance.mjs');
+  const env = controlledReportEnv({
+    PATH: '/usr/bin', PLAYWRIGHT_HTML_REPORT: '/old-evidence', PLAYWRIGHT_HTML_TITLE: 'external',
+    PW_TEST_HTML_REPORT_OPEN: 'always', PLAYWRIGHT_JSON_OUTPUT_FILE: '/old-evidence/results.json',
+    PLAYWRIGHT_HTML_ONLY_FAILURES: '1', PLAYWRIGHT_JSON_ONLY_FAILURES: '1',
+  });
+  assert.deepEqual(env, { PATH: '/usr/bin' });
 });

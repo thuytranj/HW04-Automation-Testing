@@ -8,6 +8,7 @@
     "matrix:list": "node scripts/run-matrix.mjs list",
     "smoke": "node scripts/run-matrix.mjs smoke",
     "check:runner": "node --test checks/runner.test.mjs",
+    "report:check": "node scripts/check-reports.mjs",
     "test": "node scripts/run-matrix.mjs functional",
     "typecheck": "tsc --noEmit"
   },

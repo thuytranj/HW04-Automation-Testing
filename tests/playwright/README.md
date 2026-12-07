@@ -19,10 +19,14 @@ Dùng `npm --prefix tests/playwright run smoke -- --feature FR-03 --browser chro
 - Quyền khởi chạy các browser headless cùng các tiến trình phụ, thư mục profile tạm ghi được và thư viện hệ thống tương ứng của Playwright. Trên macOS, Chromium cần IPC của hệ thống, bao gồm đăng ký Mach port. Firefox dùng app-data theo từng cặp chạy dưới vùng artifact.
 - Quyền ghi vào `tests/playwright/node_modules/`, `artifacts/hw04/` và cache/tệp tạm dùng cho npm, Playwright và SQLite native addon. Khi phải biên dịch SQLite, node-gyp cần Node headers, Python và toolchain hệ thống. Lần cài đầu cần truy cập các nguồn tải npm, browser binaries và native prebuilds nếu chúng chưa nằm trong cache được cấp quyền.
 
-Runner thử bind loopback và khởi chạy từng engine đã chọn trước khi copy hoặc cài SUT. Nếu quyền cần thiết bị chặn, xem `blocked` trong `run.json` và browser launch log nếu có. `check:runner`, `matrix:list` và `typecheck` chạy được với Playwright package đã cài, không cần mở cổng hay khởi chạy browser.
+Runner thử bind loopback và khởi chạy từng engine đã chọn trước khi copy hoặc cài SUT. Nếu quyền cần thiết bị chặn, xem `blocked` trong `run.json` và browser launch log nếu có. `check:runner`, `matrix:list`, `typecheck` và `report:check` chạy được với Playwright package đã cài, không cần mở cổng hay khởi chạy browser.
 
 ## Nguồn chạy và bằng chứng
 
 - `artifacts/hw04/runs/<run-id>/run.json` ghi Git revision, trạng thái dirty, SHA-256 theo tệp của runner/SUT và lockfiles, phiên bản runtime, browser preflight, URL test, các cặp đã chạy và các cặp bị chặn. Muốn tái lập từ Git, dùng checkout của revision đã ghi và đối chiếu hash. Nếu manifest báo dirty, cần có đúng nội dung đã dùng để khớp hash.
 - `artifacts/hw04/sut/<run-id>/logs/` giữ log setup. Trong log backend, dòng `HW04 bound` ghi địa chỉ bind thực. Hai frontend dùng cổng strict và runner kiểm log của chính tiến trình trước khi gửi request. Nếu cổng vừa được tiến trình khác lấy, setup báo blocked và một lượt mới sẽ lấy cổng mới.
-- Mỗi cặp giữ HTML, JSON và bằng chứng runner theo quy ước AGENTS.md.
+- Mỗi cặp giữ HTML, JSON và bằng chứng runner theo quy ước AGENTS.md. Runner tự đối chiếu metadata, project, ID ca, số ca và số attempt, cùng đường dẫn attachment từ dữ liệu nhúng trong HTML. Có thể đọc lại report cũ bằng lệnh sau. Thay `RUN_ID` bằng thư mục lượt chạy. Lệnh kiểm dữ liệu nhúng mà giao diện HTML sử dụng, còn xác minh phần hiển thị thực tế cần mở HTML trong browser phù hợp.
+
+```sh
+npm --prefix tests/playwright run report:check -- artifacts/hw04/runs/RUN_ID
+```

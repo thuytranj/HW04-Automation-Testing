@@ -39,3 +39,9 @@ export function captureRuntime(playwrightVersion) {
     osRelease: release(),
   };
 }
+
+export function controlledReportEnv(env) {
+  // Environment overrides can make Playwright remove an existing report directory.
+  return Object.fromEntries(Object.entries(env).filter(([key]) =>
+    !/^PLAYWRIGHT_(HTML|JSON)_/.test(key) && key !== 'PW_TEST_HTML_REPORT_OPEN'));
+}
