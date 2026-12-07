@@ -7,6 +7,7 @@
     "browsers:install": "node scripts/run-matrix.mjs install-browsers",
     "matrix:list": "node scripts/run-matrix.mjs list",
     "smoke": "node scripts/run-matrix.mjs smoke",
+    "check:runner": "node --test checks/runner.test.mjs",
     "test": "node scripts/run-matrix.mjs functional",
     "typecheck": "tsc --noEmit"
   },

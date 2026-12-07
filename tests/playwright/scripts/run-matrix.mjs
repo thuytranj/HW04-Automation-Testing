@@ -1,11 +1,12 @@
-import { execFileSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
 import { join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import project from '../data/project.json' with { type: 'json' };
 import { interruptProcesses, startIsolatedSut, startProcess, stopProcesses } from './isolated-sut.mjs';
+import { captureRuntime, captureSource } from './run-provenance.mjs';
 
 const workspace = resolve(import.meta.dirname, '..');
 const repo = resolve(workspace, '../..');
@@ -66,8 +67,7 @@ async function runMatrix() {
   const runId = `${startedAt.replace(/[:.]/g, '-')}-${randomUUID().slice(0, 8)}`;
   const runDir = join(artifacts, 'runs', runId);
   const sutDir = join(artifacts, 'sut', runId);
-  const revision = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: repo, encoding: 'utf8' }).trim();
-  const manifest = { runId, mode, startedAt, sourceRevision: revision, planned: matrix, results: [] };
+  const manifest = { schemaVersion: 2, runId, mode, startedAt, planned: matrix, results: [] };
   const manifestPath = join(runDir, 'run.json');
 
   await mkdir(join(artifacts, 'runs'), { recursive: true });
@@ -77,7 +77,14 @@ async function runMatrix() {
   console.log(`Run ${runId} (${mode}): ${matrix.length} combinations · ${relative(repo, manifestPath)}`);
 
   try {
-    manifest.sut = await startIsolatedSut({ repo, sutDir, signal: shutdown.signal, backendPreload: join(import.meta.dirname, 'backend-loopback.cjs') });
+    manifest.source = await captureSource(repo);
+    manifest.sourceRevision = manifest.source.revision;
+    const require = createRequire(import.meta.url);
+    manifest.runtime = captureRuntime(require('@playwright/test/package.json').version);
+    manifest.sut = await startIsolatedSut({
+      repo, sutDir, inputs: manifest.source.inputs, signal: shutdown.signal,
+      backendPreload: join(import.meta.dirname, 'backend-loopback.cjs'),
+    });
     for (const { feature, browser } of matrix) {
       shutdown.signal.throwIfAborted();
       const output = join(runDir, feature, browser);
@@ -96,7 +103,7 @@ async function runMatrix() {
           HW04_BROWSER: browser,
           HW04_STARTED_AT: combinationStart,
           HW04_OUTPUT: output,
-          HW04_REVISION: revision,
+          HW04_REVISION: manifest.sourceRevision,
           HW04_WEB_URL: manifest.sut.web,
           HW04_ADMIN_URL: manifest.sut.admin,
           HW04_API_URL: manifest.sut.api,
@@ -109,6 +116,11 @@ async function runMatrix() {
         exitCode: result.exitCode,
         ...(existsSync(report) && { html: relative(repo, report) }),
       });
+    }
+    const finalSource = await captureSource(repo);
+    if (manifest.sourceRevision !== finalSource.revision ||
+        JSON.stringify(manifest.source.inputs) !== JSON.stringify(finalSource.inputs)) {
+      throw new Error('Runner or SUT inputs changed during the run. Use a stable checkout for reproducible evidence.');
     }
     process.exitCode = manifest.results.some(result => result.exitCode || !result.html) ? 1 : 0;
   } catch (error) {

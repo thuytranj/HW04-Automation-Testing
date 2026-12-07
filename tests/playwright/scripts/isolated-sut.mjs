@@ -1,10 +1,11 @@
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import { closeSync, openSync } from 'node:fs';
-import { cp, mkdir, stat } from 'node:fs/promises';
+import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
-import { basename, join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
+import { sha256, sutApps } from './run-provenance.mjs';
 
 const running = new Set();
 const host = '127.0.0.1';
@@ -84,16 +85,21 @@ async function waitForService(task, url, signal, check = async () => true) {
   throw new Error(`SUT readiness timed out at ${url}. See ${task.logPath}.`);
 }
 
-export async function startIsolatedSut({ repo, sutDir, signal, backendPreload }) {
+export async function startIsolatedSut({ repo, sutDir, inputs, signal, backendPreload }) {
   const logs = join(sutDir, 'logs');
   await mkdir(logs);
-  for (const name of ['backend', 'frontend-web', 'frontend-admin']) {
+  for (const [file, hash] of Object.entries(inputs)) {
+    if (!sutApps.includes(file.split('/')[0])) continue;
+    signal.throwIfAborted();
+    const content = await readFile(join(repo, file));
+    if (sha256(content) !== hash) throw new Error(`SUT source changed after capture: ${file}`);
+    const target = join(sutDir, file);
+    await mkdir(dirname(target), { recursive: true });
+    await writeFile(target, content, { flag: 'wx' });
+  }
+  for (const name of sutApps) {
     signal.throwIfAborted();
     const cwd = join(sutDir, name);
-    await cp(join(repo, name), cwd, {
-      recursive: true,
-      filter: source => !/^(node_modules|\.git|\.env(?:\..*)?|database\.sqlite(?:-.*)?)$/.test(basename(source)),
-    });
     const logPath = join(logs, `${name}-npm-ci.log`);
     const result = await startProcess('npm', ['ci', '--prefer-offline', '--no-audit', '--no-fund'], { cwd, logPath }).done;
     if (result.exitCode) throw new Error(`npm ci failed for ${name}. See ${logPath}.`, { cause: result.error });
