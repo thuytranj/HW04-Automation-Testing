@@ -1,0 +1,10 @@
+{
+  "studentId": "23120367",
+  "locale": "vi-VN",
+  "browsers": ["chromium", "firefox", "webkit"],
+  "features": {
+    "FR-03": { "surface": "web", "smokePath": "/login" },
+    "FR-07": { "surface": "web", "smokePath": "/cart" },
+    "FR-15": { "surface": "admin", "smokePath": "/" }
+  }
+}
