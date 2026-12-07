@@ -14,8 +14,9 @@
 | Kiểm tra discovery và gọi skill | Đã xác minh | App Server tìm thấy cả hai skill ở repo root và `frontend-web`. CLI chỉ đọc trả về đúng cấu hình project. Audit `V-001`. |
 | Khởi tạo audit từ chat đã lưu | Đã khởi tạo | Đã nối phản hồi cuối của `AI-007`. Giai đoạn framework là `AI-008`, phê duyệt `D-003`, kết quả `V-002`. |
 | Framework và smoke | Đã xác minh | TypeScript qua kiểm tra. Smoke **9/9** trên Chromium, Firefox và WebKit, cùng **9 HTML report** có nhãn MSSV và ISO timestamp hiển thị. |
-| Audit framework | Hoàn tất review, đề xuất chờ duyệt | Audit `AI-009` / `V-003`. Lượt audit đạt **9/9**, kiểm hiển thị **9/9** HTML report. Sandbox mặc định chặn setup. Smoke từ checkout sạch của snapshot mới vẫn cần xác minh. |
+| Audit framework | Hoàn tất review | Audit `AI-009` / `V-003`. Lượt audit trước khi sửa đạt **9/9**, kiểm hiển thị **9/9** HTML report. |
 | Snapshot HW04 | Đã commit cục bộ | Phê duyệt `D-004`. Hash và kiểm tra trước commit được ghi bên dưới. |
+| Sửa framework theo V-003 | Đã commit cục bộ, smoke mới bị chặn | Phê duyệt `D-005` và `D-006`, kiểm tra `V-005` và `V-006`. **7/7** regression checks, discovery **9/9**, đối soát **28/28** HTML/JSON cũ. Sandbox chặn bind loopback trước khi dựng SUT. |
 | Functional test FR-03, FR-07, FR-15 | Chờ phê duyệt | **0** ca nghiệp vụ triển khai hoặc thực thi. Theo checkpoints trong [playwright-automation](.agents/skills/playwright-automation/SKILL.md). |
 
 ## Snapshot đã phê duyệt
@@ -41,7 +42,23 @@
 
 - Lượt audit [9/9](artifacts/hw04/runs/2026-12-07T16-16-41-420Z-ee913543/run.json) dùng Playwright `1.65.1`, Node `24.23.0`, npm `11.21.3` trên macOS `27.2.1` arm64. Chromium kiểm [9/9 HTML report](artifacts/hw04/runs/2026-12-07T16-16-41-420Z-ee913543/report-verification.json) hiển thị MSSV, ISO timestamp trùng manifest và một ca pass. Ba browser đều báo locale `vi-VN`. Bản sao SUT khớp source tracked, ngoại trừ SQLite được tạo riêng. `quick_check` trả `ok`, seed có 3 danh mục và 5 sản phẩm. SQLite gốc giữ nguyên Git blob `cd80616a97776b6fc283a58e2e53ae3516dc813f`.
 - Lượt dùng sandbox mặc định [chưa khởi chạy 9/9 cặp](artifacts/hw04/runs/2026-12-07T16-15-33-988Z-866efbbc/run.json). [Log `npm ci`](artifacts/hw04/sut/2026-12-07T16-15-33-988Z-866efbbc/logs/backend-npm-ci.log) ghi lỗi `EPERM` tại cache `sqlite3`/`node-gyp`. Các phép kiểm độc lập cũng thấy sandbox chặn cổng loopback và Chromium Mach port. Lượt 9/9 dùng quyền chạy cục bộ đã được duyệt.
-- Manifest cũ ghi Git HEAD `e0d3c99`, khi runner còn nằm trong working tree. Snapshot mới đã đưa runner vào Git. Smoke từ checkout sạch vẫn cần xác minh. Preflight còn thiếu kiểm browser trước setup và `/api/products`. Log backend in cổng cứng `3000` trong khi manifest ghi cổng thực. Bước tiếp theo là chốt phạm vi cho lượt xác minh từ checkout sạch, các đề xuất sửa framework và functional tests.
+- Manifest cũ ghi Git HEAD `e0d3c99`, khi runner còn nằm trong working tree. Snapshot đã đưa runner ban đầu vào Git. V-003 ghi nhận các thiếu sót về nguồn chạy, preflight và đối soát report. Phạm vi sửa được người dùng duyệt tại `D-005`.
+
+## Sửa framework đã duyệt
+
+- Manifest ghi phiên bản runtime, Git revision, trạng thái dirty, hash SHA-256 theo tệp và kết quả preflight của từng browser. Runner dựng bản sao SUT từ các tệp nguồn đã ghi hash, rồi kiểm cả categories, products và HTML shell của web/admin. Dòng `HW04 bound` trong log backend ghi địa chỉ TCP thực. [Quyền runtime và cách chạy lại](tests/playwright/README.md)
+- Runner tự đối soát manifest với JSON và dữ liệu nhúng trong HTML, gồm metadata, project, ID ca, kết quả từng attempt và attachment. `report:check` đã đọc lại **28/28** report của bốn lượt cũ, gồm 25 pass, 3 lần Firefox lỗi môi trường và 6 đường dẫn attachment hợp lệ. Đã kiểm SHA-256 của 173 tệp bằng chứng cũ và blob SQLite gốc.
+- [Lượt xác minh sau sửa](artifacts/hw04/runs/2026-12-07T16-59-02-411Z-9cace5c4/run.json) exit 1 với **9 blocked, 0 cặp chạy**. Sandbox trả `EPERM` khi bind `127.0.0.1`; preflight dừng trước khi tạo bản sao SUT, cài package hay mở browser. TypeScript, kiểm cú pháp, discovery và regression checks đều qua. Cần một lượt smoke end-to-end trong môi trường có quyền runtime như tài liệu, rồi xác minh snapshot mới từ checkout sạch. Functional tests vẫn chờ phê duyệt riêng.
+
+### Commit framework ngày 2026-12-08
+
+| Phạm vi | Commit | Kiểm tra trên snapshot staged |
+| --- | --- | --- |
+| Nguồn chạy và runtime | `4eae0e6cd65aad624c3be3db5ed0791db35c99df` | TypeScript, cú pháp, provenance check và ma trận 9 cặp. |
+| Preflight browser và SUT | `d0084e8f139e5538ac297de915103ed57a5f4daf` | TypeScript, cú pháp, 4 regression checks và discovery 9/9. |
+| Đối soát HTML và JSON | `ad89c78d686c303c068404411a72ab423a900941` | TypeScript, cú pháp, 7 regression checks và đối soát 28/28 report cũ. |
+
+Đã đọc staged diff và chạy `git diff --cached --check` cùng Gitleaks trước từng commit. Các commit trên ghi nhận thay đổi framework. Mốc commit cho ca nghiệp vụ vẫn là **0/8**. Smoke end-to-end vẫn chờ môi trường có quyền loopback và khởi chạy browser.
 
 ## Lệnh chạy lại
 
