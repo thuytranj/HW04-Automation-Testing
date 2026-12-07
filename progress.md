@@ -1,0 +1,57 @@
+# HW04 — Progress
+
+## Hiện trạng
+
+- Phân tích và test design đã được rà soát theo [assignment-analysis.md](docs/assignment-analysis.md). Kết quả FR trong tài liệu đến từ review mã nguồn và vẫn ở trạng thái thiết kế.
+- Hai skill dùng cho project nằm trong [`.agents/skills/`](.agents/skills). Quy ước project ở [AGENTS.md](AGENTS.md).
+- Audit làm việc tại `.hw04-private/ai-audit.md`. Dùng ID audit để nối prompt, phê duyệt và bằng chứng thực tế. Giữ nội dung transcript trong vùng riêng.
+
+## Handoff ngày 2026-12-07
+
+| Mốc | Trạng thái | Dẫn chiếu |
+| --- | --- | --- |
+| Nội dung project instructions và đường dẫn artifact | Hoàn tất | [AGENTS.md](AGENTS.md) |
+| Kiểm tra discovery và gọi skill | Đã xác minh | App Server tìm thấy cả hai skill ở repo root và `frontend-web`. CLI chỉ đọc trả về đúng cấu hình project. Audit `V-001`. |
+| Khởi tạo audit từ chat đã lưu | Đã khởi tạo | Đã nối phản hồi cuối của `AI-007`. Giai đoạn framework là `AI-008`, phê duyệt `D-003`, kết quả `V-002`. |
+| Framework và smoke | Đã xác minh | TypeScript qua kiểm tra. Smoke **9/9** trên Chromium, Firefox và WebKit, cùng **9 HTML report** có nhãn MSSV và ISO timestamp hiển thị. |
+| Audit framework | Hoàn tất review, đề xuất chờ duyệt | Audit `AI-009` / `V-003`. Lượt audit đạt **9/9**, kiểm hiển thị **9/9** HTML report. Sandbox mặc định chặn setup. Smoke từ checkout sạch của snapshot mới vẫn cần xác minh. |
+| Snapshot HW04 | Đã commit cục bộ | Phê duyệt `D-004`. Hash và kiểm tra trước commit được ghi bên dưới. |
+| Functional test FR-03, FR-07, FR-15 | Chờ phê duyệt | **0** ca nghiệp vụ triển khai hoặc thực thi. Theo checkpoints trong [playwright-automation](.agents/skills/playwright-automation/SKILL.md). |
+
+## Snapshot đã phê duyệt
+
+| Nhóm | Commit |
+| --- | --- |
+| Phân tích yêu cầu và thiết kế ca | `f13d65b8346263309e5daa95474357393c755dcd` |
+| Agent Skills cho Playwright và AI audit | `2dcc13e4e4cf0e1b5be2cece57681db9df984ef5` |
+| Project instructions và quy tắc Git ignore | `be75014b2fb88a9a22f39422fbb538f54d98de18` |
+| Framework Playwright và smoke spec | `f8dd76448200930fcbafbbdb6cc30c8393d86cf6` |
+
+- Đã rà danh sách và diff staged. `git diff --cached --check` và Gitleaks qua kiểm tra ở cả bốn nhóm. Audit riêng, dependencies cài cục bộ và artifact thô nằm trong các thư mục được Git bỏ qua.
+- TypeScript và `node --check` qua kiểm tra. `matrix:list` trả đúng 9 cặp, Playwright `--list` tìm được một smoke test cho từng cặp. Nội dung framework khớp snapshot đã duyệt. Kết quả **9/9** là bằng chứng smoke từ lượt `V-003` trước commit.
+- Snapshot có một commit thêm smoke `.spec.ts`. Các commit ca nghiệp vụ theo kế hoạch vẫn ở mốc **0/8**.
+
+## Framework smoke
+
+- Lượt đã xác minh: [manifest](artifacts/hw04/runs/2026-12-07T15-50-53-525Z-03f7008d/run.json) · [kết quả kiểm tra HTML](artifacts/hw04/runs/2026-12-07T15-50-53-525Z-03f7008d/report-verification.json). Các report này là bằng chứng framework, chưa tính vào chỉ tiêu ca nghiệp vụ HW04.
+- Lượt chẩn đoán [6/9](artifacts/hw04/runs/2026-12-07T15-49-02-300Z-0903eb2d/run.json) giữ nguyên kết quả. Firefox trên macOS dừng trước khi mở trang. Runner hiện cô lập app-data Firefox theo từng cặp chạy; lượt chạy sau đạt 9/9.
+- Mỗi batch sao chép ba ứng dụng vào `artifacts/hw04/sut/<run-id>/`, tạo SQLite riêng và chạy các dịch vụ trên loopback. Đã kiểm tra SQLite test trả `ok` và SQLite gốc giữ nguyên hash.
+
+## Audit framework
+
+- Lượt audit [9/9](artifacts/hw04/runs/2026-12-07T16-16-41-420Z-ee913543/run.json) dùng Playwright `1.65.1`, Node `24.23.0`, npm `11.21.3` trên macOS `27.2.1` arm64. Chromium kiểm [9/9 HTML report](artifacts/hw04/runs/2026-12-07T16-16-41-420Z-ee913543/report-verification.json) hiển thị MSSV, ISO timestamp trùng manifest và một ca pass. Ba browser đều báo locale `vi-VN`. Bản sao SUT khớp source tracked, ngoại trừ SQLite được tạo riêng. `quick_check` trả `ok`, seed có 3 danh mục và 5 sản phẩm. SQLite gốc giữ nguyên Git blob `cd80616a97776b6fc283a58e2e53ae3516dc813f`.
+- Lượt dùng sandbox mặc định [chưa khởi chạy 9/9 cặp](artifacts/hw04/runs/2026-12-07T16-15-33-988Z-866efbbc/run.json). [Log `npm ci`](artifacts/hw04/sut/2026-12-07T16-15-33-988Z-866efbbc/logs/backend-npm-ci.log) ghi lỗi `EPERM` tại cache `sqlite3`/`node-gyp`. Các phép kiểm độc lập cũng thấy sandbox chặn cổng loopback và Chromium Mach port. Lượt 9/9 dùng quyền chạy cục bộ đã được duyệt.
+- Manifest cũ ghi Git HEAD `e0d3c99`, khi runner còn nằm trong working tree. Snapshot mới đã đưa runner vào Git. Smoke từ checkout sạch vẫn cần xác minh. Preflight còn thiếu kiểm browser trước setup và `/api/products`. Log backend in cổng cứng `3000` trong khi manifest ghi cổng thực. Bước tiếp theo là chốt phạm vi cho lượt xác minh từ checkout sạch, các đề xuất sửa framework và functional tests.
+
+## Lệnh chạy lại
+
+Chạy lại từ repo root sau khi được phép thực thi trong môi trường test:
+
+```sh
+npm --prefix tests/playwright ci
+npm --prefix tests/playwright run browsers:install
+npm --prefix tests/playwright run matrix:list
+npm --prefix tests/playwright run smoke
+```
+
+Dùng `-- --feature FR-03 --browser chromium` để chọn một cặp. Functional runner sẽ nhận `.spec.ts` trong `tests/playwright/specs/<FR>/` khi nhóm tương ứng được duyệt và triển khai.
