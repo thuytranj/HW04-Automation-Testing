@@ -97,18 +97,46 @@ delete metadata.exitCode;
 const stats = { expected: 1, unexpected: 0, flaky: 0, skipped: 0 };
 
 async function writeReports(directory, changes = {}) {
-  const { htmlTitle = title, htmlStats = stats, project = unit.browser, attemptStatus = 'passed', omitDetails = false } = changes;
+  const { htmlTitle = title, htmlStats = stats, project = unit.browser, attemptStatus = 'passed',
+    omitDetails = false, functional = false, mutate = () => {} } = changes;
+  const reportMetadata = { ...metadata, runKind: functional ? 'Functional tests' : metadata.runKind };
+  const reportStats = functional ? { ...stats, unexpected: 1 } : stats;
+  const cases = [{ id: 'test-id', status: 'expected', attempt: { retry: 0, status: 'passed', startTime: startedAt } }];
+  if (functional) {
+    cases.push({
+      id: 'failed-test-id', status: 'unexpected',
+      attempt: { retry: 0, status: 'failed', startTime: '2026-12-07T15:01:00.000Z' },
+    });
+  }
+  const specs = cases.map(({ id, status, attempt }) => ({
+    id, tests: [{ projectName: project, status, results: [attempt] }],
+  }));
+  const tests = cases.map(({ id, status, attempt }, index) => ({
+    testId: id, projectName: unit.browser, outcome: status,
+    results: [{ ...attempt, status: index === 0 ? attemptStatus : attempt.status }],
+  }));
+  const overview = {
+    options: { title: functional ? htmlTitle.replace('Framework smoke', 'Functional tests') : htmlTitle },
+    metadata: reportMetadata,
+    stats: { ...(functional ? reportStats : htmlStats), total: cases.length },
+    projectNames: [unit.browser],
+    files: [{ fileId: 'file-id', tests: structuredClone(tests) }],
+  };
+  const details = omitDetails ? [] : [{ fileId: 'file-id', tests }];
+  const json = { suites: [{ specs }], stats: reportStats, config: { metadata: reportMetadata } };
+  mutate({ overview, details, json });
+
   const html = new zip.yazl.ZipFile();
-  const files = [{ fileId: 'file-id', tests: [{ testId: 'test-id', projectName: unit.browser, outcome: 'expected', results: [{ retry: 0, status: attemptStatus }] }] }];
-  if (!omitDetails) html.addBuffer(Buffer.from(JSON.stringify(files[0])), 'file-id.json');
-  html.addBuffer(Buffer.from(JSON.stringify({ options: { title: htmlTitle }, metadata, stats: { ...htmlStats, total: 1 }, projectNames: [unit.browser], files })), 'report.json');
+  for (const file of details) {
+    html.addBuffer(Buffer.from(JSON.stringify(file)), `${file.fileId}.json`);
+  }
+  html.addBuffer(Buffer.from(JSON.stringify(overview)), 'report.json');
   html.end();
   const archive = [];
   for await (const chunk of html.outputStream) archive.push(chunk);
   await mkdir(join(directory, 'html'), { recursive: true });
   await writeFile(join(directory, 'html/index.html'), `<!doctype html><template id="playwrightReportBase64">data:application/zip;base64,${Buffer.concat(archive).toString('base64')}</template>`);
-  const suites = [{ specs: [{ id: 'test-id', tests: [{ projectName: project, status: 'expected', results: [{ retry: 0, status: 'passed' }] }] }] }];
-  await writeFile(join(directory, 'results.json'), JSON.stringify({ suites, stats, config: { metadata } }));
+  await writeFile(join(directory, 'results.json'), JSON.stringify(json));
 }
 
 test('report reconciliation detects mismatched metadata, totals, project and absent files', async t => {
@@ -129,6 +157,101 @@ test('report reconciliation detects mismatched metadata, totals, project and abs
   await assert.rejects(reconcileReport(directory, run, unit), /HTML case details missing/);
   await writeFile(join(directory, 'html/index.html'), '<script>const fake = "data:application/zip;base64,AAAA";</script>');
   await assert.rejects(reconcileReport(directory, run, unit), /no embedded Playwright data/);
+});
+
+const functionalRun = { ...run, mode: 'functional' };
+const functionalUnit = { ...unit, exitCode: 1 };
+
+test('report reconciliation matches cases by identity when HTML case order differs', async t => {
+  const { reconcileReport } = await import('../scripts/report-reconciliation.mjs');
+  const directory = await tempDirectory(t);
+  await mkdir(join(directory, 'html/data'), { recursive: true });
+  await writeFile(join(directory, 'html/data/trace.zip'), 'fixture');
+  await writeReports(directory, {
+    functional: true,
+    mutate({ overview, details }) {
+      overview.files[0].tests.reverse();
+      const attachments = [{ path: 'data/trace.zip' }];
+      overview.files[0].tests[0].results[0].attachments = attachments;
+      details[0].tests[1].results[0].attachments = attachments;
+    },
+  });
+  const report = await reconcileReport(directory, functionalRun, functionalUnit);
+  assert.deepEqual(report.caseIds, ['test-id', 'failed-test-id']);
+  assert.deepEqual(report.counts, { expected: 1, unexpected: 1, flaky: 0, skipped: 0 });
+  assert.equal(report.attempts, 2);
+  assert.equal(report.attachmentLinks, 1);
+});
+
+test('report reconciliation rejects missing and duplicate IDs in each report view', async t => {
+  const { reconcileReport } = await import('../scripts/report-reconciliation.mjs');
+  const directory = await tempDirectory(t);
+  const sources = {
+    JSON: ({ json }) => json.suites[0].specs,
+    'HTML summary': ({ overview }) => overview.files[0].tests,
+    'HTML detail': ({ details }) => details[0].tests,
+  };
+  for (const [source, cases] of Object.entries(sources)) {
+    const key = source === 'JSON' ? 'id' : 'testId';
+    for (const [kind, pattern] of [['missing', /Missing.*case ID/], ['duplicate', /Duplicate.*case ID/]]) {
+      await t.test(`${source}: ${kind}`, async () => {
+        await writeReports(directory, {
+          functional: true,
+          mutate(reports) {
+            const tests = cases(reports);
+            if (kind === 'missing') delete tests[1][key];
+            else tests[1][key] = tests[0][key];
+          },
+        });
+        await assert.rejects(reconcileReport(directory, functionalRun, functionalUnit), pattern);
+      });
+    }
+  }
+  await t.test('duplicate case across HTML files', async () => {
+    await writeReports(directory, {
+      functional: true,
+      mutate({ overview, details }) {
+        overview.files.push({ fileId: 'duplicate-file', tests: [overview.files[0].tests[0]] });
+        details.push({ fileId: 'duplicate-file', tests: [details[0].tests[0]] });
+      },
+    });
+    await assert.rejects(reconcileReport(directory, functionalRun, functionalUnit), /Duplicate.*case ID/);
+  });
+});
+
+test('report reconciliation rejects genuine metadata, case, attempt and attachment mismatches after reordering', async t => {
+  const { reconcileReport } = await import('../scripts/report-reconciliation.mjs');
+  const directory = await tempDirectory(t);
+  const mismatches = [
+    ['metadata', ({ overview }) => { overview.metadata.locale = 'en-US'; }, /metadata mismatch: locale/],
+    ['missing case from detail', ({ details }) => { details.tests.pop(); }, /HTML case IDs differ/],
+    ['different case ID in detail', ({ details }) => { details.tests[1].testId = 'unrelated'; }, /HTML case IDs differ/],
+    ['case ID absent from JSON', ({ json }) => { json.suites[0].specs[1].id = 'unrelated'; }, /HTML case or attempt mismatch/],
+    ['summary project', ({ overview }) => { overview.files[0].tests[0].projectName = 'firefox'; }, /HTML case or attempt mismatch/],
+    ['detail project', ({ detail }) => { detail.projectName = 'firefox'; }, /HTML case detail mismatch/],
+    ['outcome', ({ detail }) => { detail.outcome = 'flaky'; }, /HTML case detail mismatch/],
+    ['summary attempt count', ({ overview }) => { overview.files[0].tests[0].results.pop(); }, /HTML case or attempt mismatch/],
+    ['summary attempt start time', ({ overview }) => { overview.files[0].tests[0].results[0].startTime = startedAt; }, /HTML summary attempt startTime mismatch/],
+    ['detail attempt count', ({ detail }) => { detail.results.pop(); }, /HTML case detail mismatch/],
+    ['retry number', ({ detail }) => { detail.results[0].retry = 1; }, /HTML attempt retry mismatch/],
+    ['attempt status', ({ detail }) => { detail.results[0].status = 'passed'; }, /HTML attempt status mismatch/],
+    ['attempt start time', ({ detail }) => { detail.results[0].startTime = startedAt; }, /HTML attempt startTime mismatch/],
+    ['missing summary attachment', ({ overview }) => { overview.files[0].tests[0].results[0].attachments = [{ path: 'data/missing.zip' }]; }, /HTML attachment missing/],
+    ['missing attachment file', ({ detail }) => { detail.results[0].attachments = [{ path: 'data/missing.zip' }]; }, /HTML attachment missing/],
+    ['attachment outside report', ({ detail }) => { detail.results[0].attachments = [{ path: 'data/../index.html' }]; }, /Invalid HTML attachment path/],
+  ];
+  for (const [name, change, pattern] of mismatches) {
+    await t.test(name, async () => {
+      await writeReports(directory, {
+        functional: true,
+        mutate({ overview, details, json }) {
+          overview.files[0].tests.reverse();
+          change({ detail: details[0].tests[1], overview, details: details[0], json });
+        },
+      });
+      await assert.rejects(reconcileReport(directory, functionalRun, functionalUnit), pattern);
+    });
+  }
 });
 
 test('matrix bookkeeping distinguishes blocked and missing units and rejects duplicates', async () => {
