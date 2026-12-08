@@ -1,10 +1,13 @@
 # HW04 — Progress
 
-## Hiện trạng
+## Handoff cho Gemini Antigravity — 2026-12-08
 
-- Phân tích và test design đã được rà soát theo [assignment-analysis.md](docs/assignment-analysis.md). Kết quả FR trong tài liệu đến từ review mã nguồn và vẫn ở trạng thái thiết kế.
-- Hai skill dùng cho project nằm trong [`.agents/skills/`](.agents/skills). Quy ước project ở [AGENTS.md](AGENTS.md).
-- Audit làm việc tại `.hw04-private/ai-audit.md`. Dùng ID audit để nối prompt, phê duyệt và bằng chứng thực tế. Giữ nội dung transcript trong vùng riêng.
+- **Baseline triển khai.** Commit `f7e00c60026aa0323a266cfa5b61e91f976d8f20` (FR-03 slice 1), ngay sau `8534c587be23e3f12c5b7ce126065f6802171bc4` (report reconciliation). Commit handoff chỉ cập nhật tài liệu. Mốc commit test-script **1/8**.
+- **Đã duyệt.** `D-008` Framework V1. `D-010/D-011` kế hoạch FR-03, bổ sung 03-23/24 và phạm vi slice 1. `D-012–D-014` sửa reconciliation, chạy matrix và chấp thuận hai commit. Audit quyết định nằm tại `.hw04-private/ai-audit.md`, ngoài Git.
+- **Đã hoàn tất.** FR-03 slice 1 và report reconciliation. Slice 1 có 6 ID/project, 18 attempts trên Chromium, Firefox và WebKit. Raw **5 passed, 12 failed, 1 skipped**. Verdict **5 pass, 12 fail SUT, 1 environment issue**. Typecheck, 33/33 runner checks và đối soát 3/3 report qua. [Matrix review](docs/hw04/fr03-slice1-matrix-review.md) · [Manifest](artifacts/hw04/runs/2026-12-08T09-54-56-931Z-eff91064/run.json)
+- **Còn mở.** 03-01/02/04/21 fail theo SRS trên cả ba browser. 03-20/WebKit chưa có verdict SUT vì Tab không tới nút trên form đối chứng runtime. OTP 4 số và thiếu ô xác nhận ở bước 2 mới là quan sát probe. Slice 2 chưa chạy functional.
+- **Tệp tiếp tục.** [AGENTS.md](AGENTS.md) · [playwright-automation](.agents/skills/playwright-automation/SKILL.md) · [ai-audit](.agents/skills/ai-audit/SKILL.md) · [Test plan](docs/hw04/fr03-test-plan.md) · [Spec slice 1](tests/playwright/specs/FR-03/fr03-request.spec.ts) · [JSON](tests/playwright/data/fr03.json) · [Fixtures](tests/playwright/fixtures/fr03.ts). Hai skill và references đã được xác minh ở cả working tree và `HEAD`.
+- **Checkpoint tiếp theo.** Chờ người dùng cho phép triển khai slice 2 trong `tests/playwright/specs/FR-03/fr03-otp.spec.ts` cho 03-05–03-08, 03-19, 03-22. Dùng design và điều kiện review ở bảng slice trong test plan. Dừng ở human review trước commit slice 2.
 
 ## Handoff ngày 2026-12-07
 
@@ -19,7 +22,7 @@
 | Sửa framework theo V-003 | Đã commit cục bộ, smoke mới bị chặn | Phê duyệt `D-005` và `D-006`, kiểm tra `V-005` và `V-006`. **7/7** regression checks, discovery **9/9**, đối soát **28/28** HTML/JSON cũ. Sandbox chặn bind loopback trước khi dựng SUT. |
 | Tái lập framework từ Git HEAD | Đã xác minh | `D-007` / `V-007`. Worktree sạch từ `fdac795`, smoke **9/9**, đối soát **9/9** report và kiểm trực tiếp **9/9** HTML. |
 | Framework V1 | Đã được người dùng phê duyệt | `D-008`. Baseline `fdac795faeb8f5a8349a22b62c3954ff392b113d`, dựa trên `V-007`. |
-| Functional test FR-03, FR-07, FR-15 | Chờ phê duyệt | **0** ca nghiệp vụ triển khai hoặc thực thi. Theo checkpoints trong [playwright-automation](.agents/skills/playwright-automation/SKILL.md). |
+| Functional test FR-03, FR-07, FR-15 | FR-03 slice 1 đã duyệt và commit | 6 ID mỗi project, 18 attempts. Raw 5 passed, 12 failed, 1 skipped. Verdict 5 pass, 12 fail SUT, 1 environment issue. Các phần còn lại theo [playwright-automation](.agents/skills/playwright-automation/SKILL.md). |
 
 ## Snapshot đã phê duyệt
 
@@ -69,6 +72,42 @@
 - [Xác minh nguồn và SQLite](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/worktree-verification.json) ghi SQLite test `quick_check: ok`, seed 3 danh mục và 5 sản phẩm, SQLite gốc khớp blob `cd80616a97776b6fc283a58e2e53ae3516dc813f` ở cả hai checkout. Report, log và bản sao SUT không kèm dependencies đã được lưu dưới `artifacts/hw04/`. Đường dẫn tuyệt đối trong manifest là đường dẫn tại thời điểm chạy. Worktree đã gỡ đăng ký khỏi Git. macOS từ chối xóa một số thư mục app-data do Firefox tạo. Functional tests vẫn chờ phê duyệt riêng.
 
 Người dùng phê duyệt **Framework V1** tại `fdac795faeb8f5a8349a22b62c3954ff392b113d` dựa trên `V-007`. Giới hạn cleanup của lượt xác minh vẫn còn một số thư mục app-data của Firefox trên đĩa do macOS từ chối xóa. Git đã gỡ đăng ký worktree tạm và bằng chứng đã được lưu ở checkout chính. Phê duyệt này chỉ áp dụng cho framework. Các ca nghiệp vụ FR-03, FR-07 và FR-15 vẫn chờ checkpoint riêng.
+
+## FR-03 — Human review checkpoint ngày 2026-12-08
+
+- [Test plan FR-03](docs/hw04/fr03-test-plan.md) sẵn sàng review. Giữ 22 ID UI của phân tích đã duyệt, gồm 14 ID độc lập trong ba implementation slices và 8 ID phụ thuộc. Ba ID bổ trợ giữ ngoài chỉ tiêu UI.
+- Đã inspect Chromium, Firefox và WebKit trên SUT cô lập. Cả ba chuyển sang form reset, cấp OTP 4 số, thiếu ô xác nhận và chỉ báo bước. Ghi nhận hai trở ngại cho nhánh submit đầy đủ. Tám ca submit chưa có verdict riêng. [Probe UI](artifacts/hw04/runs/2026-12-08T08-26-21-388Z-fr03-ui-ed237d/inspection.json)
+- Riêng 03-20, WebKit headless bỏ qua button khi nhấn Tab trên cả form SUT và form đối chứng. Môi trường hiện tại có 13 checkpoint UI có thể đánh giá trên WebKit và 14 trên mỗi browser còn lại. Giữ nguyên oracle Tab. [Probe đối chứng](artifacts/hw04/runs/2026-12-08T08-28-59-514Z-fr03-ui-7a6c2c/inspection.json)
+- Hai lượt UI dọn đúng 12/12 record mỗi lượt, SQLite gốc giữ nguyên. Probe API riêng xác minh tạo A, đối chiếu ID/email, xóa đúng A và giữ nguyên user seed. [Kiểm tra vòng đời fixture](artifacts/hw04/runs/2026-12-08T08-30-26-774Z-fr03-fixture-782fae/FR-03/fixture-verification.json)
+- Audit riêng `AI-015` / `D-009` / `V-008`. Các lượt trên là probe thiết kế, **0 functional specs đã viết và 0 lượt functional**. Chờ duyệt test plan và phạm vi slice trước khi viết spec. Mốc commit nghiệp vụ vẫn **0/8**.
+
+## FR-03 — Review dữ liệu và helpers slice 1 ngày 2026-12-08
+
+- Người dùng duyệt plan và ba slice ban đầu tại `D-010`. Lượt hiện tại được phép chuẩn bị JSON/helpers slice 1, kiểm chứng trên SUT cô lập và rà coverage/gates. Chờ review trước functional specs và commit.
+- [Plan cập nhật](docs/hw04/fr03-test-plan.md) giữ nguyên 22 ID UI cũ, đề xuất thêm 03-23 và 03-24 ở slice 3. Ma trận có 16 ca độc lập, gồm 12 trực tiếp FR-03 và 4 kiểm FR-21/22 đi kèm. Chỉ áp gate khi thiếu điều kiện khiến đích không thực hiện được hoặc không thể cô lập. Tám ca submit chuyên sâu chưa có verdict.
+- [JSON slice 1](tests/playwright/data/fr03.json) có sáu ID với `inputs`, `oracleRef` và `expected` cụ thể. [Helpers](tests/playwright/fixtures/fr03.ts) định vị form bước 1, thu sự kiện validation và kiểm chính phím Tab trên trang đối chứng ở runtime.
+- [Probe slice 1](artifacts/hw04/runs/2026-12-08T09-01-58-852Z-fr03-slice1-b1085a/inspection.json) có quan sát 3/3 browser. Đối chứng Tab nhận button trên Chromium/Firefox và nhận `BODY` trên WebKit hiện tại. Đã xác minh feasibility của hai ca nhập liệu ở bước 2, dọn 3/3 tài khoản, SQLite gốc giữ nguyên. Audit `AI-016` / `D-010` / `V-009`. Mốc nghiệp vụ vẫn **0 specs**, **0 lượt functional**, **0/8 commit**.
+
+## FR-03 — Review slice 1 sau lượt Chromium ngày 2026-12-08
+
+- Người dùng duyệt plan cập nhật, 03-23/24, dữ liệu/helpers và triển khai slice 1 tại audit `D-011`. [Spec slice 1](tests/playwright/specs/FR-03/fr03-request.spec.ts) phát sinh sáu ca từ JSON có `slice=request`. Locator email/submit đúng form, thu `invalid`/submit/POST/dialog và giữ đối chứng Tab runtime. Oracle 03-15 là thiếu ký tự đặc biệt bắt buộc từ FR-01.
+- TypeScript, **7/7 runner checks** và discovery **6 ID mỗi project** qua. Lượt Chromium cô lập [637be515](artifacts/hw04/runs/2026-12-08T09-28-17-418Z-637be515/run.json) có **2 passed, 4 failed, 0 blocked**. Passed 03-03/03-20. Failed SUT 03-01/03-02/03-04/03-21. SQLite test `quick_check=ok`, SHA-256 SQLite gốc giữ nguyên. Chưa chạy functional slice 1 trên Firefox/WebKit.
+- Đã mở [HTML report](artifacts/hw04/runs/2026-12-08T09-28-17-418Z-637be515/FR-03/chromium/html/index.html) trong Chromium và xác minh tiêu đề có MSSV, timestamp ISO và sáu case. Bộ đối soát runner báo lỗi vì thứ tự ID summary/detail khác nhau. [Đối soát độc lập theo ID](artifacts/hw04/runs/2026-12-08T09-28-17-418Z-637be515/independent-reconciliation.json) xác nhận 6/6 case, verdict, attempt và 12 liên kết attachment.
+- [Review script, triage và proposed fixes](docs/hw04/fr03-slice1-review.md) chờ người dùng review. Audit riêng `AI-017` / `D-011` / `C-011` / `V-010`. Chưa áp dụng bản sửa framework phát hiện từ lượt chạy, chưa commit và chưa triển khai slice 2. Mốc commit nghiệp vụ **0/8**.
+
+## FR-03 — Sửa đối soát report slice 1 ngày 2026-12-08
+
+- Phê duyệt `D-012`. [Bộ đối soát](tests/playwright/scripts/report-reconciliation.mjs) lập chỉ mục case ID duy nhất trong JSON, HTML summary và detail. Đối chiếu tập ID theo từng file và so project, outcome và attempts theo case ID. Kiểm attachment trong cả summary và detail.
+- [Runner regression](tests/playwright/checks/runner.test.mjs) qua **33/33 checks**, gồm report khác thứ tự và các sai lệch thật về ID, project, outcome, attempt và attachment. TypeScript qua. Đọc lại thêm **37/37 report framework** có sẵn.
+- [Kết quả đối soát lại](artifacts/hw04/runs/2026-12-08T09-28-17-418Z-637be515/reconciliation-recheck-v011.json) xác nhận report Chromium slice 1 có **6 case, 6 attempts, 12 liên kết attachment** và kết quả **2 passed, 4 failed**. Giữ nguyên manifest và 50 tệp evidence đã có, kiểm bằng SHA-256. Đối soát lại là đọc report cũ, không chạy lại SUT.
+- Audit riêng `AI-018` / `D-012` / `C-012` / `V-011`. Chưa commit hoặc triển khai slice 2.
+
+## FR-03 — Validate slice 1 trên ba browser ngày 2026-12-08
+
+- Người dùng duyệt bản sửa reconciliation và lượt functional cho ba browser tại `D-013`. TypeScript và 33/33 runner checks qua. Discovery và báo cáo runtime đều đủ 6 ID/project. [Manifest lượt matrix](artifacts/hw04/runs/2026-12-08T09-54-56-931Z-eff91064/run.json)
+- Chromium 2 passed/4 failed, Firefox 2 passed/4 failed, WebKit 1 passed/4 failed/1 skipped. Business verdict 5 pass, 12 fail SUT, 1 environment issue. 03-01/02/04/21 cùng fail trên cả ba. WebKit 03-20 skipped do form đối chứng runtime giữ focus ở `BODY`. Không có blocked nghiệp vụ. [Phân loại theo ID và browser](artifacts/hw04/runs/2026-12-08T09-54-56-931Z-eff91064/matrix-triage.json)
+- [Đối soát CLI](artifacts/hw04/runs/2026-12-08T09-54-56-931Z-eff91064/report-recheck.json) qua 3/3 report, 18 attempts, 36 liên kết attachment. [Xác minh HTML](artifacts/hw04/runs/2026-12-08T09-54-56-931Z-eff91064/report-verification.json) kiểm MSSV, ISO timestamp, ID và số lượng hiển thị. SQLite test `quick_check=ok`, hai user seed và 0 reset code, SQLite gốc giữ nguyên.
+- [Review script và findings xuyên browser](docs/hw04/fr03-slice1-matrix-review.md) ghi bốn sai khác SRS, bằng chứng và giới hạn locator cần theo dõi. Audit `AI-019` / `D-013` / `V-012`. Chưa sửa spec/SUT, commit hoặc triển khai slice 2.
 
 ## Lệnh chạy lại
 
