@@ -1,0 +1,68 @@
+[
+  {
+    "id": "03-01",
+    "slice": "request",
+    "title": "Mở bước lấy OTP từ trang đăng nhập",
+    "oracleRef": ["FR-03", "FR-22"],
+    "inputs": { "startPath": "/login" },
+    "expected": {
+      "path": "/forgot-password",
+      "requestFormVisible": true,
+      "currentStep": 1,
+      "totalSteps": 2
+    }
+  },
+  {
+    "id": "03-02",
+    "slice": "request",
+    "title": "Quay lại đăng nhập từ bước lấy OTP",
+    "oracleRef": ["FR-03"],
+    "inputs": { "startPath": "/forgot-password" },
+    "expected": { "backActionVisible": true, "path": "/login" }
+  },
+  {
+    "id": "03-03",
+    "slice": "request",
+    "title": "Không cấp OTP khi email rỗng",
+    "oracleRef": ["FR-03"],
+    "inputs": { "startPath": "/forgot-password", "email": "" },
+    "expected": {
+      "valueMissing": true,
+      "invalidEvent": true,
+      "requestCount": 0,
+      "requestFormVisible": true,
+      "otpVisible": false
+    }
+  },
+  {
+    "id": "03-04",
+    "slice": "request",
+    "title": "Ô email nhận diện địa chỉ sai định dạng",
+    "oracleRef": ["FR-03", "FR-22"],
+    "inputs": { "startPath": "/forgot-password", "email": "no-at-sign" },
+    "expected": {
+      "emailType": "email",
+      "typeMismatch": true,
+      "invalidEvent": true,
+      "requestCount": 0,
+      "requestFormVisible": true,
+      "otpVisible": false
+    }
+  },
+  {
+    "id": "03-20",
+    "slice": "request",
+    "title": "Tab từ email đến nút lấy mã OTP",
+    "oracleRef": ["FR-21"],
+    "inputs": { "startPath": "/forgot-password", "key": "Tab" },
+    "expected": { "focusedControl": "requestSubmit" }
+  },
+  {
+    "id": "03-21",
+    "slice": "request",
+    "title": "Nhãn email hiển thị dấu bắt buộc",
+    "oracleRef": ["FR-22"],
+    "inputs": { "startPath": "/forgot-password" },
+    "expected": { "requiredMarker": "*" }
+  }
+]
