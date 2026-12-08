@@ -17,6 +17,8 @@
 | Audit framework | Hoàn tất review | Audit `AI-009` / `V-003`. Lượt audit trước khi sửa đạt **9/9**, kiểm hiển thị **9/9** HTML report. |
 | Snapshot HW04 | Đã commit cục bộ | Phê duyệt `D-004`. Hash và kiểm tra trước commit được ghi bên dưới. |
 | Sửa framework theo V-003 | Đã commit cục bộ, smoke mới bị chặn | Phê duyệt `D-005` và `D-006`, kiểm tra `V-005` và `V-006`. **7/7** regression checks, discovery **9/9**, đối soát **28/28** HTML/JSON cũ. Sandbox chặn bind loopback trước khi dựng SUT. |
+| Tái lập framework từ Git HEAD | Đã xác minh | `D-007` / `V-007`. Worktree sạch từ `fdac795`, smoke **9/9**, đối soát **9/9** report và kiểm trực tiếp **9/9** HTML. |
+| Framework V1 | Đã được người dùng phê duyệt | `D-008`. Baseline `fdac795faeb8f5a8349a22b62c3954ff392b113d`, dựa trên `V-007`. |
 | Functional test FR-03, FR-07, FR-15 | Chờ phê duyệt | **0** ca nghiệp vụ triển khai hoặc thực thi. Theo checkpoints trong [playwright-automation](.agents/skills/playwright-automation/SKILL.md). |
 
 ## Snapshot đã phê duyệt
@@ -58,7 +60,15 @@
 | Preflight browser và SUT | `d0084e8f139e5538ac297de915103ed57a5f4daf` | TypeScript, cú pháp, 4 regression checks và discovery 9/9. |
 | Đối soát HTML và JSON | `ad89c78d686c303c068404411a72ab423a900941` | TypeScript, cú pháp, 7 regression checks và đối soát 28/28 report cũ. |
 
-Đã đọc staged diff và chạy `git diff --cached --check` cùng Gitleaks trước từng commit. Các commit trên ghi nhận thay đổi framework. Mốc commit cho ca nghiệp vụ vẫn là **0/8**. Smoke end-to-end vẫn chờ môi trường có quyền loopback và khởi chạy browser.
+Đã đọc staged diff và chạy `git diff --cached --check` cùng Gitleaks trước từng commit. Các commit trên ghi nhận thay đổi framework. Mốc commit cho ca nghiệp vụ vẫn là **0/8**. Smoke end-to-end từ committed HEAD được xác minh ở lượt bên dưới.
+
+## Xác minh từ worktree sạch ngày 2026-12-08
+
+- Detached worktree từ `fdac795faeb8f5a8349a22b62c3954ff392b113d` sạch trước và sau lượt chạy. Cài dependency từ lockfiles và tải browser vào worktree mới. Lượt chạy dùng Node `26.13.1`, npm `11.20.0` và Playwright `1.65.1` trên Darwin arm64. TypeScript, 7 regression checks và smoke **9/9** đều đạt. [Log thực thi](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/clean-worktree-execution.log)
+- [Manifest](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/run.json) ghi `dirty: false`, đúng revision và 75 hash đầu vào khớp Git. Cả 9 cặp tự đối soát thành công, [đối soát độc lập](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/offline-reconciliation.json) đạt 9/9. [Kiểm HTML trong Chromium](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/report-verification.json) xác nhận MSSV, ISO timestamp trùng manifest và một ca pass trên mỗi report.
+- [Xác minh nguồn và SQLite](artifacts/hw04/runs/2026-12-07T17-21-20-473Z-b9dcfaa1/worktree-verification.json) ghi SQLite test `quick_check: ok`, seed 3 danh mục và 5 sản phẩm, SQLite gốc khớp blob `cd80616a97776b6fc283a58e2e53ae3516dc813f` ở cả hai checkout. Report, log và bản sao SUT không kèm dependencies đã được lưu dưới `artifacts/hw04/`. Đường dẫn tuyệt đối trong manifest là đường dẫn tại thời điểm chạy. Worktree đã gỡ đăng ký khỏi Git. macOS từ chối xóa một số thư mục app-data do Firefox tạo. Functional tests vẫn chờ phê duyệt riêng.
+
+Người dùng phê duyệt **Framework V1** tại `fdac795faeb8f5a8349a22b62c3954ff392b113d` dựa trên `V-007`. Giới hạn cleanup của lượt xác minh vẫn còn một số thư mục app-data của Firefox trên đĩa do macOS từ chối xóa. Git đã gỡ đăng ký worktree tạm và bằng chứng đã được lưu ở checkout chính. Phê duyệt này chỉ áp dụng cho framework. Các ca nghiệp vụ FR-03, FR-07 và FR-15 vẫn chờ checkpoint riêng.
 
 ## Lệnh chạy lại
 
