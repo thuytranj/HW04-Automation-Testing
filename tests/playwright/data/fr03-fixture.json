@@ -1,0 +1,13 @@
+{
+  "emailDomain": "example.test",
+  "emailPrefix": "hw04-23120367",
+  "account": {
+    "namePrefix": "HW04 User",
+    "initialPassword": "Hw04Init!99"
+  },
+  "seededAdmin": {
+    "email": "admin@eshop.com",
+    "passwordEnv": "HW04_ADMIN_PASSWORD",
+    "defaultPassword": "Admin123!"
+  }
+}

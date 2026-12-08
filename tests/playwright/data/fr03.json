@@ -64,5 +64,67 @@
     "oracleRef": ["FR-22"],
     "inputs": { "startPath": "/forgot-password" },
     "expected": { "requiredMarker": "*" }
+  },
+  {
+    "id": "03-05",
+    "slice": "otp",
+    "title": "Từ chối cấp OTP với email chưa đăng ký",
+    "oracleRef": ["FR-03"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "U" },
+    "expected": {
+      "requestFormVisible": true,
+      "resetFormVisible": false,
+      "otpVisible": false
+    }
+  },
+  {
+    "id": "03-06",
+    "slice": "otp",
+    "title": "Cấp mã OTP sáu chữ số cho email đã đăng ký",
+    "oracleRef": ["FR-03"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "A" },
+    "expected": { "otpPattern": "^[0-9]{6}$" }
+  },
+  {
+    "id": "03-07",
+    "slice": "otp",
+    "title": "Hiển thị chỉ báo bước hai khi vào form đặt lại mật khẩu",
+    "oracleRef": ["FR-03", "FR-22"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "A" },
+    "expected": { "currentStep": 2, "totalSteps": 2 }
+  },
+  {
+    "id": "03-08",
+    "slice": "otp",
+    "title": "Form đặt lại mật khẩu có hai ô mật khẩu phân biệt và che ký tự",
+    "oracleRef": ["FR-03", "FR-22"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "A" },
+    "expected": {
+      "newPasswordType": "password",
+      "confirmPasswordType": "password"
+    }
+  },
+  {
+    "id": "03-19",
+    "slice": "otp",
+    "title": "Chuyển sang form đặt lại mật khẩu và hiển thị OTP demo khi xin mã hợp lệ",
+    "oracleRef": ["FR-03"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "A" },
+    "expected": {
+      "requestFormVisible": false,
+      "resetFormVisible": true,
+      "otpVisible": true
+    }
+  },
+  {
+    "id": "03-22",
+    "slice": "otp",
+    "title": "Hiển thị lỗi inline phía trên nút lấy mã khi email chưa đăng ký",
+    "oracleRef": ["FR-22"],
+    "inputs": { "startPath": "/forgot-password", "fixtureType": "U" },
+    "expected": {
+      "inlineErrorAboveSubmit": true,
+      "requestFormVisible": true
+    }
   }
 ]
