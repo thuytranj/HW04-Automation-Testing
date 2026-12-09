@@ -3,7 +3,7 @@
 ## Run and reconcile
 
 - Preflight the approved revision, runtime, browser binaries, target, authentication, fixtures and isolation. Check discovery against the feature/browser matrix. If a check fails, log which run units it prevents.
-- Record actual run start time, runner status, exit code, revision, browser/project, selected cases and retries. Use distinct artifact paths per required run unit. Open each resulting report and verify visible attribution, counts and evidence links using the configured reporter. Reconcile distinct case IDs and actual case × browser outcomes separately. Identify units that never started and cases without a business verdict.
+- Record actual run start time, runner status, exit code, revision, browser/project, selected cases and retries. Use distinct artifact paths per required run unit. Open each resulting report and verify visible attribution, counts and evidence links using the configured reporter. Reconcile distinct case IDs across JSON, HTML summary and HTML detail by unique case ID rather than positional array order, and track actual case × browser outcomes separately. Verify SHA-256 hashes of all execution inputs (SUT source, lockfiles, runner, data, fixtures and specs) against the target revision before reusing pre-commit run evidence. Identify units that never started and cases without a business verdict.
 
 ## Triage
 
@@ -19,7 +19,11 @@ Record this verdict alongside raw runner status. Keep the first failure and retr
 
 ## Defect evidence
 
-For a confirmed mismatch, draft one defect per supported root cause with case and requirement IDs, revision, browser, environment, reproduction, expected, observed actual, severity and evidence links. Keep static suspicions separate. Review logs, screenshots and traces for disclosure. Obtain missing evidence through an authorized reproduction or record the gap. Preserve genuine runner artifacts and label any redacted excerpts.
+For a confirmed mismatch, draft one defect per supported root cause with case and requirement IDs, revision, browser, environment, reproduction, expected, observed actual, severity and evidence links. Keep static suspicions separate. Review logs, HTML reports, screenshots, `results.json` and trace archives for credential or token leaks before review or publication. Obtain missing evidence through an authorized reproduction or record the gap. Preserve genuine runner artifacts and label any redacted excerpts.
+
+## Artifact retention
+
+Preserve `runs/`, browsers, logs, isolated DBs, manifests, source copies and private audit records. Only after human approval, reclaim disk space by removing copied dependencies (`node_modules`) inside finished isolated SUT copies—never follow symlinks, use `git clean`, or touch workspace dependencies—then re-verify retained evidence, report reconciliation and hashes.
 
 ## HW04 submission check
 
