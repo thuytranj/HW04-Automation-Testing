@@ -126,5 +126,69 @@
       "inlineErrorAboveSubmit": true,
       "requestFormVisible": true
     }
+  },
+  {
+    "id": "03-16",
+    "slice": "reset",
+    "title": "Không gửi đặt lại mật khẩu khi bỏ trống mã OTP",
+    "oracleRef": ["FR-03"],
+    "inputs": {
+      "startPath": "/forgot-password",
+      "fixtureType": "A",
+      "otp": "",
+      "newPassword": "Ab1!xyZ2",
+      "confirmPassword": "Ab1!xyZ2"
+    },
+    "expected": {
+      "targetField": "otp",
+      "valueMissing": true,
+      "invalidEvent": true,
+      "requestCount": 0,
+      "resetFormVisible": true
+    }
+  },
+  {
+    "id": "03-18",
+    "slice": "reset",
+    "title": "Không gửi đặt lại mật khẩu khi bỏ trống mật khẩu mới",
+    "oracleRef": ["FR-03"],
+    "inputs": {
+      "startPath": "/forgot-password",
+      "fixtureType": "A",
+      "useIssuedOtp": true,
+      "newPassword": "",
+      "confirmPassword": "Ab1!xyZ2"
+    },
+    "expected": {
+      "targetField": "newPassword",
+      "valueMissing": true,
+      "invalidEvent": true,
+      "requestCount": 0,
+      "resetFormVisible": true
+    }
+  },
+  {
+    "id": "03-23",
+    "slice": "reset",
+    "title": "Ô OTP nhận đủ sáu chữ số kể cả số 0 ở đầu",
+    "oracleRef": ["FR-03"],
+    "inputs": {
+      "startPath": "/forgot-password",
+      "fixtureType": "A",
+      "otp": "012345"
+    },
+    "expected": { "otpValue": "012345" }
+  },
+  {
+    "id": "03-24",
+    "slice": "reset",
+    "title": "Ô mật khẩu mới giữ nguyên ký tự đặc biệt hợp lệ",
+    "oracleRef": ["FR-03", "FR-01"],
+    "inputs": {
+      "startPath": "/forgot-password",
+      "fixtureType": "A",
+      "newPassword": "Ab1!xyZ2"
+    },
+    "expected": { "newPasswordValue": "Ab1!xyZ2" }
   }
 ]

@@ -18,6 +18,7 @@ for (const row of fr03Data) {
 
 export const requestCases = fr03Data.filter(row => row.slice === 'request');
 export const otpCases = fr03Data.filter(row => row.slice === 'otp');
+export const resetCases = fr03Data.filter(row => row.slice === 'reset');
 
 export type OwnedAccount = {
   id: number;
@@ -117,7 +118,13 @@ export async function findInlineErrorAboveSubmit(form: Locator, submit: Locator)
   return { hasInlineError: texts.length > 0, texts };
 }
 
-export async function observeEmailSubmission(page: Page, email: Locator, submit: Locator, requestUrl: string) {
+async function observeFormSubmission(
+  page: Page,
+  targetField: Locator,
+  submit: Locator,
+  requestUrl: string,
+  errorMessage: string,
+) {
   const matches = (request: Request) => request.method() === 'POST' && request.url() === requestUrl;
   let requestCount = 0;
   const dialogs: string[] = [];
@@ -139,8 +146,8 @@ export async function observeEmailSubmission(page: Page, email: Locator, submit:
     pendingDialogs.push(dialog.dismiss());
   };
 
-  const observer = await email.evaluateHandle(node => {
-    if (!(node instanceof HTMLInputElement) || !node.form) throw new Error('FR-03 email must be in the request form');
+  const observer = await targetField.evaluateHandle((node, message) => {
+    if (!(node instanceof HTMLInputElement) || !node.form) throw new Error(message);
     const form = node.form;
     let invalidEvent = false;
     let submitEvent = false;
@@ -154,13 +161,14 @@ export async function observeEmailSubmission(page: Page, email: Locator, submit:
         submitEvent,
         valueMissing: node.validity.valueMissing,
         typeMismatch: node.validity.typeMismatch,
+        isFocused: document.activeElement === node,
       }),
       stop: () => {
         node.removeEventListener('invalid', onInvalid);
         form.removeEventListener('submit', onSubmit, true);
       },
     };
-  });
+  }, errorMessage);
   page.on('request', onRequest);
   page.on('response', onResponse);
   page.on('dialog', onDialog);
@@ -196,6 +204,14 @@ export async function observeEmailSubmission(page: Page, email: Locator, submit:
     page.off('dialog', onDialog);
     await observer.evaluate(state => state.stop()).finally(() => observer.dispose());
   }
+}
+
+export function observeEmailSubmission(page: Page, email: Locator, submit: Locator, requestUrl: string) {
+  return observeFormSubmission(page, email, submit, requestUrl, 'FR-03 email must be in the request form');
+}
+
+export function observeResetSubmission(page: Page, targetField: Locator, submit: Locator, requestUrl: string) {
+  return observeFormSubmission(page, targetField, submit, requestUrl, 'FR-03 target field must be in the reset form');
 }
 
 export async function checkTabEnvironment(page: Page) {
