@@ -1,0 +1,90 @@
+{
+  "feature": "FR-07",
+  "locale": "vi-VN",
+  "fixtures": {
+    "products": {
+      "A": {
+        "id": 5,
+        "name": "Bàn phím cơ Keychron Q1",
+        "price": 4000000,
+        "formattedPrice": "4.000.000 ₫"
+      },
+      "B": {
+        "id": 4,
+        "name": "Tai nghe AirPods Pro 2",
+        "price": 6000000,
+        "formattedPrice": "6.000.000 ₫"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "07-01",
+      "slice": "empty-and-structure",
+      "title": "empty cart shows clear message and zero rows",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/cart"
+      },
+      "expected": {
+        "path": "/cart",
+        "rowCount": 0,
+        "emptyCartPattern": "giỏ hàng.*trống|trống"
+      }
+    },
+    {
+      "id": "07-02",
+      "slice": "empty-and-structure",
+      "title": "empty cart displays illustration or icon",
+      "oracleRef": ["SRS FR-07", "SRS FR-24"],
+      "inputs": {
+        "startPath": "/cart"
+      },
+      "expected": {
+        "minIllustrationCount": 1
+      }
+    },
+    {
+      "id": "07-03",
+      "slice": "empty-and-structure",
+      "title": "empty cart continue shopping returns to home",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/cart",
+        "continueLabel": "Tiếp tục mua sắm"
+      },
+      "expected": {
+        "path": "/",
+        "minProductCards": 1
+      }
+    },
+    {
+      "id": "07-04",
+      "slice": "empty-and-structure",
+      "title": "cart table renders required five column headers",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A"]
+      },
+      "expected": {
+        "path": "/cart",
+        "headers": ["Sản phẩm", "Đơn giá", "Số lượng", "Thành tiền", "Thao tác"]
+      }
+    },
+    {
+      "id": "07-18",
+      "slice": "empty-and-structure",
+      "title": "cart page renders subpage breadcrumb outside navbar",
+      "oracleRef": ["SRS FR-23"],
+      "inputs": {
+        "startPath": "/",
+        "navigateVia": "navbar"
+      },
+      "expected": {
+        "path": "/cart",
+        "breadcrumbVisible": true
+      }
+    }
+  ]
+}
