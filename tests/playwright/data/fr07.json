@@ -199,6 +199,99 @@
       "expected": {
         "badgeCount": "2"
       }
+    },
+    {
+      "id": "07-09",
+      "slice": "quantity-total-and-delete",
+      "title": "increment button increases item quantity and recalculates line and cart totals",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B"],
+        "targetProduct": "A",
+        "incrementLabel": "+"
+      },
+      "expected": {
+        "path": "/cart",
+        "incrementVisible": true,
+        "totalAmount": "14.000.000 ₫",
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 2,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "8.000.000 ₫"
+          },
+          {
+            "product": "B",
+            "quantity": 1,
+            "unitPrice": "6.000.000 ₫",
+            "subtotal": "6.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-12",
+      "slice": "quantity-total-and-delete",
+      "title": "delete requires confirmation dialog and canceling preserves item",
+      "oracleRef": ["SRS FR-07", "SRS FR-24"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B"],
+        "targetProduct": "A",
+        "deleteLabel": "Xóa"
+      },
+      "expected": {
+        "path": "/cart",
+        "confirmationRequired": true,
+        "rowCount": 2,
+        "totalAmount": "10.000.000 ₫",
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 1,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "4.000.000 ₫"
+          },
+          {
+            "product": "B",
+            "quantity": 1,
+            "unitPrice": "6.000.000 ₫",
+            "subtotal": "6.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-15",
+      "slice": "quantity-total-and-delete",
+      "title": "cart total displays exact label Tong cong and formatted sum of two items",
+      "oracleRef": ["SRS FR-07", "SRS FR-21"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B"]
+      },
+      "expected": {
+        "path": "/cart",
+        "totalLabel": "Tổng cộng",
+        "totalAmount": "10.000.000 ₫"
+      }
+    },
+    {
+      "id": "07-16",
+      "slice": "quantity-total-and-delete",
+      "title": "non-empty cart continue shopping action returns to home",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A"],
+        "continueLabel": "Tiếp tục mua sắm"
+      },
+      "expected": {
+        "path": "/",
+        "minProductCards": 1
+      }
     }
   ]
 }

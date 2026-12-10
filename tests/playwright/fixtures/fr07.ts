@@ -20,6 +20,9 @@ export type Fr07Case = {
     products?: ProductKey[];
     continueLabel?: string;
     navigateVia?: string;
+    targetProduct?: ProductKey;
+    incrementLabel?: string;
+    deleteLabel?: string;
   };
   expected: {
     path?: string;
@@ -32,6 +35,9 @@ export type Fr07Case = {
     rows?: ExpectedCartRow[];
     totalAmount?: string;
     badgeCount?: string;
+    incrementVisible?: boolean;
+    confirmationRequired?: boolean;
+    totalLabel?: string;
   };
 };
 
@@ -62,6 +68,7 @@ export const fr07Cases = assertUniqueCases(dataset.cases);
 export const fr07Fixtures = dataset.fixtures;
 export const structureCases = fr07Cases.filter(item => item.slice === 'empty-and-structure');
 export const addAndMergeCases = fr07Cases.filter(item => item.slice === 'add-and-merge');
+export const quantityTotalDeleteCases = fr07Cases.filter(item => item.slice === 'quantity-total-and-delete');
 
 export function cartUi(page: Page) {
   const main = page.locator('main');
@@ -84,7 +91,10 @@ export function cartUi(page: Page) {
     cartRowsByProduct: (name: string) =>
       main.locator('table tbody tr').filter({ has: page.getByRole('cell', { name, exact: true }) }),
     cartTotalArea: main.locator('.text-xl'),
+    domDialog: page.locator('[role="dialog"], [role="alertdialog"], .modal'),
     continueLinkByLabel: (label: string) => main.getByRole('link', { name: label, exact: true }),
+    continueActionByLabel: (label: string) =>
+      main.getByRole('link', { name: label, exact: true }).or(main.getByRole('button', { name: label, exact: true })),
     breadcrumb: main
       .locator('nav[aria-label*="breadcrumb" i], [class*="breadcrumb" i], [data-testid*="breadcrumb" i], ol.breadcrumb')
       .or(
