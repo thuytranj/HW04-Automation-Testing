@@ -93,6 +93,96 @@
       "expected": {
         "maxAllowedLength": 255
       }
+    },
+    {
+      "id": "15-04",
+      "slice": "validation-and-category",
+      "title": "empty product name is blocked as required and creates no record",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "name": "",
+        "price": "120000",
+        "description": "San pham ten rong 15-04",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "valueMissing": true,
+        "invalidEvent": true,
+        "requestCount": 0,
+        "persistedCount": 0
+      }
+    },
+    {
+      "id": "15-07",
+      "slice": "validation-and-category",
+      "title": "empty price is rejected and creates no record",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "",
+        "description": "San pham gia rong 15-07",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 0
+      }
+    },
+    {
+      "id": "15-08",
+      "slice": "validation-and-category",
+      "title": "zero price boundary is rejected and creates no record",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "0",
+        "description": "San pham gia bang 0 15-08",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 0
+      }
+    },
+    {
+      "id": "15-09",
+      "slice": "validation-and-category",
+      "title": "negative price is rejected and creates no record",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "-1",
+        "description": "San pham gia am 15-09",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 0
+      }
+    },
+    {
+      "id": "15-10",
+      "slice": "validation-and-category",
+      "title": "minimum positive integer price 1 is accepted and persisted intact",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "1",
+        "description": "San pham gia duong bien 1 15-10",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 1,
+        "price": 1
+      }
+    },
+    {
+      "id": "15-11",
+      "slice": "validation-and-category",
+      "title": "selecting non-default category D2 persists across reload",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "120000",
+        "description": "San pham danh muc D2 15-11",
+        "categoryKey": "D2"
+      },
+      "expected": {
+        "persistedCount": 1,
+        "price": 120000
+      }
     }
   ]
 }

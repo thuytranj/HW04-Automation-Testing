@@ -28,6 +28,7 @@ export type Fr15Case = {
   inputs: {
     setupProducts?: ProductFixtureKey[];
     targetProduct?: ProductFixtureKey;
+    name?: string;
     price?: string;
     description?: string;
     categoryKey?: CategoryFixtureKey;
@@ -42,6 +43,9 @@ export type Fr15Case = {
     price?: number;
     nameLength?: number;
     maxAllowedLength?: number;
+    valueMissing?: boolean;
+    invalidEvent?: boolean;
+    requestCount?: number;
   };
 };
 
@@ -71,6 +75,70 @@ function assertUniqueCases(cases: Fr15Case[]): Fr15Case[] {
 export const fr15Cases = assertUniqueCases(dataset.cases);
 export const fr15Fixtures = dataset.fixtures;
 export const listAndCreateCases = fr15Cases.filter(item => item.slice === 'list-and-create');
+export const validationAndCategoryCases = fr15Cases.filter(item => item.slice === 'validation-and-category');
+
+export type ProductSubmissionObservation = {
+  invalidEvent: boolean;
+  valueMissing: boolean;
+  rangeUnderflow: boolean;
+  requestCount: number;
+  responseStatus: number | null;
+};
+
+export async function observeProductPostSubmission(
+  page: Page,
+  targetField: ReturnType<ReturnType<typeof adminUi>['nameInput']['first']>,
+  submitBtn: ReturnType<ReturnType<typeof adminUi>['submitBtn']['first']>,
+  productsUrl: string,
+): Promise<ProductSubmissionObservation> {
+  await targetField.evaluate(el => {
+    (window as unknown as { __hw04InvalidFired?: boolean }).__hw04InvalidFired = false;
+    el.addEventListener(
+      'invalid',
+      () => {
+        (window as unknown as { __hw04InvalidFired?: boolean }).__hw04InvalidFired = true;
+      },
+      { once: true },
+    );
+  });
+
+  let requestCount = 0;
+  let responseStatus: number | null = null;
+  const onResponse = (res: { url: () => string; request: () => { method: () => string }; status: () => number }) => {
+    if (res.url() === productsUrl && res.request().method() === 'POST') {
+      requestCount += 1;
+      responseStatus = res.status();
+    }
+  };
+  const onDialog = async (dialog: { dismiss: () => Promise<void> }) => {
+    await dialog.dismiss();
+  };
+
+  page.on('response', onResponse);
+  page.on('dialog', onDialog);
+  try {
+    await submitBtn.click();
+    await page.waitForLoadState('networkidle');
+  } finally {
+    page.off('response', onResponse);
+    page.off('dialog', onDialog);
+  }
+
+  const validity = await targetField.evaluate(el => {
+    const input = el as HTMLInputElement;
+    return {
+      invalidEvent: Boolean((window as unknown as { __hw04InvalidFired?: boolean }).__hw04InvalidFired),
+      valueMissing: input.validity.valueMissing,
+      rangeUnderflow: input.validity.rangeUnderflow,
+    };
+  });
+
+  return {
+    ...validity,
+    requestCount,
+    responseStatus,
+  };
+}
 
 export function parseStrictPrice(raw: unknown): number {
   if (raw === null || raw === undefined) {
