@@ -3,6 +3,13 @@ import rawData from '../data/fr07.json';
 
 export type ProductKey = keyof typeof rawData.fixtures.products;
 
+export type ExpectedCartRow = {
+  product: ProductKey;
+  quantity: number;
+  unitPrice: string;
+  subtotal: string;
+};
+
 export type Fr07Case = {
   id: string;
   slice: string;
@@ -22,6 +29,9 @@ export type Fr07Case = {
     minProductCards?: number;
     headers?: string[];
     breadcrumbVisible?: boolean;
+    rows?: ExpectedCartRow[];
+    totalAmount?: string;
+    badgeCount?: string;
   };
 };
 
@@ -51,6 +61,7 @@ function assertUniqueCases(cases: Fr07Case[]): Fr07Case[] {
 export const fr07Cases = assertUniqueCases(dataset.cases);
 export const fr07Fixtures = dataset.fixtures;
 export const structureCases = fr07Cases.filter(item => item.slice === 'empty-and-structure');
+export const addAndMergeCases = fr07Cases.filter(item => item.slice === 'add-and-merge');
 
 export function cartUi(page: Page) {
   const main = page.locator('main');
@@ -70,6 +81,9 @@ export function cartUi(page: Page) {
       .locator('img, svg'),
     cartHeaders: main.locator('table thead th'),
     cartRows: main.locator('table tbody tr'),
+    cartRowsByProduct: (name: string) =>
+      main.locator('table tbody tr').filter({ has: page.getByRole('cell', { name, exact: true }) }),
+    cartTotalArea: main.locator('.text-xl'),
     continueLinkByLabel: (label: string) => main.getByRole('link', { name: label, exact: true }),
     breadcrumb: main
       .locator('nav[aria-label*="breadcrumb" i], [class*="breadcrumb" i], [data-testid*="breadcrumb" i], ol.breadcrumb')

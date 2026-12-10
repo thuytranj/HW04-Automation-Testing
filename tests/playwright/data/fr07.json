@@ -85,6 +85,120 @@
         "path": "/cart",
         "breadcrumbVisible": true
       }
+    },
+    {
+      "id": "07-05",
+      "slice": "add-and-merge",
+      "title": "adding single product creates one row with quantity 1 and formatted price",
+      "oracleRef": ["SRS FR-07", "SRS FR-21"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A"]
+      },
+      "expected": {
+        "path": "/cart",
+        "rowCount": 1,
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 1,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "4.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-06",
+      "slice": "add-and-merge",
+      "title": "adding same product consecutively merges into one row with quantity 2",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "A"]
+      },
+      "expected": {
+        "path": "/cart",
+        "rowCount": 1,
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 2,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "8.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-07",
+      "slice": "add-and-merge",
+      "title": "adding two distinct products creates two separate rows",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B"]
+      },
+      "expected": {
+        "path": "/cart",
+        "rowCount": 2,
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 1,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "4.000.000 ₫"
+          },
+          {
+            "product": "B",
+            "quantity": 1,
+            "unitPrice": "6.000.000 ₫",
+            "subtotal": "6.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-08",
+      "slice": "add-and-merge",
+      "title": "adding interleaved products merges same product into existing row",
+      "oracleRef": ["SRS FR-07"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B", "A"]
+      },
+      "expected": {
+        "path": "/cart",
+        "rowCount": 2,
+        "totalAmount": "14.000.000 ₫",
+        "rows": [
+          {
+            "product": "A",
+            "quantity": 2,
+            "unitPrice": "4.000.000 ₫",
+            "subtotal": "8.000.000 ₫"
+          },
+          {
+            "product": "B",
+            "quantity": 1,
+            "unitPrice": "6.000.000 ₫",
+            "subtotal": "6.000.000 ₫"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07-17",
+      "slice": "add-and-merge",
+      "title": "navbar cart link shows quantity badge after adding items",
+      "oracleRef": ["SRS FR-23", "SRS FR-24"],
+      "inputs": {
+        "startPath": "/",
+        "products": ["A", "B"]
+      },
+      "expected": {
+        "badgeCount": "2"
+      }
     }
   ]
 }
