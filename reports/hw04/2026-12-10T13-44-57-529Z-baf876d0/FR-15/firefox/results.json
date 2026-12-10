@@ -1,0 +1,1299 @@
+{
+  "config": {
+    "argv": [
+      "<home>/.nvm/versions/node/v24.23.0/bin/node",
+      "<workspace>/tests/playwright/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project",
+      "firefox"
+    ],
+    "configFile": "<workspace>/tests/playwright/playwright.config.ts",
+    "rootDir": "<workspace>/tests/playwright/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "operator": "Run by: 23120367",
+      "startedAt": "2026-12-10T13:45:45.136Z",
+      "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+      "feature": "FR-15",
+      "browser": "firefox",
+      "runKind": "Functional tests",
+      "locale": "vi-VN",
+      "sourceRevision": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T13:45:45.136Z",
+          "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+          "feature": "FR-15",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-15/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T13:45:45.136Z",
+          "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+          "feature": "FR-15",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-15/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T13:45:45.136Z",
+          "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+          "feature": "FR-15",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-15/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T13:45:45.136Z",
+          "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+          "feature": "FR-15",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "snapshotDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": "**/FR-15/**/*.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "browserName": "firefox",
+          "launchOptions": {
+            "env": {
+              "ANTIGRAVITY_AGENT": "1",
+              "NVM_INC": "<home>/.nvm/versions/node/v24.23.0/include/node",
+              "VSCODE_CRASH_REPORTER_PROCESS_TYPE": "extensionHost",
+              "NODE": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "ANTIGRAVITY_CONVERSATION_ID": "a9d75cf2-b190-4d37-8614-a4aa6bf93664",
+              "SSL_CERT_FILE": "/etc/ssl/cert.pem",
+              "INIT_CWD": "<workspace>",
+              "NVM_CD_FLAGS": "-q",
+              "TERM": "dumb",
+              "SHELL": "/bin/zsh",
+              "TMPDIR": "/var/folders/gj/vqdgggfd2fjbqf92lcy9wt500000gn/T/",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "npm_config_global_prefix": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_APP_DATA_DIR": "<home>/.gemini/antigravity",
+              "CONDA_SHLVL": "1",
+              "CONDA_PROMPT_MODIFIER": "(base) ",
+              "VSCODE_NODE_COMPILE_CACHE_ROOT": "/Applications/Visual Studio Code.app/Contents/Resources/app/node-compile-cache",
+              "FPATH": "<home>/.oh-my-zsh/plugins/git:<home>/.oh-my-zsh/functions:<home>/.oh-my-zsh/completions:<home>/.oh-my-zsh/custom/functions:<home>/.oh-my-zsh/custom/completions:<home>/.oh-my-zsh/cache/completions:<home>/.docker/completions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "COLOR": "1",
+              "VSCODE_NODE_COMPILE_CACHE_KIND": "extension-host",
+              "npm_config_noproxy": "",
+              "npm_config_local_prefix": "<workspace>/tests/playwright",
+              "ZSH": "<home>/.oh-my-zsh",
+              "GIT_EDITOR": "false",
+              "_CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "USER": "thuytran",
+              "NVM_DIR": "<home>/.nvm",
+              "LS_COLORS": "di=1;36:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43",
+              "COMMAND_MODE": "unix2003",
+              "npm_config_globalconfig": "<workspace>/tests/playwright/etc/npmrc",
+              "CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.WA4K37GYK4/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x0",
+              "npm_execpath": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "ELECTRON_RUN_AS_NODE": "1",
+              "ANTIGRAVITY_LS_VERSION": "cli-2.39.0",
+              "LSCOLORS": "Gxfxcxdxbxegedabagacad",
+              "ANTIGRAVITY_VSCODE_HOST": "1",
+              "PATH": "<workspace>/tests/playwright/node_modules/.bin:<workspace>/tests/node_modules/.bin:<workspace>/node_modules/.bin:<home>/Workspace/node_modules/.bin:<home>/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:<home>/.gemini/antigravity/bin:/Applications/Android Studio.app/Contents/jbr/Contents/Home/bin:<home>/.local/bin:<home>/Library/Android/sdk/platform-tools:<home>/.antigravity-ide/antigravity-ide/bin:/opt/homebrew/Caskroom/miniconda/base/bin:/opt/homebrew/Caskroom/miniconda/base/condabin:<home>/Library/TinyTeX/bin/universal-darwin:/Library/PostgreSQL/18/bin:<home>/.antigravity/antigravity/bin:<home>/.nvm/versions/node/v24.23.0/bin:/opt/homebrew/bin:<home>/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/opt/homebrew/bin:<home>/.docker/bin:<home>/go/bin",
+              "npm_package_json": "<workspace>/tests/playwright/package.json",
+              "_": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_userconfig": "<home>/.npmrc",
+              "npm_config_init_module": "<home>/.npm-init.js",
+              "__CFBundleIdentifier": "com.microsoft.VSCode",
+              "CONDA_PREFIX": "/opt/homebrew/Caskroom/miniconda/base",
+              "npm_command": "test",
+              "PWD": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_SOURCE_METADATA": "{\"tool\":{\"conversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"stepIndex\":657, \"toolCall\":{\"id\":\"call_16027752261415272451\", \"name\":\"run_command\", \"argumentsJson\":\"{\\\"BypassSandbox\\\":true,\\\"CommandLine\\\":\\\"npm --prefix tests/playwright test -- --feature FR-15\\\",\\\"NotificationTimeoutSeconds\\\":180,\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run final FR-15 3-browser matrix\\\"}\"}}, \"conversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"stepIndex\":657, \"rootConversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"contentKind\":\"CONTENT_KIND_CONVERSATION\"}",
+              "VSCODE_HANDLES_UNCAUGHT_ERRORS": "true",
+              "JAVA_HOME": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+              "npm_lifecycle_event": "test",
+              "EDITOR": "vi",
+              "VSCODE_ESM_ENTRYPOINT": "vs/workbench/api/node/extensionHostProcess",
+              "P9K_SSH": "0",
+              "npm_package_name": "hw04-playwright",
+              "USERPROFILE": "<home>",
+              "LANG": "C.UTF-8",
+              "AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP": "1",
+              "npm_config_npm_version": "11.21.3",
+              "NODE_USE_SYSTEM_CA": "1",
+              "XPC_FLAGS": "0x0",
+              "npm_package_engines_node": ">=22.12.0",
+              "ANTIGRAVITY_CSRF_TOKEN": "5dfdbb95-09cd-4c14-8e5b-9bd9740fcf55",
+              "MACH_PORT_RENDEZVOUS_PEER_VALDATION": "1",
+              "npm_config_node_gyp": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "npm_package_version": "1.0.0",
+              "_CONDA_ROOT": "/opt/homebrew/Caskroom/miniconda/base",
+              "XPC_SERVICE_NAME": "application.com.microsoft.VSCode.120611629.120611635",
+              "SHLVL": "1",
+              "HOME": "<home>",
+              "ANTIGRAVITY_TRAJECTORY_ID": "92d94d24-c281-4cb4-8410-563ec20e6159",
+              "ANTIGRAVITY_LS_ADDRESS": "localhost:60867",
+              "VSCODE_NLS_CONFIG": "{\"userLocale\":\"en-us\",\"osLocale\":\"en-vn\",\"resolvedLanguage\":\"en\",\"defaultMessagesFile\":\"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json\",\"locale\":\"en-us\",\"availableLanguages\":{},\"regionalLocale\":\"en-vn\"}",
+              "APPLICATION_INSIGHTS_NO_STATSBEAT": "true",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "npm_config_cache": "<home>/.npm",
+              "ANTIGRAVITY_AUTH_SUCCESS_APP": "vscode",
+              "LOGNAME": "thuytran",
+              "LESS": "-R",
+              "CONDA_PYTHON_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/python",
+              "npm_lifecycle_script": "node scripts/run-matrix.mjs functional",
+              "ANTIGRAVITY_AGENTAPI_EXE": "<home>/.gemini/bin/agy",
+              "AGY_ENABLE_HUB": "1",
+              "VSCODE_IPC_HOOK": "<home>/Library/Application Support/Code/1.14-main.sock",
+              "VSCODE_CODE_CACHE_PATH": "<home>/Library/Application Support/Code/CachedData/b26542a094470aaf60ce086474e7ff20588b3d0f",
+              "NVM_BIN": "<home>/.nvm/versions/node/v24.23.0/bin",
+              "CONDA_DEFAULT_ENV": "base",
+              "npm_config_user_agent": "npm/11.21.3 node/v24.23.0 darwin arm64 workspaces/false",
+              "ANTIGRAVITY_PROJECT_ID": "348d9d25-a8ee-4956-a30b-e0ec51b453a6",
+              "VSCODE_PID": "5451",
+              "INFOPATH": "/opt/homebrew/share/info:",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "OSLogRateLimit": "64",
+              "GIT_PAGER": "cat",
+              "VSCODE_L10N_BUNDLE_LOCATION": "",
+              "VSCODE_CWD": "/",
+              "NODE_EXTRA_CA_CERTS": "/etc/ssl/cert.pem",
+              "npm_node_execpath": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_prefix": "<workspace>/tests/playwright",
+              "PLAYWRIGHT_BROWSERS_PATH": "<workspace>/artifacts/hw04/browsers",
+              "HW04_RUN_ID": "2026-12-10T13-44-57-529Z-baf876d0",
+              "HW04_MODE": "functional",
+              "HW04_FEATURE": "FR-15",
+              "HW04_BROWSER": "firefox",
+              "HW04_STARTED_AT": "2026-12-10T13:45:45.136Z",
+              "HW04_OUTPUT": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox",
+              "HW04_REVISION": "21bf73bdacb3d75f190d48c8b19d6b54c0d360c6",
+              "HW04_WEB_URL": "http://127.0.0.1:65404",
+              "HW04_ADMIN_URL": "http://127.0.0.1:65405",
+              "HW04_API_URL": "http://127.0.0.1:65406/api",
+              "HW04_FIREFOX_APP_DATA": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/firefox-app-data",
+              "CFFIXED_USER_HOME": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/firefox-app-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html",
+          "title": "Functional tests · FR-15 · firefox · Run by: 23120367 · 2026-12-10T13:45:45.136Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "FR-15/fr15-edit-and-delete.spec.ts",
+      "file": "FR-15/fr15-edit-and-delete.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "15-12 editing target product updates row before and after reload and persists fields",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10026,
+                  "error": {
+                    "message": "Error: Giá sản phẩm P trên UI ngay sau lưu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\nExpected substring: \u001b[32m\"1\u001b[7m5\u001b[27m0000\"\u001b[39m\nReceived string:    \u001b[31m\"1\u001b[7m2\u001b[27m0000\u001b[7m ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Giá sản phẩm P trên UI ngay sau lưu locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">120000 ₫</td>\u001b[22m\n\u001b[2m       - unexpected value \"120000 ₫\"\u001b[22m\n",
+                    "stack": "Error: Giá sản phẩm P trên UI ngay sau lưu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\nExpected substring: \u001b[32m\"1\u001b[7m5\u001b[27m0000\"\u001b[39m\nReceived string:    \u001b[31m\"1\u001b[7m2\u001b[27m0000\u001b[7m ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Giá sản phẩm P trên UI ngay sau lưu locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">120000 ₫</td>\u001b[22m\n\u001b[2m       - unexpected value \"120000 ₫\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:62:102",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                      "column": 102,
+                      "line": 62
+                    },
+                    "snippet": "  60 |         updatedName,\n  61 |       );\n> 62 |       await expect.soft(rowBeforeReload.locator('td').nth(2), 'Giá sản phẩm P trên UI ngay sau lưu').toContainText(\n     |                                                                                                      ^\n  63 |         updatedPrice,\n  64 |       );\n  65 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                        "column": 102,
+                        "line": 62
+                      },
+                      "message": "Error: Giá sản phẩm P trên UI ngay sau lưu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\nExpected substring: \u001b[32m\"1\u001b[7m5\u001b[27m0000\"\u001b[39m\nReceived string:    \u001b[31m\"1\u001b[7m2\u001b[27m0000\u001b[7m ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Giá sản phẩm P trên UI ngay sau lưu locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-54f1c4cc7134-P\"]') }).locator('td').nth(2)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">120000 ₫</td>\u001b[22m\n\u001b[2m       - unexpected value \"120000 ₫\"\u001b[22m\n\n\n  60 |         updatedName,\n  61 |       );\n> 62 |       await expect.soft(rowBeforeReload.locator('td').nth(2), 'Giá sản phẩm P trên UI ngay sau lưu').toContainText(\n     |                                                                                                      ^\n  63 |         updatedPrice,\n  64 |       );\n  65 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:62:102"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:45:45.725Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-d5dce--reload-and-persists-fields-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-d5dce--reload-and-persists-fields-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                    "column": 102,
+                    "line": 62
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5de69fc31fca993f4940-93618699295087731473",
+          "file": "FR-15/fr15-edit-and-delete.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-13 editing target product P leaves non-target product Q unchanged before and after reload",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 8117,
+                  "error": {
+                    "message": "Error: Tên sản phẩm ngoài đích Q không được bị đổi trước reload\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\nExpected: \u001b[32m\"hw04-23120367-521daf2ca779-\u001b[7mQ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"hw04-23120367-521daf2ca779-\u001b[7mP-edited\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tên sản phẩm ngoài đích Q không được bị đổi trước reload locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">hw04-23120367-521daf2ca779-P-edited</td>\u001b[22m\n\u001b[2m       - unexpected value \"hw04-23120367-521daf2ca779-P-edited\"\u001b[22m\n",
+                    "stack": "Error: Tên sản phẩm ngoài đích Q không được bị đổi trước reload\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\nExpected: \u001b[32m\"hw04-23120367-521daf2ca779-\u001b[7mQ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"hw04-23120367-521daf2ca779-\u001b[7mP-edited\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tên sản phẩm ngoài đích Q không được bị đổi trước reload locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">hw04-23120367-521daf2ca779-P-edited</td>\u001b[22m\n\u001b[2m       - unexpected value \"hw04-23120367-521daf2ca779-P-edited\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:109:10",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                      "column": 10,
+                      "line": 109
+                    },
+                    "snippet": "  107 |       await expect\n  108 |         .soft(qBeforeReload.locator('td').nth(1), 'Tên sản phẩm ngoài đích Q không được bị đổi trước reload')\n> 109 |         .toHaveText(nonTarget.name);\n      |          ^\n  110 |       await expect.soft(qBeforeReload.locator('td').nth(2)).toContainText(String(nonTarget.price));\n  111 |\n  112 |       // 2. Non-target Q after reload + API readback"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 109
+                      },
+                      "message": "Error: Tên sản phẩm ngoài đích Q không được bị đổi trước reload\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\nExpected: \u001b[32m\"hw04-23120367-521daf2ca779-\u001b[7mQ\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"hw04-23120367-521daf2ca779-\u001b[7mP-edited\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tên sản phẩm ngoài đích Q không được bị đổi trước reload locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('table tbody tr').filter({ has: locator('img[src=\"https://placehold.co/100?text=hw04-23120367-521daf2ca779-Q\"]') }).locator('td').nth(1)\u001b[22m\n\u001b[2m    14 × locator resolved to <td class=\"p-3\">hw04-23120367-521daf2ca779-P-edited</td>\u001b[22m\n\u001b[2m       - unexpected value \"hw04-23120367-521daf2ca779-P-edited\"\u001b[22m\n\n\n  107 |       await expect\n  108 |         .soft(qBeforeReload.locator('td').nth(1), 'Tên sản phẩm ngoài đích Q không được bị đổi trước reload')\n> 109 |         .toHaveText(nonTarget.name);\n      |          ^\n  110 |       await expect.soft(qBeforeReload.locator('td').nth(2)).toContainText(String(nonTarget.price));\n  111 |\n  112 |       // 2. Non-target Q after reload + API readback\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:109:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:45:58.778Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-cff24-ged-before-and-after-reload-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-cff24-ged-before-and-after-reload-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                    "column": 10,
+                    "line": 109
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5de69fc31fca993f4940-fd1c29e0f2bffa7d76d8",
+          "file": "FR-15/fr15-edit-and-delete.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-14 editing target product price to 0 is rejected and preserves original price",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3036,
+                  "error": {
+                    "message": "Error: Sửa giá sản phẩm về 0 phải bị từ chối ở client hoặc backend (invalid=false, PUT=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Sửa giá sản phẩm về 0 phải bị từ chối ở client hoặc backend (invalid=false, PUT=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:141:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                      "column": 9,
+                      "line": 141
+                    },
+                    "snippet": "  139 |         rejectedByClient || rejectedByServer,\n  140 |         `Sửa giá sản phẩm về 0 phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, PUT=${observed.requestCount}, status=${observed.responseStatus})`,\n> 141 |       ).toBe(true);\n      |         ^\n  142 |\n  143 |       const readback = await fr15.getProductById(target.id);\n  144 |       expect"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                        "column": 9,
+                        "line": 141
+                      },
+                      "message": "Error: Sửa giá sản phẩm về 0 phải bị từ chối ở client hoặc backend (invalid=false, PUT=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  139 |         rejectedByClient || rejectedByServer,\n  140 |         `Sửa giá sản phẩm về 0 phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, PUT=${observed.requestCount}, status=${observed.responseStatus})`,\n> 141 |       ).toBe(true);\n      |         ^\n  142 |\n  143 |       const readback = await fr15.getProductById(target.id);\n  144 |       expect\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:141:9"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 146
+                      },
+                      "message": "Error: Giá gốc của P phải được giữ nguyên khi sửa giá về 0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m120000\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  144 |       expect\n  145 |         .soft(parseStrictPrice(readback.price), 'Giá gốc của P phải được giữ nguyên khi sửa giá về 0')\n> 146 |         .toBe(dataValue(expected.price, 'price'));\n      |          ^\n  147 |       return;\n  148 |     }\n  149 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts:146:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:09.023Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-0e7cb-nd-preserves-original-price-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-edit-and-delete-0e7cb-nd-preserves-original-price-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts",
+                    "column": 9,
+                    "line": 141
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5de69fc31fca993f4940-768af9a17ca815081313",
+          "file": "FR-15/fr15-edit-and-delete.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-15 deleting target product P removes only P and preserves Q across reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3449,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:13.692Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5de69fc31fca993f4940-847aeef6679ca990a80c",
+          "file": "FR-15/fr15-edit-and-delete.spec.ts",
+          "line": 17,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "FR-15/fr15-list-and-create.spec.ts",
+      "file": "FR-15/fr15-list-and-create.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "15-01 admin product list renders owned products with exact names and prices",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 556,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:18.079Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1f0925e653450196a9ce-462f90c9c1738529d8ef",
+          "file": "FR-15/fr15-list-and-create.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-02 clicking edit prefills product form with selected product fields",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 629,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:18.643Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1f0925e653450196a9ce-366aefed79c828bde7f1",
+          "file": "FR-15/fr15-list-and-create.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-03 creating valid product persists across reload and matches entered fields",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 812,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:19.283Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1f0925e653450196a9ce-37330269cab4153740c9",
+          "file": "FR-15/fr15-list-and-create.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-05 product name at exact 255-character boundary is accepted and persisted intact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 871,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:20.103Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1f0925e653450196a9ce-3a357ee5479ad5a79a19",
+          "file": "FR-15/fr15-list-and-create.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "15-06 product name exceeding 255 characters is blocked at input or rejected on submit",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1685,
+                  "error": {
+                    "message": "Error: Hệ thống không được lưu tên dài 256 ký tự (> 255); POST=true\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham ten vuot 255 ky tu\", \"id\": 34, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-3e093518014f-15-06\", \"name\": \"hw04-23120367-3e093518014f-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaX\", \"price\": 120000}]\u001b[39m",
+                    "stack": "Error: Hệ thống không được lưu tên dài 256 ký tự (> 255); POST=true\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham ten vuot 255 ky tu\", \"id\": 34, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-3e093518014f-15-06\", \"name\": \"hw04-23120367-3e093518014f-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaX\", \"price\": 120000}]\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts:133:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts",
+                      "column": 9,
+                      "line": 133
+                    },
+                    "snippet": "  131 |         overLimit,\n  132 |         `Hệ thống không được lưu tên dài ${enteredName.length} ký tự (> 255); POST=${postAttempted}`,\n> 133 |       ).toHaveLength(0);\n      |         ^\n  134 |       return;\n  135 |     }\n  136 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts",
+                        "column": 9,
+                        "line": 133
+                      },
+                      "message": "Error: Hệ thống không được lưu tên dài 256 ký tự (> 255); POST=true\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham ten vuot 255 ky tu\", \"id\": 34, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-3e093518014f-15-06\", \"name\": \"hw04-23120367-3e093518014f-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaX\", \"price\": 120000}]\u001b[39m\n\n  131 |         overLimit,\n  132 |         `Hệ thống không được lưu tên dài ${enteredName.length} ký tự (> 255); POST=${postAttempted}`,\n> 133 |       ).toHaveLength(0);\n      |         ^\n  134 |       return;\n  135 |     }\n  136 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts:133:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:20.981Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-list-and-create-69375-input-or-rejected-on-submit-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-list-and-create-69375-input-or-rejected-on-submit-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts",
+                    "column": 9,
+                    "line": 133
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1f0925e653450196a9ce-ba074d501b093956dd5b",
+          "file": "FR-15/fr15-list-and-create.spec.ts",
+          "line": 17,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "FR-15/fr15-validation-and-category.spec.ts",
+      "file": "FR-15/fr15-validation-and-category.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "15-04 empty product name is blocked as required and creates no record",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2260,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:23.282Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-32e5bdc41d83cda73672",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "15-07 empty price is rejected and creates no record",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1488,
+                  "error": {
+                    "message": "Error: Giá không hợp lệ (\"\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Giá không hợp lệ (\"\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                      "column": 9,
+                      "line": 60
+                    },
+                    "snippet": "  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft("
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 60
+                      },
+                      "message": "Error: Giá không hợp lệ (\"\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft(\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 66
+                      },
+                      "message": "Error: Không được lưu bản ghi nào với giá không hợp lệ (\"\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham gia rong 15-07\", \"id\": 35, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-b2ffa8af63fa-15-07\", \"name\": \"hw04-23120367-b2ffa8af63fa-15-07\", \"price\": \"\"}]\u001b[39m\n\n  64 |         owned,\n  65 |         `Không được lưu bản ghi nào với giá không hợp lệ (${JSON.stringify(price)})`,\n> 66 |       ).toHaveLength(dataValue(expected.persistedCount, 'persistedCount'));\n     |         ^\n  67 |       return;\n  68 |     }\n  69 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:66:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:26.732Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--cab8b-ected-and-creates-no-record-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--cab8b-ected-and-creates-no-record-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                    "column": 9,
+                    "line": 60
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-f00a3d2565e207fb8501",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "15-08 zero price boundary is rejected and creates no record",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2692,
+                  "error": {
+                    "message": "Error: Giá không hợp lệ (\"0\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Giá không hợp lệ (\"0\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                      "column": 9,
+                      "line": 60
+                    },
+                    "snippet": "  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft("
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 60
+                      },
+                      "message": "Error: Giá không hợp lệ (\"0\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft(\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 66
+                      },
+                      "message": "Error: Không được lưu bản ghi nào với giá không hợp lệ (\"0\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham gia bang 0 15-08\", \"id\": 36, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-35f0fe5fa863-15-08\", \"name\": \"hw04-23120367-35f0fe5fa863-15-08\", \"price\": 0}]\u001b[39m\n\n  64 |         owned,\n  65 |         `Không được lưu bản ghi nào với giá không hợp lệ (${JSON.stringify(price)})`,\n> 66 |       ).toHaveLength(dataValue(expected.persistedCount, 'persistedCount'));\n     |         ^\n  67 |       return;\n  68 |     }\n  69 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:66:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:28.744Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--c8ab4-ected-and-creates-no-record-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--c8ab4-ected-and-creates-no-record-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                    "column": 9,
+                    "line": 60
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-7df7a0ac406b0a68d993",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "15-09 negative price is rejected and creates no record",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3436,
+                  "error": {
+                    "message": "Error: Giá không hợp lệ (\"-1\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Giá không hợp lệ (\"-1\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                      "column": 9,
+                      "line": 60
+                    },
+                    "snippet": "  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft("
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 60
+                      },
+                      "message": "Error: Giá không hợp lệ (\"-1\") phải bị từ chối ở client hoặc backend (invalid=false, POST=1, status=200)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  58 |         rejectedByClient || rejectedByServer,\n  59 |         `Giá không hợp lệ (${JSON.stringify(price)}) phải bị từ chối ở client hoặc backend (invalid=${observed.invalidEvent}, POST=${observed.requestCount}, status=${observed.responseStatus})`,\n> 60 |       ).toBe(true);\n     |         ^\n  61 |\n  62 |       const owned = await fr15.listOwnedProducts();\n  63 |       expect.soft(\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:60:9"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                        "column": 9,
+                        "line": 66
+                      },
+                      "message": "Error: Không được lưu bản ghi nào với giá không hợp lệ (\"-1\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m0\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[{\"category_id\": 1, \"description\": \"San pham gia am 15-09\", \"id\": 37, \"imageUrl\": \"https://placehold.co/100?text=hw04-23120367-6869c67efe1c-15-09\", \"name\": \"hw04-23120367-6869c67efe1c-15-09\", \"price\": -1}]\u001b[39m\n\n  64 |         owned,\n  65 |         `Không được lưu bản ghi nào với giá không hợp lệ (${JSON.stringify(price)})`,\n> 66 |       ).toHaveLength(dataValue(expected.persistedCount, 'persistedCount'));\n     |         ^\n  67 |       return;\n  68 |     }\n  69 |\n    at <workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts:66:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:32.985Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--eebd2-ected-and-creates-no-record-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/test-results/FR-15-fr15-validation-and--eebd2-ected-and-creates-no-record-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts",
+                    "column": 9,
+                    "line": 60
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-3d2c67acbe0613d49377",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "15-10 minimum positive integer price 1 is accepted and persisted intact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1899,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:38.028Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-80fb619a9831b5f8ff9b",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "15-11 selecting non-default category D2 persists across reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-15"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 805,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T13:46:41.000Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-15"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2215a50eb17bdeaff322-0f8980d393c11c595b6a",
+          "file": "FR-15/fr15-validation-and-category.spec.ts",
+          "line": 16,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T13:45:45.448Z",
+    "duration": 56609.242999999995,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+  "mode": "functional",
+  "startedAt": "2026-12-10T10:19:43.370Z",
+  "planned": [
+    {
+      "feature": "FR-07",
+      "browser": "chromium"
+    },
+    {
+      "feature": "FR-07",
+      "browser": "firefox"
+    },
+    {
+      "feature": "FR-07",
+      "browser": "webkit"
+    }
+  ],
+  "results": [
+    {
+      "feature": "FR-07",
+      "browser": "chromium",
+      "startedAt": "2026-12-10T10:19:57.214Z",
+      "finishedAt": "2026-12-10T10:21:24.164Z",
+      "exitCode": 1,
+      "html": "artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/index.html",
+      "reconciliation": {
+        "status": "verified",
+        "title": "Functional tests · FR-07 · chromium · Run by: 23120367 · 2026-12-10T10:19:57.214Z",
+        "counts": {
+          "expected": 4,
+          "unexpected": 10,
+          "flaky": 0,
+          "skipped": 0
+        },
+        "attachmentLinks": 30,
+        "caseIds": [
+          "2fffcc3d15f7273ad0eb-90532b2eab8ffca03a50",
+          "2fffcc3d15f7273ad0eb-dd85ad47e7a287288b53",
+          "2fffcc3d15f7273ad0eb-3eded7dad0ba7f3a1bda",
+          "2fffcc3d15f7273ad0eb-33e2b7a166f408fd46e6",
+          "2fffcc3d15f7273ad0eb-42b58538e66c0487a0e3",
+          "8a28c8ac996d2a417127-2cd797283a9531501315",
+          "8a28c8ac996d2a417127-f390ddb78040a1ae1d7c",
+          "8a28c8ac996d2a417127-af780c9ca1a04f54d816",
+          "8a28c8ac996d2a417127-4403b9a46a5c64902b5d",
+          "8a28c8ac996d2a417127-4ea2bbff433f13cec06e",
+          "7b7a088d84e8773d5529-8bede70f1d4df1382d82",
+          "7b7a088d84e8773d5529-e636ffb6aeeda0220795",
+          "7b7a088d84e8773d5529-79d9aa40eac1908177c3",
+          "7b7a088d84e8773d5529-5ad81d850f346bc34ea0"
+        ],
+        "attempts": 14
+      }
+    },
+    {
+      "feature": "FR-07",
+      "browser": "firefox",
+      "startedAt": "2026-12-10T10:21:24.180Z",
+      "finishedAt": "2026-12-10T10:23:29.107Z",
+      "exitCode": 1,
+      "html": "artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/index.html",
+      "reconciliation": {
+        "status": "verified",
+        "title": "Functional tests · FR-07 · firefox · Run by: 23120367 · 2026-12-10T10:21:24.180Z",
+        "counts": {
+          "expected": 4,
+          "unexpected": 10,
+          "flaky": 0,
+          "skipped": 0
+        },
+        "attachmentLinks": 30,
+        "caseIds": [
+          "2fffcc3d15f7273ad0eb-7b8bca1915494c663559",
+          "2fffcc3d15f7273ad0eb-bea0d62311426d7f4b08",
+          "2fffcc3d15f7273ad0eb-43682ebe3f2ef0a1b3d1",
+          "2fffcc3d15f7273ad0eb-95b2ea87b675f3bdc264",
+          "2fffcc3d15f7273ad0eb-c34bb3b11facd8c947a2",
+          "8a28c8ac996d2a417127-dbb52e00daad0f437ff1",
+          "8a28c8ac996d2a417127-1da4bfc82b5034a356d2",
+          "8a28c8ac996d2a417127-b52b8a13deeebff575bb",
+          "8a28c8ac996d2a417127-c1ec04805860538e131d",
+          "8a28c8ac996d2a417127-11b51f8326dd79d02c3e",
+          "7b7a088d84e8773d5529-c6e5fc174a75e7bb1ffd",
+          "7b7a088d84e8773d5529-7209b8c66285bc6ca24c",
+          "7b7a088d84e8773d5529-0ddf132eb8e1b2a485bd",
+          "7b7a088d84e8773d5529-70dd93b4fa4f68e558cd"
+        ],
+        "attempts": 14
+      }
+    },
+    {
+      "feature": "FR-07",
+      "browser": "webkit",
+      "startedAt": "2026-12-10T10:23:29.118Z",
+      "finishedAt": "2026-12-10T10:25:28.460Z",
+      "exitCode": 1,
+      "html": "artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/index.html",
+      "reconciliation": {
+        "status": "verified",
+        "title": "Functional tests · FR-07 · webkit · Run by: 23120367 · 2026-12-10T10:23:29.118Z",
+        "counts": {
+          "expected": 4,
+          "unexpected": 10,
+          "flaky": 0,
+          "skipped": 0
+        },
+        "attachmentLinks": 30,
+        "caseIds": [
+          "2fffcc3d15f7273ad0eb-d66ac0c0970aa19ae565",
+          "2fffcc3d15f7273ad0eb-602e312b5318d9384290",
+          "2fffcc3d15f7273ad0eb-d6bc131b72dcb74874bd",
+          "2fffcc3d15f7273ad0eb-f52f9bbe5e57fcd0710a",
+          "2fffcc3d15f7273ad0eb-a81bd13ceff4e9d03675",
+          "8a28c8ac996d2a417127-97f5dd15a155640949bc",
+          "8a28c8ac996d2a417127-0bc02d394a79300fcea9",
+          "8a28c8ac996d2a417127-d65663ea7ad0e0bba0f3",
+          "8a28c8ac996d2a417127-802022eb437a2a1ee597",
+          "8a28c8ac996d2a417127-46b6d37745fae91a97bf",
+          "7b7a088d84e8773d5529-f9961318aae016bf4763",
+          "7b7a088d84e8773d5529-40bfa0bc715d83bf68bb",
+          "7b7a088d84e8773d5529-63e3156de8a5e5ed66b9",
+          "7b7a088d84e8773d5529-5c7c233cd047ec69959d"
+        ],
+        "attempts": 14
+      }
+    }
+  ],
+  "blocked": [],
+  "source": {
+    "revision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+    "dirty": true,
+    "inputs": {
+      "backend/.dockerignore": "0510b262633296a6b115c4497c6490da9bd50f2bd32308308280680983d50c1c",
+      "backend/.gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+      "backend/Dockerfile": "998a6f532a989c48d4a88faa52e540bdb623e6ac90d2b1a3566636103a1a1894",
+      "backend/database.js": "3366420632bb9c982905b22e3969f69515e39e7a37a4f84eba56ead7e94afed8",
+      "backend/package-lock.json": "ec3f3b2dbf1622f1b1121b9d5916ab0eb74d06ed8c59b16082c52c452eebd814",
+      "backend/package.json": "c2ad90d0e4a2a37319fe4d66a70563392f0e06346fb69eb7abbe7c6ff79eb1f3",
+      "backend/server.js": "47573ce5a6bf9a894748d2bb56cc8d1659ad7acd033fdd6db6b3e4d9473eb487",
+      "backend/test_profile.js": "83be517faf69ba3266587aeccb204e317b58b37d5264d5197fdabedccfef3156",
+      "frontend-admin/.dockerignore": "2835c401a9c64ba255c3527878c03534590ca88ac373090aa677b40a3dead9e9",
+      "frontend-admin/.gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+      "frontend-admin/Dockerfile": "6c6ad1fc05bb6190169a4264130e1e20fe843e66d5fb6fdff7d0db1945fa750a",
+      "frontend-admin/README.md": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+      "frontend-admin/eslint.config.js": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+      "frontend-admin/index.html": "92bca5a8887583de6c7303832f9a473da07838a2db5ec0b01aad919333a51ff3",
+      "frontend-admin/package-lock.json": "e0eaca4bc3a72aa6144af87100b6f298959a0559f78aec5a37daad7f5ef29914",
+      "frontend-admin/package.json": "864d33ee377745b6c2841cac3a237c291a1b14ce0001067c62e4b0df7539e2a7",
+      "frontend-admin/postcss.config.js": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "frontend-admin/public/favicon.svg": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "frontend-admin/public/icons.svg": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+      "frontend-admin/src/App.css": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+      "frontend-admin/src/App.jsx": "c587b500cf9132518f17659abd502e479af4ee1c755d8ef3790c8aa758081eea",
+      "frontend-admin/src/assets/hero.png": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+      "frontend-admin/src/assets/react.svg": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+      "frontend-admin/src/assets/vite.svg": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+      "frontend-admin/src/index.css": "37abc5f205cc962b61ec587d54e6f1bb4c19e715a260cb6b26f3bc4de8614226",
+      "frontend-admin/src/main.jsx": "acb24feb3540b5ee687f5a65bdbb81fe3644aa19da89256bc24b18d8ee010410",
+      "frontend-admin/tailwind.config.js": "2248bf828c19499e4a34a9d6696bc862cd53989239b7b4a61a76eef20bfacb79",
+      "frontend-admin/vite.config.js": "9d9ed451928037e1fa0cd50a8d4812114c36c0e424365b47ab384bd9665f08a5",
+      "frontend-web/.dockerignore": "2835c401a9c64ba255c3527878c03534590ca88ac373090aa677b40a3dead9e9",
+      "frontend-web/.gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+      "frontend-web/Dockerfile": "61ec87c3c58c5967c86ea0484cccb4d4f1319f27044a789031b3a2ad4458a533",
+      "frontend-web/README.md": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+      "frontend-web/eslint.config.js": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+      "frontend-web/index.html": "98f9bc86411a4458bf63c0f4b4ebf1fa0a0164526c51842d42c58cf1ed6e0e2e",
+      "frontend-web/package-lock.json": "233eda7584cdac2ef4ea426733dd04896c66018953b2085ea05bf327edd148c8",
+      "frontend-web/package.json": "59508d2919c7930076d08921f67c9e36abe179c42b4fd78f56054800a6f8921e",
+      "frontend-web/postcss.config.js": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "frontend-web/public/favicon.svg": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "frontend-web/public/icons.svg": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+      "frontend-web/src/App.css": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+      "frontend-web/src/App.jsx": "0ff55b382eab5a976a25ef4855d04e6c17c44f202552d34366e0c31508204d50",
+      "frontend-web/src/assets/hero.png": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+      "frontend-web/src/assets/react.svg": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+      "frontend-web/src/assets/vite.svg": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+      "frontend-web/src/config.js": "f00b93280be1b23c70a02c0a848404c56108ed578cb978b373c5ce5428eb8483",
+      "frontend-web/src/context/AuthContext.jsx": "d7ff3fd0b4e43a31d9a37758bb688add65fb778f971990b77755b7e14f0da5c0",
+      "frontend-web/src/context/CartContext.jsx": "90c651f90aa810f9b710b996e8ec01c13e70bb3c2fbe5097854f5e1d8aa055ae",
+      "frontend-web/src/index.css": "5b5b141d4d1381d802d186b0bebd6deeb511624eee65c849acfe45ad96f086c1",
+      "frontend-web/src/main.jsx": "acb24feb3540b5ee687f5a65bdbb81fe3644aa19da89256bc24b18d8ee010410",
+      "frontend-web/src/pages/Cart.jsx": "a871b0e49a46f5fbf4f56ddee88e8a6ffc35fbf327b4670457adcf41db1e4172",
+      "frontend-web/src/pages/Checkout.jsx": "d4ceec52cde3f8b79847597bf507ffbb705b0dfbd53c262e6ca1866d741fe3b4",
+      "frontend-web/src/pages/ForgotPassword.jsx": "f68fa6ec7774be6a1c2ce778104e12e974ae74311dfe005e51d484abcaef9bf8",
+      "frontend-web/src/pages/Home.jsx": "c4287b511f0eb3d13a0599edd2f1fc4dbeab69331ccc5aea681266cec0f9e3d5",
+      "frontend-web/src/pages/Login.jsx": "a8fbfaa540d7ccff1df3953ecebe3738570694d28861992fd6c279542f9861d2",
+      "frontend-web/src/pages/ProductDetail.jsx": "5531bc041b886b46911dd810e90e8368f0c2ef0695a28686b10b633f4a8be888",
+      "frontend-web/src/pages/Profile.jsx": "6bafffe01890a20ffc3d1099e44a93665d36d9127de35b118ca9556cb5f693d8",
+      "frontend-web/src/pages/Register.jsx": "c1959c3930ab8288c2433610e9abfc52e7bb9846fca392a97132ecfaf861d982",
+      "frontend-web/tailwind.config.js": "2248bf828c19499e4a34a9d6696bc862cd53989239b7b4a61a76eef20bfacb79",
+      "frontend-web/vite.config.js": "4d36db3522a7b2dd10e0936e1004373c7ee65f10f7cd7920cd76410459c15a45",
+      "tests/playwright/README.md": "423758ef622814d1ee5f08fb859fd7bf54224ad1dae6f142d0bcbc9e6a9e4885",
+      "tests/playwright/checks/runner.test.mjs": "61d1a59579c736f82d653168fc7bea1fa5fa99e7843b2a55b5eaca3748863265",
+      "tests/playwright/data/fr03-fixture.json": "1abc62c1b3751fb51387491030228cefaecfa1b3e829af611389cc6f3aae10d4",
+      "tests/playwright/data/fr03.json": "124f06bb6bbf516db4ff856c16ad552fe37cacb928ca2aa31ce5c2f46046de51",
+      "tests/playwright/data/fr07.json": "05d3551923037c8ea1763783902386f4c0d6cb115dca5e181e443652a805a50b",
+      "tests/playwright/data/project.json": "62ab67998f1c6a0ee066fc36468249ac6fc3c7a3f547a5153e3f990b0d33017a",
+      "tests/playwright/fixtures/fr03.ts": "4b5462f3fd8b42f6818c48bf9d66ea781b3766ea3dfca57e7b4292c1a29b9da0",
+      "tests/playwright/fixtures/fr07.ts": "128df3e937226f36b3510bf9b113bb5d86f1b5d57eb7cbe730d534c3c012e092",
+      "tests/playwright/fixtures/test.ts": "98cde16f14fe85bac0723dc150a8e6dd317c3288707b5f5ba256521aaaa32628",
+      "tests/playwright/package-lock.json": "777c06eb8efe1f1610167724564359ea82b6d399be3ddbb47467440d2a4a1615",
+      "tests/playwright/package.json": "eaf0b2a9ad5a191889b6360eb7cf35e5b741999927a286629956cd8f08cf8f1a",
+      "tests/playwright/playwright.config.ts": "96181a6e0ea656d16005573222e3a73ccfa28bc83660a6d6f432ad76a49aaf88",
+      "tests/playwright/scripts/backend-loopback.cjs": "2c45ffbf0ca853dfcb340c27186ed6e415ec08f8fae63d19f8e891ef52eb851c",
+      "tests/playwright/scripts/check-reports.mjs": "f29d3dfba46b0d007bdc0868a94ab439adc8e705d0c523a395dcf0d8f3957c3c",
+      "tests/playwright/scripts/isolated-sut.mjs": "e7849f796fdc6a8617e91ab95a7c44b115b9b7e6d3e976c0f9b49452d7b63fef",
+      "tests/playwright/scripts/preflight.mjs": "f409d078f96f591a46ace7427070e483b34e8c18729225b33f8497e07a04c95f",
+      "tests/playwright/scripts/report-reconciliation.mjs": "66ea2897808585cdedb6dd92af3b0541a7ab4b111344b5173cf400748048e965",
+      "tests/playwright/scripts/run-matrix.mjs": "eb5225f9383dbf81c251856be202f4ae52e5d2c99c52895d3f2cd5d326d05ac6",
+      "tests/playwright/scripts/run-provenance.mjs": "623322df9c3e6dafb21039a4c68cc936a8067d5e0e262dfa3f48567d959da5ef",
+      "tests/playwright/specs/FR-03/fr03-otp.spec.ts": "8b05f9740940378c9200623eddddc7882aad4d093c5c76a555d73d66f9fad0c9",
+      "tests/playwright/specs/FR-03/fr03-request.spec.ts": "590a968246c33a1d888888f072d2966cb59429d12125d594346aa4f1275e72ea",
+      "tests/playwright/specs/FR-03/fr03-reset.spec.ts": "af3aa1a51cbbbe14adfaab60868ba7c5cd7591c77a8139ad23f90e333c5dd62d",
+      "tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts": "1e6d2955d45f5758481b3da14d875205ffd86706d50d97f55f76c2dc9d0e070e",
+      "tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts": "7111e3f2f5be2b879fa2416efc56da12fd554dd48e7aa1b6cef32242c89a3147",
+      "tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts": "0d01040a480635c51a0feaa2ab4958f20ec257b2be23000a2eb887468d8b47b5",
+      "tests/playwright/specs/framework.smoke.spec.ts": "ae97e5f9bb6b4e6185e399498f3b6079168477a9437b5d1da26e658167823e63",
+      "tests/playwright/tsconfig.json": "8ef1e721da8818aa04f5a4d98ff55731d6b351078191be23e6044c4d53292d30"
+    }
+  },
+  "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+  "runtime": {
+    "node": "v24.23.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.1",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "osRelease": "27.2.0"
+  },
+  "browsers": {
+    "chromium": {
+      "status": "ready",
+      "version": "159.0.8154.6"
+    },
+    "firefox": {
+      "status": "ready",
+      "version": "159.0"
+    },
+    "webkit": {
+      "status": "ready",
+      "version": "27.2"
+    }
+  },
+  "sut": {
+    "api": "http://127.0.0.1:62473/api",
+    "web": "http://127.0.0.1:62471",
+    "admin": "http://127.0.0.1:62472",
+    "sqlite": "<workspace>/artifacts/hw04/sut/2026-12-10T10-19-43-370Z-7f0a73ff/backend/database.sqlite",
+    "readiness": [
+      "http://127.0.0.1:62473/api/categories",
+      "http://127.0.0.1:62473/api/products",
+      "http://127.0.0.1:62471/login",
+      "http://127.0.0.1:62471/cart",
+      "http://127.0.0.1:62472/"
+    ]
+  },
+  "finishedAt": "2026-12-10T10:25:28.620Z"
+}

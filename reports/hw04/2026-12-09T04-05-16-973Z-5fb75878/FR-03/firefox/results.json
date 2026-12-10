@@ -1,0 +1,1446 @@
+{
+  "config": {
+    "argv": [
+      "<home>/.nvm/versions/node/v24.23.0/bin/node",
+      "<workspace>/tests/playwright/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project",
+      "firefox"
+    ],
+    "configFile": "<workspace>/tests/playwright/playwright.config.ts",
+    "rootDir": "<workspace>/tests/playwright/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "operator": "Run by: 23120367",
+      "startedAt": "2026-12-09T04:06:32.936Z",
+      "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+      "feature": "FR-03",
+      "browser": "firefox",
+      "runKind": "Functional tests",
+      "locale": "vi-VN",
+      "sourceRevision": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-09T04:06:32.936Z",
+          "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+          "feature": "FR-03",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-03/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-09T04:06:32.936Z",
+          "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+          "feature": "FR-03",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-03/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-09T04:06:32.936Z",
+          "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+          "feature": "FR-03",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-03/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-09T04:06:32.936Z",
+          "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+          "feature": "FR-03",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "snapshotDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": "**/FR-03/**/*.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "browserName": "firefox",
+          "launchOptions": {
+            "env": {
+              "ANTIGRAVITY_AGENT": "1",
+              "NVM_INC": "<home>/.nvm/versions/node/v24.23.0/include/node",
+              "VSCODE_CRASH_REPORTER_PROCESS_TYPE": "extensionHost",
+              "NODE": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "ANTIGRAVITY_CONVERSATION_ID": "6c98d3e2-cb91-46bb-95cc-759b10d48520",
+              "SSL_CERT_FILE": "/etc/ssl/cert.pem",
+              "INIT_CWD": "<workspace>",
+              "NVM_CD_FLAGS": "-q",
+              "TERM": "dumb",
+              "SHELL": "/bin/zsh",
+              "TMPDIR": "/var/folders/gj/vqdgggfd2fjbqf92lcy9wt500000gn/T/",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "npm_config_global_prefix": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_APP_DATA_DIR": "<home>/.gemini/antigravity",
+              "CONDA_SHLVL": "1",
+              "CONDA_PROMPT_MODIFIER": "(base) ",
+              "VSCODE_NODE_COMPILE_CACHE_ROOT": "/Applications/Visual Studio Code.app/Contents/Resources/app/node-compile-cache",
+              "FPATH": "<home>/.oh-my-zsh/plugins/git:<home>/.oh-my-zsh/functions:<home>/.oh-my-zsh/completions:<home>/.oh-my-zsh/custom/functions:<home>/.oh-my-zsh/custom/completions:<home>/.oh-my-zsh/cache/completions:<home>/.docker/completions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "COLOR": "1",
+              "VSCODE_NODE_COMPILE_CACHE_KIND": "extension-host",
+              "npm_config_noproxy": "",
+              "npm_config_local_prefix": "<workspace>/tests/playwright",
+              "ZSH": "<home>/.oh-my-zsh",
+              "GIT_EDITOR": "false",
+              "_CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "USER": "thuytran",
+              "NVM_DIR": "<home>/.nvm",
+              "LS_COLORS": "di=1;36:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43",
+              "COMMAND_MODE": "unix2003",
+              "npm_config_globalconfig": "<workspace>/tests/playwright/etc/npmrc",
+              "CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.WA4K37GYK4/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x0",
+              "npm_execpath": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "ELECTRON_RUN_AS_NODE": "1",
+              "ANTIGRAVITY_LS_VERSION": "cli-2.39.0",
+              "LSCOLORS": "Gxfxcxdxbxegedabagacad",
+              "ANTIGRAVITY_VSCODE_HOST": "1",
+              "PATH": "<workspace>/tests/playwright/node_modules/.bin:<workspace>/tests/node_modules/.bin:<workspace>/node_modules/.bin:<home>/Workspace/node_modules/.bin:<home>/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:<home>/.nvm/versions/node/v24.23.0/bin:<home>/.gemini/antigravity/bin:/Applications/Android Studio.app/Contents/jbr/Contents/Home/bin:<home>/.local/bin:<home>/Library/Android/sdk/platform-tools:<home>/.antigravity-ide/antigravity-ide/bin:/opt/homebrew/Caskroom/miniconda/base/bin:/opt/homebrew/Caskroom/miniconda/base/condabin:<home>/Library/TinyTeX/bin/universal-darwin:/Library/PostgreSQL/18/bin:<home>/.antigravity/antigravity/bin:<home>/.nvm/versions/node/v24.23.0/bin:/opt/homebrew/bin:<home>/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/opt/homebrew/bin:<home>/.docker/bin:<home>/go/bin",
+              "npm_package_json": "<workspace>/tests/playwright/package.json",
+              "_": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_userconfig": "<home>/.npmrc",
+              "npm_config_init_module": "<home>/.npm-init.js",
+              "__CFBundleIdentifier": "com.microsoft.VSCode",
+              "CONDA_PREFIX": "/opt/homebrew/Caskroom/miniconda/base",
+              "npm_command": "test",
+              "PWD": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_SOURCE_METADATA": "{\"tool\":{\"conversationId\":\"6c98d3e2-cb91-46bb-95cc-759b10d48520\", \"stepIndex\":242, \"toolCall\":{\"id\":\"call_12752423413824000390\", \"name\":\"run_command\", \"argumentsJson\":\"{\\\"BypassSandbox\\\":true,\\\"CommandLine\\\":\\\"PATH=\\\\\\\"<home>/.nvm/versions/node/v24.23.0/bin:$PATH\\\\\\\" npm --prefix tests/playwright test -- --feature FR-03\\\",\\\"NotificationTimeoutSeconds\\\":300,\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run all 16 FR-03 tests across 3 browsers\\\"}\"}}, \"conversationId\":\"6c98d3e2-cb91-46bb-95cc-759b10d48520\", \"stepIndex\":242, \"rootConversationId\":\"6c98d3e2-cb91-46bb-95cc-759b10d48520\", \"contentKind\":\"CONTENT_KIND_CONVERSATION\"}",
+              "VSCODE_HANDLES_UNCAUGHT_ERRORS": "true",
+              "JAVA_HOME": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+              "npm_lifecycle_event": "test",
+              "EDITOR": "vi",
+              "VSCODE_ESM_ENTRYPOINT": "vs/workbench/api/node/extensionHostProcess",
+              "P9K_SSH": "0",
+              "npm_package_name": "hw04-playwright",
+              "USERPROFILE": "<home>",
+              "LANG": "C.UTF-8",
+              "AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP": "1",
+              "npm_config_npm_version": "11.21.3",
+              "NODE_USE_SYSTEM_CA": "1",
+              "XPC_FLAGS": "0x0",
+              "npm_package_engines_node": ">=22.12.0",
+              "ANTIGRAVITY_CSRF_TOKEN": "0d0ef7bf-7d10-41bb-9b27-3b5a7d2cad42",
+              "MACH_PORT_RENDEZVOUS_PEER_VALDATION": "1",
+              "npm_config_node_gyp": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "npm_package_version": "1.0.0",
+              "_CONDA_ROOT": "/opt/homebrew/Caskroom/miniconda/base",
+              "XPC_SERVICE_NAME": "application.com.microsoft.VSCode.120611629.120611635",
+              "SHLVL": "1",
+              "HOME": "<home>",
+              "ANTIGRAVITY_TRAJECTORY_ID": "9669e2c8-c427-4598-93e0-1652c3da68fa",
+              "ANTIGRAVITY_LS_ADDRESS": "localhost:57116",
+              "VSCODE_NLS_CONFIG": "{\"userLocale\":\"en-us\",\"osLocale\":\"en-vn\",\"resolvedLanguage\":\"en\",\"defaultMessagesFile\":\"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json\",\"locale\":\"en-us\",\"availableLanguages\":{},\"regionalLocale\":\"en-vn\"}",
+              "APPLICATION_INSIGHTS_NO_STATSBEAT": "true",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "npm_config_cache": "<home>/.npm",
+              "ANTIGRAVITY_AUTH_SUCCESS_APP": "vscode",
+              "LOGNAME": "thuytran",
+              "LESS": "-R",
+              "CONDA_PYTHON_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/python",
+              "npm_lifecycle_script": "node scripts/run-matrix.mjs functional",
+              "ANTIGRAVITY_AGENTAPI_EXE": "<home>/.gemini/bin/agy",
+              "AGY_ENABLE_HUB": "1",
+              "VSCODE_IPC_HOOK": "<home>/Library/Application Support/Code/1.14-main.sock",
+              "VSCODE_CODE_CACHE_PATH": "<home>/Library/Application Support/Code/CachedData/b26542a094470aaf60ce086474e7ff20588b3d0f",
+              "NVM_BIN": "<home>/.nvm/versions/node/v24.23.0/bin",
+              "CONDA_DEFAULT_ENV": "base",
+              "npm_config_user_agent": "npm/11.21.3 node/v24.23.0 darwin arm64 workspaces/false",
+              "ANTIGRAVITY_PROJECT_ID": "348d9d25-a8ee-4956-a30b-e0ec51b453a6",
+              "VSCODE_PID": "5451",
+              "INFOPATH": "/opt/homebrew/share/info:",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "OSLogRateLimit": "64",
+              "GIT_PAGER": "cat",
+              "VSCODE_L10N_BUNDLE_LOCATION": "",
+              "VSCODE_CWD": "/",
+              "NODE_EXTRA_CA_CERTS": "/etc/ssl/cert.pem",
+              "npm_node_execpath": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_prefix": "<workspace>/tests/playwright",
+              "PLAYWRIGHT_BROWSERS_PATH": "<workspace>/artifacts/hw04/browsers",
+              "HW04_RUN_ID": "2026-12-09T04-05-16-973Z-5fb75878",
+              "HW04_MODE": "functional",
+              "HW04_FEATURE": "FR-03",
+              "HW04_BROWSER": "firefox",
+              "HW04_STARTED_AT": "2026-12-09T04:06:32.936Z",
+              "HW04_OUTPUT": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox",
+              "HW04_REVISION": "68f1309aeb38592e6035616fceaef58d3eef5f68",
+              "HW04_WEB_URL": "http://127.0.0.1:57422",
+              "HW04_ADMIN_URL": "http://127.0.0.1:57423",
+              "HW04_API_URL": "http://127.0.0.1:57424/api",
+              "HW04_FIREFOX_APP_DATA": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/firefox-app-data",
+              "CFFIXED_USER_HOME": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/firefox-app-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html",
+          "title": "Functional tests · FR-03 · firefox · Run by: 23120367 · 2026-12-09T04:06:32.936Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "FR-03/fr03-otp.spec.ts",
+      "file": "FR-03/fr03-otp.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "03-05 Từ chối cấp OTP với email chưa đăng ký",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1702,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:06:33.506Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "otp-rejection-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZXF1ZXN0Q291bnQiOiAxLAogICJyZXNwb25zZVN0YXR1cyI6IDQwNCwKICAiZGlhbG9ncyI6IFsKICAgICJhbGVydCIKICBdCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-5780d729e8cbbf0864f7",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 19,
+          "column": 5
+        },
+        {
+          "title": "03-06 Cấp mã OTP sáu chữ số cho email đã đăng ký",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 627,
+                  "error": {
+                    "message": "Error: OTP demo hiển thị phải khớp 6 chữ số\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9]{6}$/\u001b[39m\nReceived string:  \u001b[31m\"4842\"\u001b[39m",
+                    "stack": "Error: OTP demo hiển thị phải khớp 6 chữ số\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9]{6}$/\u001b[39m\nReceived string:  \u001b[31m\"4842\"\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:93:12",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                      "column": 12,
+                      "line": 93
+                    },
+                    "snippet": "  91 |         });\n  92 |         expect(otp, 'OTP demo hiển thị phải khớp 6 chữ số')\n> 93 |           .toMatch(new RegExp(dataValue(expected.otpPattern, 'otpPattern')));\n     |            ^\n  94 |         return;\n  95 |       }\n  96 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                        "column": 12,
+                        "line": 93
+                      },
+                      "message": "Error: OTP demo hiển thị phải khớp 6 chữ số\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^[0-9]{6}$/\u001b[39m\nReceived string:  \u001b[31m\"4842\"\u001b[39m\n\n  91 |         });\n  92 |         expect(otp, 'OTP demo hiển thị phải khớp 6 chữ số')\n> 93 |           .toMatch(new RegExp(dataValue(expected.otpPattern, 'otpPattern')));\n     |            ^\n  94 |         return;\n  95 |       }\n  96 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:93:12"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:06:37.369Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "otp-format-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxMSwKICAicmVxdWVzdENvdW50IjogMSwKICAicmVzcG9uc2VTdGF0dXMiOiAyMDAsCiAgIm90cExlbmd0aCI6IDQsCiAgIm90cFBhdHRlcm4iOiAiXlswLTldezZ9JCIKfQ=="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-06-Cấp-m-18abf-chữ-số-cho-email-đã-đăng-ký-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-06-Cấp-m-18abf-chữ-số-cho-email-đã-đăng-ký-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                    "column": 12,
+                    "line": 93
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-ef0ef1b7488ee0d2316c",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "03-07 Hiển thị chỉ báo bước hai khi vào form đặt lại mật khẩu",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03, FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6465,
+                  "error": {
+                    "message": "Error: Chỉ báo bước hiện tại và tổng số bước ở bước 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước ở bước 2 getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n",
+                    "stack": "Error: Chỉ báo bước hiện tại và tổng số bước ở bước 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước ở bước 2 getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:121:105",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                      "column": 105,
+                      "line": 121
+                    },
+                    "snippet": "  119 |         const total = dataValue(expected.totalSteps, 'totalSteps');\n  120 |         const indicator = new RegExp(`(?:bước|step)\\\\s*${step}\\\\s*(?:/|trên|of|trong)\\\\s*${total}\\\\b`, 'i');\n> 121 |         await expect(resUi.main.getByText(indicator), 'Chỉ báo bước hiện tại và tổng số bước ở bước 2').toBeVisible();\n      |                                                                                                         ^\n  122 |         return;\n  123 |       }\n  124 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                        "column": 105,
+                        "line": 121
+                      },
+                      "message": "Error: Chỉ báo bước hiện tại và tổng số bước ở bước 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước ở bước 2 getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*2\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n\n\n  119 |         const total = dataValue(expected.totalSteps, 'totalSteps');\n  120 |         const indicator = new RegExp(`(?:bước|step)\\\\s*${step}\\\\s*(?:/|trên|of|trong)\\\\s*${total}\\\\b`, 'i');\n> 121 |         await expect(resUi.main.getByText(indicator), 'Chỉ báo bước hiện tại và tổng số bước ở bước 2').toBeVisible();\n      |                                                                                                         ^\n  122 |         return;\n  123 |       }\n  124 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:121:105"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:06:38.582Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03, FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-07-Hiển--bfaa6-i-vào-form-đặt-lại-mật-khẩu-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-07-Hiển--bfaa6-i-vào-form-đặt-lại-mật-khẩu-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                    "column": 105,
+                    "line": 121
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-a61cf8b5eafe2b2ef90c",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "03-08 Form đặt lại mật khẩu có hai ô mật khẩu phân biệt và che ký tự",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03, FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12042,
+                  "error": {
+                    "message": "Error: Ô xác nhận mật khẩu mới hiển thị\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Ô xác nhận mật khẩu mới hiển thị getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\u001b[22m\n",
+                    "stack": "Error: Ô xác nhận mật khẩu mới hiển thị\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Ô xác nhận mật khẩu mới hiển thị getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:129:86",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                      "column": 86,
+                      "line": 129
+                    },
+                    "snippet": "  127 |         await expect.soft(resUi.newPassword, 'Ô mật khẩu mới có type=password')\n  128 |           .toHaveAttribute('type', dataValue(expected.newPasswordType, 'newPasswordType'));\n> 129 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới hiển thị').toBeVisible();\n      |                                                                                      ^\n  130 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới có type=password')\n  131 |           .toHaveAttribute('type', dataValue(expected.confirmPasswordType, 'confirmPasswordType'));\n  132 |         return;"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                        "column": 86,
+                        "line": 129
+                      },
+                      "message": "Error: Ô xác nhận mật khẩu mới hiển thị\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Ô xác nhận mật khẩu mới hiển thị getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\u001b[22m\n\n\n  127 |         await expect.soft(resUi.newPassword, 'Ô mật khẩu mới có type=password')\n  128 |           .toHaveAttribute('type', dataValue(expected.newPasswordType, 'newPasswordType'));\n> 129 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới hiển thị').toBeVisible();\n      |                                                                                      ^\n  130 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới có type=password')\n  131 |           .toHaveAttribute('type', dataValue(expected.confirmPasswordType, 'confirmPasswordType'));\n  132 |         return;\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:129:86"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                        "column": 12,
+                        "line": 131
+                      },
+                      "message": "Error: Ô xác nhận mật khẩu mới có type=password\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\nExpected: \u001b[32m\"password\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Ô xác nhận mật khẩu mới có type=password getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).getByLabel(/^Xác nhận mật khẩu mới/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Đặt lại mật khẩu', exact: true }) }).locator('label').filter({ hasText: /^Xác nhận mật khẩu mới/ }).locator('..').locator('input'))\u001b[22m\n\n\n  129 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới hiển thị').toBeVisible();\n  130 |         await expect.soft(resUi.confirmPassword, 'Ô xác nhận mật khẩu mới có type=password')\n> 131 |           .toHaveAttribute('type', dataValue(expected.confirmPasswordType, 'confirmPasswordType'));\n      |            ^\n  132 |         return;\n  133 |       }\n  134 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:131:12"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:06:47.326Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03, FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-08-Form--98c19-khẩu-phân-biệt-và-che-ký-tự-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-08-Form--98c19-khẩu-phân-biệt-và-che-ký-tự-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                    "column": 86,
+                    "line": 129
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-dbc2e2f28ce8f92fdeaa",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "03-19 Chuyển sang form đặt lại mật khẩu và hiển thị OTP demo khi xin mã hợp lệ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1400,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:01.957Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "step2-transition-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxNCwKICAicmVxdWVzdENvdW50IjogMSwKICAicmVzcG9uc2VTdGF0dXMiOiAyMDAsCiAgIm90cFByZXNlbnQiOiB0cnVlCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-30ef4c05a98636eed44f",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "03-22 Hiển thị lỗi inline phía trên nút lấy mã khi email chưa đăng ký",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 481,
+                  "error": {
+                    "message": "Error: Thông báo lỗi inline hiển thị trong form phía trên nút Lấy mã OTP (native alert đơn lẻ là sai khác)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Thông báo lỗi inline hiển thị trong form phía trên nút Lấy mã OTP (native alert đơn lẻ là sai khác)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:63:11",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                      "column": 11,
+                      "line": 63
+                    },
+                    "snippet": "  61 |           inlineError.hasInlineError,\n  62 |           'Thông báo lỗi inline hiển thị trong form phía trên nút Lấy mã OTP (native alert đơn lẻ là sai khác)',\n> 63 |         ).toBe(dataValue(expected.inlineErrorAboveSubmit, 'inlineErrorAboveSubmit'));\n     |           ^\n  64 |         return;\n  65 |       }\n  66 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                        "column": 11,
+                        "line": 63
+                      },
+                      "message": "Error: Thông báo lỗi inline hiển thị trong form phía trên nút Lấy mã OTP (native alert đơn lẻ là sai khác)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  61 |           inlineError.hasInlineError,\n  62 |           'Thông báo lỗi inline hiển thị trong form phía trên nút Lấy mã OTP (native alert đơn lẻ là sai khác)',\n> 63 |         ).toBe(dataValue(expected.inlineErrorAboveSubmit, 'inlineErrorAboveSubmit'));\n     |           ^\n  64 |         return;\n  65 |       }\n  66 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts:63:11"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:05.478Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "inline-error-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJkaWFsb2dzIjogWwogICAgImFsZXJ0IgogIF0sCiAgImRpYWxvZ01lc3NhZ2VzIjogWwogICAgIkzhu5dpOiBVc2VyIG5vdCBmb3VuZCIKICBdLAogICJpbmxpbmVFcnJvciI6IHsKICAgICJoYXNJbmxpbmVFcnJvciI6IGZhbHNlLAogICAgInRleHRzIjogW10KICB9Cn0="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-22-Hiển--5335a-y-mã-khi-email-chưa-đăng-ký-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-otp-03-22-Hiển--5335a-y-mã-khi-email-chưa-đăng-ký-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-otp.spec.ts",
+                    "column": 11,
+                    "line": 63
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7ce217bf46aaba6577f9-540b999311ad5f8ae901",
+          "file": "FR-03/fr03-otp.spec.ts",
+          "line": 19,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "FR-03/fr03-request.spec.ts",
+      "file": "FR-03/fr03-request.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "03-01 Mở bước lấy OTP từ trang đăng nhập",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03, FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6412,
+                  "error": {
+                    "message": "Error: Chỉ báo bước hiện tại và tổng số bước\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n",
+                    "stack": "Error: Chỉ báo bước hiện tại và tổng số bước\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:22:91",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                      "column": 91,
+                      "line": 22
+                    },
+                    "snippet": "  20 |       const total = dataValue(expected.totalSteps, 'totalSteps');\n  21 |       const indicator = new RegExp(`(?:bước|step)\\\\s*${step}\\\\s*(?:/|trên|of|trong)\\\\s*${total}\\\\b`, 'i');\n> 22 |       await expect(ui.main.getByText(indicator), 'Chỉ báo bước hiện tại và tổng số bước').toBeVisible();\n     |                                                                                           ^\n  23 |       return;\n  24 |     }\n  25 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 91,
+                        "line": 22
+                      },
+                      "message": "Error: Chỉ báo bước hiện tại và tổng số bước\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Chỉ báo bước hiện tại và tổng số bước getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByText(/(?:bước|step)\\s*1\\s*(?:\\/|trên|of|trong)\\s*2\\b/i)\u001b[22m\n\n\n  20 |       const total = dataValue(expected.totalSteps, 'totalSteps');\n  21 |       const indicator = new RegExp(`(?:bước|step)\\\\s*${step}\\\\s*(?:/|trên|of|trong)\\\\s*${total}\\\\b`, 'i');\n> 22 |       await expect(ui.main.getByText(indicator), 'Chỉ báo bước hiện tại và tổng số bước').toBeVisible();\n     |                                                                                           ^\n  23 |       return;\n  24 |     }\n  25 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:22:91"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:06.586Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03, FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-01-Mở-bước-lấy-OTP-từ-trang-đăng-nhập-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-01-Mở-bước-lấy-OTP-từ-trang-đăng-nhập-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                    "column": 91,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-a6675a04bfa1d8fb7e24",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "03-02 Quay lại đăng nhập từ bước lấy OTP",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6371,
+                  "error": {
+                    "message": "Error: Hành động quay lại thuộc nội dung luồng quên mật khẩu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Hành động quay lại thuộc nội dung luồng quên mật khẩu getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\u001b[22m\n",
+                    "stack": "Error: Hành động quay lại thuộc nội dung luồng quên mật khẩu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Hành động quay lại thuộc nội dung luồng quên mật khẩu getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:30:10",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                      "column": 10,
+                      "line": 30
+                    },
+                    "snippet": "  28 |     if (id === '03-02') {\n  29 |       await expect(ui.backToLogin, 'Hành động quay lại thuộc nội dung luồng quên mật khẩu')\n> 30 |         .toBeVisible({ visible: dataValue(expected.backActionVisible, 'backActionVisible') });\n     |          ^\n  31 |       await ui.backToLogin.click();\n  32 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n  33 |       return;"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 10,
+                        "line": 30
+                      },
+                      "message": "Error: Hành động quay lại thuộc nội dung luồng quên mật khẩu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Hành động quay lại thuộc nội dung luồng quên mật khẩu getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').getByRole('link', { name: 'Quay lại đăng nhập', exact: true }).or(getByRole('main').getByRole('button', { name: 'Quay lại đăng nhập', exact: true }))\u001b[22m\n\n\n  28 |     if (id === '03-02') {\n  29 |       await expect(ui.backToLogin, 'Hành động quay lại thuộc nội dung luồng quên mật khẩu')\n> 30 |         .toBeVisible({ visible: dataValue(expected.backActionVisible, 'backActionVisible') });\n     |          ^\n  31 |       await ui.backToLogin.click();\n  32 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n  33 |       return;\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:30:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:14.621Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-02-Quay-lại-đăng-nhập-từ-bước-lấy-OTP-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-02-Quay-lại-đăng-nhập-từ-bước-lấy-OTP-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                    "column": 10,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-3ca484efe018afa6bc0a",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "03-03 Không cấp OTP khi email rỗng",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1310,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:23.120Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "email-submission-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJpbnZhbGlkRXZlbnQiOiB0cnVlLAogICJzdWJtaXRFdmVudCI6IGZhbHNlLAogICJ2YWx1ZU1pc3NpbmciOiB0cnVlLAogICJ0eXBlTWlzbWF0Y2giOiBmYWxzZSwKICAiaXNGb2N1c2VkIjogdHJ1ZSwKICAicmVxdWVzdENvdW50IjogMCwKICAicmVzcG9uc2VTdGF0dXMiOiBudWxsLAogICJkaWFsb2dzIjogW10sCiAgImRpYWxvZ0RldGFpbHMiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-e7ba967baf26e2fb2671",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "03-04 Ô email nhận diện địa chỉ sai định dạng",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03, FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5535,
+                  "error": {
+                    "message": "Error: FR-22 yêu cầu type=email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - FR-22 yêu cầu type=email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\u001b[22m\n\u001b[2m    14 × locator resolved to <input required=\"\" type=\"text\" value=\"no-at-sign\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n",
+                    "stack": "Error: FR-22 yêu cầu type=email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - FR-22 yêu cầu type=email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\u001b[22m\n\u001b[2m    14 × locator resolved to <input required=\"\" type=\"text\" value=\"no-at-sign\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:46:65",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                      "column": 65,
+                      "line": 46
+                    },
+                    "snippet": "  44 |         expect.soft(observed.valueMissing, 'HTML validity.valueMissing tại ô email').toBe(dataValue(expected.valueMissing, 'valueMissing'));\n  45 |       } else {\n> 46 |         await expect.soft(ui.email, 'FR-22 yêu cầu type=email').toHaveAttribute('type', dataValue(expected.emailType, 'emailType'));\n     |                                                                 ^\n  47 |         expect.soft(observed.typeMismatch, 'HTML validity.typeMismatch tại ô email').toBe(dataValue(expected.typeMismatch, 'typeMismatch'));\n  48 |       }\n  49 |       expect.soft(observed.invalidEvent, 'Sự kiện invalid tại ô email').toBe(dataValue(expected.invalidEvent, 'invalidEvent'));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 65,
+                        "line": 46
+                      },
+                      "message": "Error: FR-22 yêu cầu type=email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\nExpected: \u001b[32m\"email\"\u001b[39m\nReceived: \u001b[31m\"text\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - FR-22 yêu cầu type=email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input')) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).getByLabel(/^Nhập Email của bạn/).or(getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..').locator('input'))\u001b[22m\n\u001b[2m    14 × locator resolved to <input required=\"\" type=\"text\" value=\"no-at-sign\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"text\"\u001b[22m\n\n\n  44 |         expect.soft(observed.valueMissing, 'HTML validity.valueMissing tại ô email').toBe(dataValue(expected.valueMissing, 'valueMissing'));\n  45 |       } else {\n> 46 |         await expect.soft(ui.email, 'FR-22 yêu cầu type=email').toHaveAttribute('type', dataValue(expected.emailType, 'emailType'));\n     |                                                                 ^\n  47 |         expect.soft(observed.typeMismatch, 'HTML validity.typeMismatch tại ô email').toBe(dataValue(expected.typeMismatch, 'typeMismatch'));\n  48 |       }\n  49 |       expect.soft(observed.invalidEvent, 'Sự kiện invalid tại ô email').toBe(dataValue(expected.invalidEvent, 'invalidEvent'));\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:46:65"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 86,
+                        "line": 47
+                      },
+                      "message": "Error: HTML validity.typeMismatch tại ô email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  45 |       } else {\n  46 |         await expect.soft(ui.email, 'FR-22 yêu cầu type=email').toHaveAttribute('type', dataValue(expected.emailType, 'emailType'));\n> 47 |         expect.soft(observed.typeMismatch, 'HTML validity.typeMismatch tại ô email').toBe(dataValue(expected.typeMismatch, 'typeMismatch'));\n     |                                                                                      ^\n  48 |       }\n  49 |       expect.soft(observed.invalidEvent, 'Sự kiện invalid tại ô email').toBe(dataValue(expected.invalidEvent, 'invalidEvent'));\n  50 |       expect.soft(observed.requestCount, 'Số POST xin OTP sau khi submit').toBe(dataValue(expected.requestCount, 'requestCount'));\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:47:86"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 73,
+                        "line": 49
+                      },
+                      "message": "Error: Sự kiện invalid tại ô email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  47 |         expect.soft(observed.typeMismatch, 'HTML validity.typeMismatch tại ô email').toBe(dataValue(expected.typeMismatch, 'typeMismatch'));\n  48 |       }\n> 49 |       expect.soft(observed.invalidEvent, 'Sự kiện invalid tại ô email').toBe(dataValue(expected.invalidEvent, 'invalidEvent'));\n     |                                                                         ^\n  50 |       expect.soft(observed.requestCount, 'Số POST xin OTP sau khi submit').toBe(dataValue(expected.requestCount, 'requestCount'));\n  51 |       await expect.soft(ui.form).toBeVisible({ visible: dataValue(expected.requestFormVisible, 'requestFormVisible') });\n  52 |       await expect.soft(ui.demoOtp).toBeVisible({ visible: dataValue(expected.otpVisible, 'otpVisible') });\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:49:73"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 76,
+                        "line": 50
+                      },
+                      "message": "Error: Số POST xin OTP sau khi submit\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  48 |       }\n  49 |       expect.soft(observed.invalidEvent, 'Sự kiện invalid tại ô email').toBe(dataValue(expected.invalidEvent, 'invalidEvent'));\n> 50 |       expect.soft(observed.requestCount, 'Số POST xin OTP sau khi submit').toBe(dataValue(expected.requestCount, 'requestCount'));\n     |                                                                            ^\n  51 |       await expect.soft(ui.form).toBeVisible({ visible: dataValue(expected.requestFormVisible, 'requestFormVisible') });\n  52 |       await expect.soft(ui.demoOtp).toBeVisible({ visible: dataValue(expected.otpVisible, 'otpVisible') });\n  53 |       return;\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:50:76"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:26.011Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03, FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "email-submission-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJpbnZhbGlkRXZlbnQiOiBmYWxzZSwKICAic3VibWl0RXZlbnQiOiB0cnVlLAogICJ2YWx1ZU1pc3NpbmciOiBmYWxzZSwKICAidHlwZU1pc21hdGNoIjogZmFsc2UsCiAgImlzRm9jdXNlZCI6IGZhbHNlLAogICJyZXF1ZXN0Q291bnQiOiAxLAogICJyZXNwb25zZVN0YXR1cyI6IDQwNCwKICAiZGlhbG9ncyI6IFsKICAgICJhbGVydCIKICBdLAogICJkaWFsb2dEZXRhaWxzIjogWwogICAgewogICAgICAidHlwZSI6ICJhbGVydCIsCiAgICAgICJtZXNzYWdlIjogIkzhu5dpOiBVc2VyIG5vdCBmb3VuZCIKICAgIH0KICBdCn0="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-04-Ô-218a4--diện-địa-chỉ-sai-định-dạng-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-04-Ô-218a4--diện-địa-chỉ-sai-định-dạng-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                    "column": 65,
+                    "line": 46
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-bbcda9124db7fdd74e3c",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "03-20 Tab từ email đến nút lấy mã OTP",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-21"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1619,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:32.347Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-21"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "tab-environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJ0YWJSZWFjaGVzQnV0dG9uIjogdHJ1ZSwKICAiYWN0aXZlVGFnIjogIkJVVFRPTiIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-d45709098ce237937d80",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "03-21 Nhãn email hiển thị dấu bắt buộc",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-22"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5407,
+                  "error": {
+                    "message": "Error: Ký hiệu bắt buộc hiển thị cạnh nhãn email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\nExpected substring: \u001b[32m\"*\"\u001b[39m\nReceived string:    \u001b[31m\"Nhập Email của bạn\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Ký hiệu bắt buộc hiển thị cạnh nhãn email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\u001b[22m\n\u001b[2m    14 × locator resolved to <div>…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nhập Email của bạn\"\u001b[22m\n",
+                    "stack": "Error: Ký hiệu bắt buộc hiển thị cạnh nhãn email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\nExpected substring: \u001b[32m\"*\"\u001b[39m\nReceived string:    \u001b[31m\"Nhập Email của bạn\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Ký hiệu bắt buộc hiển thị cạnh nhãn email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\u001b[22m\n\u001b[2m    14 × locator resolved to <div>…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nhập Email của bạn\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:78:10",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                      "column": 10,
+                      "line": 78
+                    },
+                    "snippet": "  76 |       await expect(ui.emailLabel).toBeVisible();\n  77 |       await expect(ui.emailLabel.locator('..'), 'Ký hiệu bắt buộc hiển thị cạnh nhãn email')\n> 78 |         .toContainText(dataValue(expected.requiredMarker, 'requiredMarker'), { useInnerText: true });\n     |          ^\n  79 |       return;\n  80 |     }\n  81 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                        "column": 10,
+                        "line": 78
+                      },
+                      "message": "Error: Ký hiệu bắt buộc hiển thị cạnh nhãn email\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\nExpected substring: \u001b[32m\"*\"\u001b[39m\nReceived string:    \u001b[31m\"Nhập Email của bạn\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Ký hiệu bắt buộc hiển thị cạnh nhãn email getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('main').locator('form').filter({ has: getByRole('button', { name: 'Lấy mã OTP', exact: true }) }).locator('label').filter({ hasText: /^Nhập Email của bạn/ }).locator('..')\u001b[22m\n\u001b[2m    14 × locator resolved to <div>…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Nhập Email của bạn\"\u001b[22m\n\n\n  76 |       await expect(ui.emailLabel).toBeVisible();\n  77 |       await expect(ui.emailLabel.locator('..'), 'Ký hiệu bắt buộc hiển thị cạnh nhãn email')\n> 78 |         .toContainText(dataValue(expected.requiredMarker, 'requiredMarker'), { useInnerText: true });\n     |          ^\n  79 |       return;\n  80 |     }\n  81 |\n    at <workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts:78:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:35.877Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-22"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-21-Nhãn-email-hiển-thị-dấu-bắt-buộc-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/test-results/FR-03-fr03-request-03-21-Nhãn-email-hiển-thị-dấu-bắt-buộc-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-03/fr03-request.spec.ts",
+                    "column": 10,
+                    "line": 78
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d1888e8fd826e995748a-510df5169e5d71539604",
+          "file": "FR-03/fr03-request.spec.ts",
+          "line": 10,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "FR-03/fr03-reset.spec.ts",
+      "file": "FR-03/fr03-reset.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "03-16 Không gửi đặt lại mật khẩu khi bỏ trống mã OTP",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1448,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:41.860Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "reset-required-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxNSwKICAidGFyZ2V0RmllbGQiOiAib3RwIiwKICAidmFsdWVNaXNzaW5nIjogdHJ1ZSwKICAiaW52YWxpZEV2ZW50IjogdHJ1ZSwKICAiaXNGb2N1c2VkIjogdHJ1ZSwKICAicmVxdWVzdENvdW50IjogMCwKICAicmVzcG9uc2VTdGF0dXMiOiBudWxsLAogICJkaWFsb2dzIjogW10KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "82c428b8c48c45405277-72463a3a458960bd2630",
+          "file": "FR-03/fr03-reset.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "03-18 Không gửi đặt lại mật khẩu khi bỏ trống mật khẩu mới",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 606,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:44.726Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "reset-required-observation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxNiwKICAidGFyZ2V0RmllbGQiOiAibmV3UGFzc3dvcmQiLAogICJ2YWx1ZU1pc3NpbmciOiB0cnVlLAogICJpbnZhbGlkRXZlbnQiOiB0cnVlLAogICJpc0ZvY3VzZWQiOiB0cnVlLAogICJyZXF1ZXN0Q291bnQiOiAwLAogICJyZXNwb25zZVN0YXR1cyI6IG51bGwsCiAgImRpYWxvZ3MiOiBbXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "82c428b8c48c45405277-c3606a0a4f3879b9b113",
+          "file": "FR-03/fr03-reset.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "03-23 Ô OTP nhận đủ sáu chữ số kể cả số 0 ở đầu",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:45.338Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "otp-input-preservation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxNywKICAicHJlc2VydmVkTGVuZ3RoIjogNgp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "82c428b8c48c45405277-afbd90af2bb6cd975f8c",
+          "file": "FR-03/fr03-reset.spec.ts",
+          "line": 17,
+          "column": 3
+        },
+        {
+          "title": "03-24 Ô mật khẩu mới giữ nguyên ký tự đặc biệt hợp lệ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "FR-03, FR-01"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 445,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T04:07:45.755Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "FR-03, FR-01"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "password-input-preservation",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NvdW50SWQiOiAxOCwKICAicHJlc2VydmVkTGVuZ3RoIjogOAp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "82c428b8c48c45405277-98257e83d6909617d1de",
+          "file": "FR-03/fr03-reset.spec.ts",
+          "line": 17,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T04:06:33.234Z",
+    "duration": 73249.171,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,1383 @@
+{
+  "config": {
+    "argv": [
+      "<home>/.nvm/versions/node/v24.23.0/bin/node",
+      "<workspace>/tests/playwright/node_modules/@playwright/test/cli.js",
+      "test",
+      "--project",
+      "firefox"
+    ],
+    "configFile": "<workspace>/tests/playwright/playwright.config.ts",
+    "rootDir": "<workspace>/tests/playwright/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "operator": "Run by: 23120367",
+      "startedAt": "2026-12-10T10:21:24.180Z",
+      "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+      "feature": "FR-07",
+      "browser": "firefox",
+      "runKind": "Functional tests",
+      "locale": "vi-VN",
+      "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T10:21:24.180Z",
+          "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+          "feature": "FR-07",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-07/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T10:21:24.180Z",
+          "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+          "feature": "FR-07",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-07/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T10:21:24.180Z",
+          "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+          "feature": "FR-07",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/FR-07/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "operator": "Run by: 23120367",
+          "startedAt": "2026-12-10T10:21:24.180Z",
+          "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+          "feature": "FR-07",
+          "browser": "firefox",
+          "runKind": "Functional tests",
+          "locale": "vi-VN",
+          "sourceRevision": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "<workspace>/tests/playwright/specs",
+        "snapshotDir": "<workspace>/tests/playwright/specs",
+        "testIgnore": [],
+        "testMatch": "**/FR-07/**/*.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "locale": "vi-VN",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "browserName": "firefox",
+          "launchOptions": {
+            "env": {
+              "ANTIGRAVITY_AGENT": "1",
+              "NVM_INC": "<home>/.nvm/versions/node/v24.23.0/include/node",
+              "VSCODE_CRASH_REPORTER_PROCESS_TYPE": "extensionHost",
+              "NODE": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "ANTIGRAVITY_CONVERSATION_ID": "a9d75cf2-b190-4d37-8614-a4aa6bf93664",
+              "SSL_CERT_FILE": "/etc/ssl/cert.pem",
+              "INIT_CWD": "<workspace>",
+              "NVM_CD_FLAGS": "-q",
+              "TERM": "dumb",
+              "SHELL": "/bin/zsh",
+              "TMPDIR": "/var/folders/gj/vqdgggfd2fjbqf92lcy9wt500000gn/T/",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "npm_config_global_prefix": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_APP_DATA_DIR": "<home>/.gemini/antigravity",
+              "CONDA_SHLVL": "1",
+              "CONDA_PROMPT_MODIFIER": "(base) ",
+              "VSCODE_NODE_COMPILE_CACHE_ROOT": "/Applications/Visual Studio Code.app/Contents/Resources/app/node-compile-cache",
+              "FPATH": "<home>/.oh-my-zsh/plugins/git:<home>/.oh-my-zsh/functions:<home>/.oh-my-zsh/completions:<home>/.oh-my-zsh/custom/functions:<home>/.oh-my-zsh/custom/completions:<home>/.oh-my-zsh/cache/completions:<home>/.docker/completions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "COLOR": "1",
+              "VSCODE_NODE_COMPILE_CACHE_KIND": "extension-host",
+              "npm_config_noproxy": "",
+              "npm_config_local_prefix": "<workspace>/tests/playwright",
+              "ZSH": "<home>/.oh-my-zsh",
+              "GIT_EDITOR": "false",
+              "_CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "USER": "thuytran",
+              "NVM_DIR": "<home>/.nvm",
+              "LS_COLORS": "di=1;36:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43",
+              "COMMAND_MODE": "unix2003",
+              "npm_config_globalconfig": "<workspace>/tests/playwright/etc/npmrc",
+              "CONDA_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/conda",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.WA4K37GYK4/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x0",
+              "npm_execpath": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "ELECTRON_RUN_AS_NODE": "1",
+              "ANTIGRAVITY_LS_VERSION": "cli-2.39.0",
+              "LSCOLORS": "Gxfxcxdxbxegedabagacad",
+              "ANTIGRAVITY_VSCODE_HOST": "1",
+              "PATH": "<workspace>/tests/playwright/node_modules/.bin:<workspace>/tests/node_modules/.bin:<workspace>/node_modules/.bin:<home>/Workspace/node_modules/.bin:<home>/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:<home>/.gemini/antigravity/bin:/Applications/Android Studio.app/Contents/jbr/Contents/Home/bin:<home>/.local/bin:<home>/Library/Android/sdk/platform-tools:<home>/.antigravity-ide/antigravity-ide/bin:/opt/homebrew/Caskroom/miniconda/base/bin:/opt/homebrew/Caskroom/miniconda/base/condabin:<home>/Library/TinyTeX/bin/universal-darwin:/Library/PostgreSQL/18/bin:<home>/.antigravity/antigravity/bin:<home>/.nvm/versions/node/v24.23.0/bin:/opt/homebrew/bin:<home>/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/opt/homebrew/bin:<home>/.docker/bin:<home>/go/bin",
+              "npm_package_json": "<workspace>/tests/playwright/package.json",
+              "_": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_userconfig": "<home>/.npmrc",
+              "npm_config_init_module": "<home>/.npm-init.js",
+              "__CFBundleIdentifier": "com.microsoft.VSCode",
+              "CONDA_PREFIX": "/opt/homebrew/Caskroom/miniconda/base",
+              "npm_command": "test",
+              "PWD": "<workspace>/tests/playwright",
+              "ANTIGRAVITY_SOURCE_METADATA": "{\"tool\":{\"conversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"stepIndex\":414, \"toolCall\":{\"id\":\"call_10443241677606205801\", \"name\":\"run_command\", \"argumentsJson\":\"{\\\"BypassSandbox\\\":true,\\\"CommandLine\\\":\\\"npm --prefix tests/playwright test -- --feature FR-07\\\",\\\"NotificationTimeoutSeconds\\\":180,\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run final FR-07 3-browser matrix\\\"}\"}}, \"conversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"stepIndex\":414, \"rootConversationId\":\"a9d75cf2-b190-4d37-8614-a4aa6bf93664\", \"contentKind\":\"CONTENT_KIND_CONVERSATION\"}",
+              "VSCODE_HANDLES_UNCAUGHT_ERRORS": "true",
+              "JAVA_HOME": "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+              "npm_lifecycle_event": "test",
+              "EDITOR": "vi",
+              "VSCODE_ESM_ENTRYPOINT": "vs/workbench/api/node/extensionHostProcess",
+              "P9K_SSH": "0",
+              "npm_package_name": "hw04-playwright",
+              "USERPROFILE": "<home>",
+              "LANG": "C.UTF-8",
+              "AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP": "1",
+              "npm_config_npm_version": "11.21.3",
+              "NODE_USE_SYSTEM_CA": "1",
+              "XPC_FLAGS": "0x0",
+              "npm_package_engines_node": ">=22.12.0",
+              "ANTIGRAVITY_CSRF_TOKEN": "5dfdbb95-09cd-4c14-8e5b-9bd9740fcf55",
+              "MACH_PORT_RENDEZVOUS_PEER_VALDATION": "1",
+              "npm_config_node_gyp": "<home>/.nvm/versions/node/v24.23.0/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "npm_package_version": "1.0.0",
+              "_CONDA_ROOT": "/opt/homebrew/Caskroom/miniconda/base",
+              "XPC_SERVICE_NAME": "application.com.microsoft.VSCode.120611629.120611635",
+              "SHLVL": "1",
+              "HOME": "<home>",
+              "ANTIGRAVITY_TRAJECTORY_ID": "92d94d24-c281-4cb4-8410-563ec20e6159",
+              "ANTIGRAVITY_LS_ADDRESS": "localhost:60867",
+              "VSCODE_NLS_CONFIG": "{\"userLocale\":\"en-us\",\"osLocale\":\"en-vn\",\"resolvedLanguage\":\"en\",\"defaultMessagesFile\":\"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json\",\"locale\":\"en-us\",\"availableLanguages\":{},\"regionalLocale\":\"en-vn\"}",
+              "APPLICATION_INSIGHTS_NO_STATSBEAT": "true",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "npm_config_cache": "<home>/.npm",
+              "ANTIGRAVITY_AUTH_SUCCESS_APP": "vscode",
+              "LOGNAME": "thuytran",
+              "LESS": "-R",
+              "CONDA_PYTHON_EXE": "/opt/homebrew/Caskroom/miniconda/base/bin/python",
+              "npm_lifecycle_script": "node scripts/run-matrix.mjs functional",
+              "ANTIGRAVITY_AGENTAPI_EXE": "<home>/.gemini/bin/agy",
+              "AGY_ENABLE_HUB": "1",
+              "VSCODE_IPC_HOOK": "<home>/Library/Application Support/Code/1.14-main.sock",
+              "VSCODE_CODE_CACHE_PATH": "<home>/Library/Application Support/Code/CachedData/b26542a094470aaf60ce086474e7ff20588b3d0f",
+              "NVM_BIN": "<home>/.nvm/versions/node/v24.23.0/bin",
+              "CONDA_DEFAULT_ENV": "base",
+              "npm_config_user_agent": "npm/11.21.3 node/v24.23.0 darwin arm64 workspaces/false",
+              "ANTIGRAVITY_PROJECT_ID": "348d9d25-a8ee-4956-a30b-e0ec51b453a6",
+              "VSCODE_PID": "5451",
+              "INFOPATH": "/opt/homebrew/share/info:",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "OSLogRateLimit": "64",
+              "GIT_PAGER": "cat",
+              "VSCODE_L10N_BUNDLE_LOCATION": "",
+              "VSCODE_CWD": "/",
+              "NODE_EXTRA_CA_CERTS": "/etc/ssl/cert.pem",
+              "npm_node_execpath": "<home>/.nvm/versions/node/v24.23.0/bin/node",
+              "npm_config_prefix": "<workspace>/tests/playwright",
+              "PLAYWRIGHT_BROWSERS_PATH": "<workspace>/artifacts/hw04/browsers",
+              "HW04_RUN_ID": "2026-12-10T10-19-43-370Z-7f0a73ff",
+              "HW04_MODE": "functional",
+              "HW04_FEATURE": "FR-07",
+              "HW04_BROWSER": "firefox",
+              "HW04_STARTED_AT": "2026-12-10T10:21:24.180Z",
+              "HW04_OUTPUT": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox",
+              "HW04_REVISION": "0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4",
+              "HW04_WEB_URL": "http://127.0.0.1:62471",
+              "HW04_ADMIN_URL": "http://127.0.0.1:62472",
+              "HW04_API_URL": "http://127.0.0.1:62473/api",
+              "HW04_FIREFOX_APP_DATA": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/firefox-app-data",
+              "CFFIXED_USER_HOME": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/firefox-app-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html",
+          "title": "Functional tests · FR-07 · firefox · Run by: 23120367 · 2026-12-10T10:21:24.180Z"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "FR-07/fr07-add-and-merge.spec.ts",
+      "file": "FR-07/fr07-add-and-merge.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "07-05 adding single product creates one row with quantity 1 and formatted price",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07, SRS FR-21"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2225,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:21:24.849Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07, SRS FR-21"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2fffcc3d15f7273ad0eb-7b8bca1915494c663559",
+          "file": "FR-07/fr07-add-and-merge.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-06 adding same product consecutively merges into one row with quantity 2",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10905,
+                  "error": {
+                    "message": "Error: Tổng số dòng trong giỏ hàng phải là 1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 1 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                    "stack": "Error: Tổng số dòng trong giỏ hàng phải là 1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 1 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:39:95",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                      "column": 95,
+                      "line": 39
+                    },
+                    "snippet": "  37 |\n  38 |     const expectedRowCount = dataValue(expected.rowCount, 'rowCount');\n> 39 |     await expect.soft(ui.cartRows, `Tổng số dòng trong giỏ hàng phải là ${expectedRowCount}`).toHaveCount(\n     |                                                                                               ^\n  40 |       expectedRowCount,\n  41 |     );\n  42 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                        "column": 95,
+                        "line": 39
+                      },
+                      "message": "Error: Tổng số dòng trong giỏ hàng phải là 1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 1 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  37 |\n  38 |     const expectedRowCount = dataValue(expected.rowCount, 'rowCount');\n> 39 |     await expect.soft(ui.cartRows, `Tổng số dòng trong giỏ hàng phải là ${expectedRowCount}`).toHaveCount(\n     |                                                                                               ^\n  40 |       expectedRowCount,\n  41 |     );\n  42 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:39:95"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                        "column": 93,
+                        "line": 46
+                      },
+                      "message": "Error: Sản phẩm Bàn phím cơ Keychron Q1 phải gộp thành đúng 1 dòng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Sản phẩm Bàn phím cơ Keychron Q1 phải gộp thành đúng 1 dòng locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  44 |       const productName = fr07Fixtures.products[rowSpec.product].name;\n  45 |       const matchingRows = ui.cartRowsByProduct(productName);\n> 46 |       await expect.soft(matchingRows, `Sản phẩm ${productName} phải gộp thành đúng 1 dòng`).toHaveCount(1);\n     |                                                                                             ^\n  47 |       if ((await matchingRows.count()) === 1) {\n  48 |         const cells = matchingRows.first().locator('td');\n  49 |         await expect.soft(cells.nth(1), `Đơn giá của ${productName}`).toHaveText(rowSpec.unitPrice);\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:46:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:21:29.599Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-4b7d9-nto-one-row-with-quantity-2-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-4b7d9-nto-one-row-with-quantity-2-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                    "column": 95,
+                    "line": 39
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2fffcc3d15f7273ad0eb-bea0d62311426d7f4b08",
+          "file": "FR-07/fr07-add-and-merge.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-07 adding two distinct products creates two separate rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1974,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:21:41.301Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2fffcc3d15f7273ad0eb-43682ebe3f2ef0a1b3d1",
+          "file": "FR-07/fr07-add-and-merge.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-08 adding interleaved products merges same product into existing row",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11273,
+                  "error": {
+                    "message": "Error: Tổng số dòng trong giỏ hàng phải là 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m3\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 2 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 3 elements\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n",
+                    "stack": "Error: Tổng số dòng trong giỏ hàng phải là 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m3\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 2 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 3 elements\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:39:95",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                      "column": 95,
+                      "line": 39
+                    },
+                    "snippet": "  37 |\n  38 |     const expectedRowCount = dataValue(expected.rowCount, 'rowCount');\n> 39 |     await expect.soft(ui.cartRows, `Tổng số dòng trong giỏ hàng phải là ${expectedRowCount}`).toHaveCount(\n     |                                                                                               ^\n  40 |       expectedRowCount,\n  41 |     );\n  42 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                        "column": 95,
+                        "line": 39
+                      },
+                      "message": "Error: Tổng số dòng trong giỏ hàng phải là 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m3\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Tổng số dòng trong giỏ hàng phải là 2 locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 3 elements\u001b[22m\n\u001b[2m       - unexpected value \"3\"\u001b[22m\n\n\n  37 |\n  38 |     const expectedRowCount = dataValue(expected.rowCount, 'rowCount');\n> 39 |     await expect.soft(ui.cartRows, `Tổng số dòng trong giỏ hàng phải là ${expectedRowCount}`).toHaveCount(\n     |                                                                                               ^\n  40 |       expectedRowCount,\n  41 |     );\n  42 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:39:95"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                        "column": 93,
+                        "line": 46
+                      },
+                      "message": "Error: Sản phẩm Bàn phím cơ Keychron Q1 phải gộp thành đúng 1 dòng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Sản phẩm Bàn phím cơ Keychron Q1 phải gộp thành đúng 1 dòng locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  44 |       const productName = fr07Fixtures.products[rowSpec.product].name;\n  45 |       const matchingRows = ui.cartRowsByProduct(productName);\n> 46 |       await expect.soft(matchingRows, `Sản phẩm ${productName} phải gộp thành đúng 1 dòng`).toHaveCount(1);\n     |                                                                                             ^\n  47 |       if ((await matchingRows.count()) === 1) {\n  48 |         const cells = matchingRows.first().locator('td');\n  49 |         await expect.soft(cells.nth(1), `Đơn giá của ${productName}`).toHaveText(rowSpec.unitPrice);\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:46:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:21:45.220Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-48244-e-product-into-existing-row-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-48244-e-product-into-existing-row-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                    "column": 95,
+                    "line": 39
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2fffcc3d15f7273ad0eb-95b2ea87b675f3bdc264",
+          "file": "FR-07/fr07-add-and-merge.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-17 navbar cart link shows quantity badge after adding items",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-23, SRS FR-24"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7158,
+                  "error": {
+                    "message": "Error: Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('header nav a[href=\"/cart\"]')\nExpected pattern: \u001b[32m/(?:^|\\D)2(?:\\D|$)/\u001b[39m\nReceived string:  \u001b[31m\"Giỏ hàng\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2 locator('header nav a[href=\"/cart\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('header nav a[href=\"/cart\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <a href=\"/cart\" data-discover=\"true\" class=\"hover:underline\">Giỏ hàng</a>\u001b[22m\n\u001b[2m       - unexpected value \"Giỏ hàng\"\u001b[22m\n",
+                    "stack": "Error: Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('header nav a[href=\"/cart\"]')\nExpected pattern: \u001b[32m/(?:^|\\D)2(?:\\D|$)/\u001b[39m\nReceived string:  \u001b[31m\"Giỏ hàng\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2 locator('header nav a[href=\"/cart\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('header nav a[href=\"/cart\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <a href=\"/cart\" data-discover=\"true\" class=\"hover:underline\">Giỏ hàng</a>\u001b[22m\n\u001b[2m       - unexpected value \"Giỏ hàng\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:31:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                      "column": 9,
+                      "line": 31
+                    },
+                    "snippet": "  29 |         ui.navCartLink,\n  30 |         `Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng ${badgeCount}`,\n> 31 |       ).toHaveText(exactBadgePattern);\n     |         ^\n  32 |       return;\n  33 |     }\n  34 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                        "column": 9,
+                        "line": 31
+                      },
+                      "message": "Error: Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('header nav a[href=\"/cart\"]')\nExpected pattern: \u001b[32m/(?:^|\\D)2(?:\\D|$)/\u001b[39m\nReceived string:  \u001b[31m\"Giỏ hàng\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng 2 locator('header nav a[href=\"/cart\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('header nav a[href=\"/cart\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <a href=\"/cart\" data-discover=\"true\" class=\"hover:underline\">Giỏ hàng</a>\u001b[22m\n\u001b[2m       - unexpected value \"Giỏ hàng\"\u001b[22m\n\n\n  29 |         ui.navCartLink,\n  30 |         `Link Giỏ hàng trên navbar phải hiển thị chính xác badge số lượng ${badgeCount}`,\n> 31 |       ).toHaveText(exactBadgePattern);\n     |         ^\n  32 |       return;\n  33 |     }\n  34 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts:31:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:21:57.403Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-23, SRS FR-24"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-514c5-ty-badge-after-adding-items-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-add-and-merge-0-514c5-ty-badge-after-adding-items-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts",
+                    "column": 9,
+                    "line": 31
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2fffcc3d15f7273ad0eb-c34bb3b11facd8c947a2",
+          "file": "FR-07/fr07-add-and-merge.spec.ts",
+          "line": 16,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "FR-07/fr07-empty-and-structure.spec.ts",
+      "file": "FR-07/fr07-empty-and-structure.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "07-01 empty cart shows clear message and zero rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1613,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:08.148Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8a28c8ac996d2a417127-dbb52e00daad0f437ff1",
+          "file": "FR-07/fr07-empty-and-structure.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "07-02 empty cart displays illustration or icon",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07, SRS FR-24"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5575,
+                  "error": {
+                    "message": "Error: Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\u001b[22m\n",
+                    "stack": "Error: Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:32:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                      "column": 9,
+                      "line": 32
+                    },
+                    "snippet": "  30 |         ui.emptyStateIllustrations.first(),\n  31 |         'Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state',\n> 32 |       ).toBeVisible();\n     |         ^\n  33 |       return;\n  34 |     }\n  35 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                        "column": 9,
+                        "line": 32
+                      },
+                      "message": "Error: Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('div').filter({ has: getByRole('heading', { name: /giỏ hàng.*trống|trống/i }) }).locator('img, svg').first()\u001b[22m\n\n\n  30 |         ui.emptyStateIllustrations.first(),\n  31 |         'Giỏ hàng trống phải có hình minh họa hoặc icon hiển thị trong vùng empty state',\n> 32 |       ).toBeVisible();\n     |         ^\n  33 |       return;\n  34 |     }\n  35 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:32:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:11.420Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07, SRS FR-24"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-25a66-splays-illustration-or-icon-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-25a66-splays-illustration-or-icon-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                    "column": 9,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a28c8ac996d2a417127-1da4bfc82b5034a356d2",
+          "file": "FR-07/fr07-empty-and-structure.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "07-03 empty cart continue shopping returns to home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:17.902Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8a28c8ac996d2a417127-b52b8a13deeebff575bb",
+          "file": "FR-07/fr07-empty-and-structure.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "07-04 cart table renders required five column headers",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5799,
+                  "error": {
+                    "message": "Error: Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table thead th')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS locator('main').locator('table thead th') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table thead th')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n",
+                    "stack": "Error: Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table thead th')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS locator('main').locator('table thead th') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table thead th')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:55:91",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                      "column": 91,
+                      "line": 55
+                    },
+                    "snippet": "  53 |       await openCartViaNavbar(page);\n  54 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n> 55 |       await expect(ui.cartHeaders, 'Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS').toHaveText(\n     |                                                                                           ^\n  56 |         dataValue(expected.headers, 'headers'),\n  57 |       );\n  58 |       return;"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                        "column": 91,
+                        "line": 55
+                      },
+                      "message": "Error: Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table thead th')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"Sản phẩm\",\u001b[22m\n\u001b[32m-   \"Đơn giá\",\u001b[39m\n\u001b[31m+   \"Giá\",\u001b[39m\n\u001b[2m    \"Số lượng\",\u001b[22m\n\u001b[2m    \"Thành tiền\",\u001b[22m\n\u001b[2m    \"Thao tác\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS locator('main').locator('table thead th') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table thead th')\u001b[22m\n\u001b[2m    14 × locator resolved to 5 elements\u001b[22m\n\n\n  53 |       await openCartViaNavbar(page);\n  54 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n> 55 |       await expect(ui.cartHeaders, 'Bảng giỏ hàng phải có đủ 5 cột theo đúng thứ tự SRS').toHaveText(\n     |                                                                                           ^\n  56 |         dataValue(expected.headers, 'headers'),\n  57 |       );\n  58 |       return;\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:55:91"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:22.223Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-54db8-equired-five-column-headers-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-54db8-equired-five-column-headers-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                    "column": 91,
+                    "line": 55
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a28c8ac996d2a417127-c1ec04805860538e131d",
+          "file": "FR-07/fr07-empty-and-structure.spec.ts",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "07-18 cart page renders subpage breadcrumb outside navbar",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-23"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6794,
+                  "error": {
+                    "message": "Error: Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\u001b[22m\n",
+                    "stack": "Error: Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:67:9",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                      "column": 9,
+                      "line": 67
+                    },
+                    "snippet": "  65 |         ui.breadcrumb.first(),\n  66 |         'Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang',\n> 67 |       ).toBeVisible({ visible: dataValue(expected.breadcrumbVisible, 'breadcrumbVisible') });\n     |         ^\n  68 |       return;\n  69 |     }\n  70 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                        "column": 9,
+                        "line": 67
+                      },
+                      "message": "Error: Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('nav[aria-label*=\"breadcrumb\" i], [class*=\"breadcrumb\" i], [data-testid*=\"breadcrumb\" i], ol.breadcrumb').or(locator('main').locator('nav, ol, div, p').filter({ has: getByRole('link', { name: /trang chủ|home/i }) }).filter({ hasText: /giỏ hàng/i })).first()\u001b[22m\n\n\n  65 |         ui.breadcrumb.first(),\n  66 |         'Trang Giỏ hàng phải có breadcrumb điều hướng trong nội dung trang',\n> 67 |       ).toBeVisible({ visible: dataValue(expected.breadcrumbVisible, 'breadcrumbVisible') });\n     |         ^\n  68 |       return;\n  69 |     }\n  70 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts:67:9"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:28.952Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-23"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-7ca2c-e-breadcrumb-outside-navbar-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-empty-and-struc-7ca2c-e-breadcrumb-outside-navbar-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts",
+                    "column": 9,
+                    "line": 67
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8a28c8ac996d2a417127-11b51f8326dd79d02c3e",
+          "file": "FR-07/fr07-empty-and-structure.spec.ts",
+          "line": 10,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+      "file": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "07-09 increment button increases item quantity and recalculates line and cart totals",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7170,
+                  "error": {
+                    "message": "Error: Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\u001b[22m\n",
+                    "stack": "Error: Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:33:82",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                      "column": 82,
+                      "line": 33
+                    },
+                    "snippet": "  31 |         exact: true,\n  32 |       });\n> 33 |       await expect(plusBtn, `Dòng ${targetName} phải có nút + để tăng số lượng`).toBeVisible({\n     |                                                                                  ^\n  34 |         visible: dataValue(expected.incrementVisible, 'incrementVisible'),\n  35 |       });\n  36 |       await plusBtn.click();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 82,
+                        "line": 33
+                      },
+                      "message": "Error: Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Dòng Bàn phím cơ Keychron Q1 phải có nút + để tăng số lượng locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }).first().getByRole('button', { name: '+', exact: true })\u001b[22m\n\n\n  31 |         exact: true,\n  32 |       });\n> 33 |       await expect(plusBtn, `Dòng ${targetName} phải có nút + để tăng số lượng`).toBeVisible({\n     |                                                                                  ^\n  34 |         visible: dataValue(expected.incrementVisible, 'incrementVisible'),\n  35 |       });\n  36 |       await plusBtn.click();\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:33:82"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:38.940Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--99a16-ulates-line-and-cart-totals-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--99a16-ulates-line-and-cart-totals-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                    "column": 82,
+                    "line": 33
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7b7a088d84e8773d5529-c6e5fc174a75e7bb1ffd",
+          "file": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-12 delete requires confirmation dialog and canceling preserves item",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07, SRS FR-24"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 17461,
+                  "error": {
+                    "message": "Error: Phải xuất hiện dialog xác nhận trước khi xóa sản phẩm khỏi giỏ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Phải xuất hiện dialog xác nhận trước khi xóa sản phẩm khỏi giỏ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:76:10",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                      "column": 10,
+                      "line": 76
+                    },
+                    "snippet": "  74 |       expect\n  75 |         .soft(dialogObserved, 'Phải xuất hiện dialog xác nhận trước khi xóa sản phẩm khỏi giỏ')\n> 76 |         .toBe(dataValue(expected.confirmationRequired, 'confirmationRequired'));\n     |          ^\n  77 |       await expect\n  78 |         .soft(ui.cartRows, 'Khi chưa xác nhận hoặc chọn hủy, các dòng trong giỏ phải được giữ nguyên')\n  79 |         .toHaveCount(dataValue(expected.rowCount, 'rowCount'));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 76
+                      },
+                      "message": "Error: Phải xuất hiện dialog xác nhận trước khi xóa sản phẩm khỏi giỏ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  74 |       expect\n  75 |         .soft(dialogObserved, 'Phải xuất hiện dialog xác nhận trước khi xóa sản phẩm khỏi giỏ')\n> 76 |         .toBe(dataValue(expected.confirmationRequired, 'confirmationRequired'));\n     |          ^\n  77 |       await expect\n  78 |         .soft(ui.cartRows, 'Khi chưa xác nhận hoặc chọn hủy, các dòng trong giỏ phải được giữ nguyên')\n  79 |         .toHaveCount(dataValue(expected.rowCount, 'rowCount'));\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:76:10"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 79
+                      },
+                      "message": "Error: Khi chưa xác nhận hoặc chọn hủy, các dòng trong giỏ phải được giữ nguyên\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr')\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Khi chưa xác nhận hoặc chọn hủy, các dòng trong giỏ phải được giữ nguyên locator('main').locator('table tbody tr') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  77 |       await expect\n  78 |         .soft(ui.cartRows, 'Khi chưa xác nhận hoặc chọn hủy, các dòng trong giỏ phải được giữ nguyên')\n> 79 |         .toHaveCount(dataValue(expected.rowCount, 'rowCount'));\n     |          ^\n  80 |       for (const rowSpec of dataValue(expected.rows, 'rows')) {\n  81 |         const productName = fr07Fixtures.products[rowSpec.product].name;\n  82 |         await expect\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:79:10"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 12,
+                        "line": 84
+                      },
+                      "message": "Error: Sản phẩm Bàn phím cơ Keychron Q1 vẫn phải còn trong giỏ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Sản phẩm Bàn phím cơ Keychron Q1 vẫn phải còn trong giỏ locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('table tbody tr').filter({ has: getByRole('cell', { name: 'Bàn phím cơ Keychron Q1', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n  82 |         await expect\n  83 |           .soft(ui.cartRowsByProduct(productName), `Sản phẩm ${productName} vẫn phải còn trong giỏ`)\n> 84 |           .toHaveCount(1);\n     |            ^\n  85 |       }\n  86 |       await expect\n  87 |         .soft(ui.cartTotalArea, `Tổng tiền giữ nguyên ${dataValue(expected.totalAmount, 'totalAmount')}`)\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:84:12"
+                    },
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 88
+                      },
+                      "message": "Error: Tổng tiền giữ nguyên 10.000.000 ₫\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('.text-xl')\nExpected substring: \u001b[32m\"\u001b[7m10\u001b[27m.000.000 ₫\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mTổng tạm tính: 6\u001b[27m.000.000 ₫\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Tổng tiền giữ nguyên 10.000.000 ₫ locator('main').locator('.text-xl') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('.text-xl')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"text-xl font-bold\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Tổng tạm tính: 6.000.000 ₫\"\u001b[22m\n\n\n  86 |       await expect\n  87 |         .soft(ui.cartTotalArea, `Tổng tiền giữ nguyên ${dataValue(expected.totalAmount, 'totalAmount')}`)\n> 88 |         .toContainText(dataValue(expected.totalAmount, 'totalAmount'));\n     |          ^\n  89 |       return;\n  90 |     }\n  91 |\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:88:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:22:48.753Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07, SRS FR-24"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--d5b1a-nd-canceling-preserves-item-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--d5b1a-nd-canceling-preserves-item-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                    "column": 10,
+                    "line": 76
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7b7a088d84e8773d5529-7209b8c66285bc6ca24c",
+          "file": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-15 cart total displays exact label Tong cong and formatted sum of two items",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07, SRS FR-21"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7474,
+                  "error": {
+                    "message": "Error: Nhãn tổng tiền phải chính xác là \"Tổng cộng\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('.text-xl')\nExpected substring: \u001b[32m\"Tổng \u001b[7mcộng\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Tổng \u001b[7mtạm tính: 10.000.000 ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Nhãn tổng tiền phải chính xác là \"Tổng cộng\" locator('main').locator('.text-xl') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('.text-xl')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"text-xl font-bold\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Tổng tạm tính: 10.000.000 ₫\"\u001b[22m\n",
+                    "stack": "Error: Nhãn tổng tiền phải chính xác là \"Tổng cộng\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('.text-xl')\nExpected substring: \u001b[32m\"Tổng \u001b[7mcộng\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Tổng \u001b[7mtạm tính: 10.000.000 ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Nhãn tổng tiền phải chính xác là \"Tổng cộng\" locator('main').locator('.text-xl') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('.text-xl')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"text-xl font-bold\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Tổng tạm tính: 10.000.000 ₫\"\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:95:10",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                      "column": 10,
+                      "line": 95
+                    },
+                    "snippet": "  93 |       await expect\n  94 |         .soft(ui.cartTotalArea, `Nhãn tổng tiền phải chính xác là \"${dataValue(expected.totalLabel, 'totalLabel')}\"`)\n> 95 |         .toContainText(dataValue(expected.totalLabel, 'totalLabel'));\n     |          ^\n  96 |       await expect\n  97 |         .soft(ui.cartTotalArea, `Tổng tiền của hai sản phẩm phải là ${dataValue(expected.totalAmount, 'totalAmount')}`)\n  98 |         .toContainText(dataValue(expected.totalAmount, 'totalAmount'));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 10,
+                        "line": 95
+                      },
+                      "message": "Error: Nhãn tổng tiền phải chính xác là \"Tổng cộng\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').locator('.text-xl')\nExpected substring: \u001b[32m\"Tổng \u001b[7mcộng\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Tổng \u001b[7mtạm tính: 10.000.000 ₫\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Nhãn tổng tiền phải chính xác là \"Tổng cộng\" locator('main').locator('.text-xl') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').locator('.text-xl')\u001b[22m\n\u001b[2m    14 × locator resolved to <div class=\"text-xl font-bold\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"Tổng tạm tính: 10.000.000 ₫\"\u001b[22m\n\n\n  93 |       await expect\n  94 |         .soft(ui.cartTotalArea, `Nhãn tổng tiền phải chính xác là \"${dataValue(expected.totalLabel, 'totalLabel')}\"`)\n> 95 |         .toContainText(dataValue(expected.totalLabel, 'totalLabel'));\n     |          ^\n  96 |       await expect\n  97 |         .soft(ui.cartTotalArea, `Tổng tiền của hai sản phẩm phải là ${dataValue(expected.totalAmount, 'totalAmount')}`)\n  98 |         .toContainText(dataValue(expected.totalAmount, 'totalAmount'));\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:95:10"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:23:08.974Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07, SRS FR-21"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--f1bc2--formatted-sum-of-two-items-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--f1bc2--formatted-sum-of-two-items-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                    "column": 10,
+                    "line": 95
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7b7a088d84e8773d5529-0ddf132eb8e1b2a485bd",
+          "file": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "07-16 non-empty cart continue shopping action returns to home",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "oracle",
+                  "description": "SRS FR-07"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7343,
+                  "error": {
+                    "message": "Error: Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\" locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\u001b[22m\n",
+                    "stack": "Error: Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\" locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\u001b[22m\n\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:104:87",
+                    "location": {
+                      "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                      "column": 87,
+                      "line": 104
+                    },
+                    "snippet": "  102 |     if (id === '07-16') {\n  103 |       const continueAction = ui.continueActionByLabel(dataValue(inputs.continueLabel, 'continueLabel'));\n> 104 |       await expect(continueAction, 'Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\"').toBeVisible();\n      |                                                                                       ^\n  105 |       await continueAction.click();\n  106 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n  107 |       await ui.productCards.first().waitFor({ state: 'visible' });"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                        "column": 87,
+                        "line": 104
+                      },
+                      "message": "Error: Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\" locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true })) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main').getByRole('link', { name: 'Tiếp tục mua sắm', exact: true }).or(locator('main').getByRole('button', { name: 'Tiếp tục mua sắm', exact: true }))\u001b[22m\n\n\n  102 |     if (id === '07-16') {\n  103 |       const continueAction = ui.continueActionByLabel(dataValue(inputs.continueLabel, 'continueLabel'));\n> 104 |       await expect(continueAction, 'Giỏ có hàng phải có nút/link \"Tiếp tục mua sắm\"').toBeVisible();\n      |                                                                                       ^\n  105 |       await continueAction.click();\n  106 |       await expect(page).toHaveURL(new URL(dataValue(expected.path, 'path'), sut.web).href);\n  107 |       await ui.productCards.first().waitFor({ state: 'visible' });\n    at <workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts:104:87"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T10:23:19.439Z",
+                  "annotations": [
+                    {
+                      "type": "oracle",
+                      "description": "SRS FR-07"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--8ffc8-ping-action-returns-to-home-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "<workspace>/artifacts/hw04/runs/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/test-results/FR-07-fr07-quantity-total--8ffc8-ping-action-returns-to-home-firefox/error-context.md"
+                    },
+                    {
+                      "name": "trace (omitted - private)",
+                      "contentType": "text/plain",
+                      "body": "Raw trace.zip omitted from public report; retained privately in artifacts/hw04/."
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "<workspace>/tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts",
+                    "column": 87,
+                    "line": 104
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "7b7a088d84e8773d5529-70dd93b4fa4f68e558cd",
+          "file": "FR-07/fr07-quantity-total-and-delete.spec.ts",
+          "line": 16,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T10:21:24.557Z",
+    "duration": 124418.026,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

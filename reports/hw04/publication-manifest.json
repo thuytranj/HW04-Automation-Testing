@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "studentId": "23120367",
+  "locale": "vi-VN",
+  "exportedAt": "2026-12-10T14:09:00.000Z",
+  "rawArtifactsRoot": "artifacts/hw04/runs",
+  "publicRoot": "reports/hw04",
+  "redactions": {
+    "workspacePathReplacement": "<workspace>",
+    "homePathReplacement": "<home>",
+    "omittedTraceArchives": true,
+    "omittedTraceViewerAssets": true,
+    "traceAttachmentReplacement": "trace (omitted - private)"
+  },
+  "runs": [
+    {
+      "feature": "FR-03",
+      "runId": "2026-12-09T04-05-16-973Z-5fb75878",
+      "committedBaseline": "c7b0e9d608d26e3adc416c13d838a3ef8e81d8a3",
+      "reports": [
+        {
+          "browser": "chromium",
+          "path": "reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/index.html",
+          "startedAt": "2026-12-09T04:05:40.833Z",
+          "counts": { "expected": 8, "unexpected": 8, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 16,
+          "keptPngs": 6,
+          "keptMds": 8,
+          "omittedTraceZips": 8,
+          "htmlSha256": "8cb8251a3248497e993dc80556eff94aa8a0fd70122e38139fa31698a321cae7"
+        },
+        {
+          "browser": "firefox",
+          "path": "reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/index.html",
+          "startedAt": "2026-12-09T04:06:32.936Z",
+          "counts": { "expected": 8, "unexpected": 8, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 16,
+          "keptPngs": 6,
+          "keptMds": 8,
+          "omittedTraceZips": 8,
+          "htmlSha256": "52f93a8f9643a3f07e9c27bbcb7cfeb5bfd927eb929c749b8c5f8164b064adf6"
+        },
+        {
+          "browser": "webkit",
+          "path": "reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/index.html",
+          "startedAt": "2026-12-09T04:07:46.561Z",
+          "counts": { "expected": 7, "unexpected": 8, "flaky": 0, "skipped": 1 },
+          "attachmentLinks": 16,
+          "keptPngs": 6,
+          "keptMds": 8,
+          "omittedTraceZips": 8,
+          "htmlSha256": "0b9f040265214f777a77ef02b580e44dd2eebdb579b8bd9f70f53345a5f38321"
+        }
+      ]
+    },
+    {
+      "feature": "FR-07",
+      "runId": "2026-12-10T10-19-43-370Z-7f0a73ff",
+      "committedBaseline": "b547b2e9b0226adac6500e82d379fd3136d73d14",
+      "reports": [
+        {
+          "browser": "chromium",
+          "path": "reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/index.html",
+          "startedAt": "2026-12-10T10:19:57.214Z",
+          "counts": { "expected": 4, "unexpected": 10, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 20,
+          "keptPngs": 8,
+          "keptMds": 10,
+          "omittedTraceZips": 10,
+          "htmlSha256": "a0424c94a1db25a83606a65e5be00bf5d59a8c0f788220f0cbd09729bea625e5"
+        },
+        {
+          "browser": "firefox",
+          "path": "reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/index.html",
+          "startedAt": "2026-12-10T10:21:24.180Z",
+          "counts": { "expected": 4, "unexpected": 10, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 20,
+          "keptPngs": 8,
+          "keptMds": 10,
+          "omittedTraceZips": 10,
+          "htmlSha256": "22ffe83b766e40ff2435a353f323fe4ef82de0bbbecc1934744f5c796c71147b"
+        },
+        {
+          "browser": "webkit",
+          "path": "reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/index.html",
+          "startedAt": "2026-12-10T10:23:29.118Z",
+          "counts": { "expected": 4, "unexpected": 10, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 20,
+          "keptPngs": 8,
+          "keptMds": 10,
+          "omittedTraceZips": 10,
+          "htmlSha256": "c730596189e118a31a65bef86239acba83e3b94f245ae7a6fa1498386f98c7ac"
+        }
+      ]
+    },
+    {
+      "feature": "FR-15",
+      "runId": "2026-12-10T13-44-57-529Z-baf876d0",
+      "committedBaseline": "e9b6569c29c9731438e3449c4707a6306e2379dc",
+      "reports": [
+        {
+          "browser": "chromium",
+          "path": "reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/index.html",
+          "startedAt": "2026-12-10T13:45:06.909Z",
+          "counts": { "expected": 8, "unexpected": 7, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 14,
+          "keptPngs": 7,
+          "keptMds": 7,
+          "omittedTraceZips": 7,
+          "htmlSha256": "cf49e6c0323210c9f2d1779fe09aa4de0849f73cbc96edda1b15a20358652686"
+        },
+        {
+          "browser": "firefox",
+          "path": "reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/index.html",
+          "startedAt": "2026-12-10T13:45:45.136Z",
+          "counts": { "expected": 8, "unexpected": 7, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 14,
+          "keptPngs": 7,
+          "keptMds": 7,
+          "omittedTraceZips": 7,
+          "htmlSha256": "fe38a6222d8a6fd79ac476d02784de0555f5eccff794ffa2e3655b10bcc13349"
+        },
+        {
+          "browser": "webkit",
+          "path": "reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/index.html",
+          "startedAt": "2026-12-10T13:46:42.176Z",
+          "counts": { "expected": 8, "unexpected": 7, "flaky": 0, "skipped": 0 },
+          "attachmentLinks": 14,
+          "keptPngs": 7,
+          "keptMds": 7,
+          "omittedTraceZips": 7,
+          "htmlSha256": "f66bfce8e449fd82a38b64188c2e59f80515b1328783228b813e9bca892324d1"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "reportCheck": "9/9 passed (135 attempts, 150 attachment links)",
+    "chromiumRender": "9/9 passed (0 pageErrors, Run by: 23120367 and ISO timestamps verified)",
+    "gitleaks": "0 real leaks (6 false positives on SHA-256 hex digests of AuthContext.jsx and ForgotPassword.jsx in run.json)",
+    "localHomePathsRemaining": 0
+  }
+}
