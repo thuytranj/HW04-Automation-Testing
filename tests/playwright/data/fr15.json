@@ -183,6 +183,68 @@
         "persistedCount": 1,
         "price": 120000
       }
+    },
+    {
+      "id": "15-12",
+      "slice": "edit-and-delete",
+      "title": "editing target product updates row before and after reload and persists fields",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P"],
+        "targetProduct": "P",
+        "updatedSuffix": "updated",
+        "price": "150000",
+        "description": "Mo ta P phay sau khi sua",
+        "categoryKey": "D2"
+      },
+      "expected": {
+        "price": 150000,
+        "formHeadingAfterSave": "Thêm sản phẩm mới"
+      }
+    },
+    {
+      "id": "15-13",
+      "slice": "edit-and-delete",
+      "title": "editing target product P leaves non-target product Q unchanged before and after reload",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P", "Q"],
+        "targetProduct": "P",
+        "nonTargetProduct": "Q",
+        "updatedSuffix": "edited"
+      },
+      "expected": {
+        "formHeadingAfterSave": "Thêm sản phẩm mới"
+      }
+    },
+    {
+      "id": "15-14",
+      "slice": "edit-and-delete",
+      "title": "editing target product price to 0 is rejected and preserves original price",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P"],
+        "targetProduct": "P",
+        "price": "0"
+      },
+      "expected": {
+        "price": 120000
+      }
+    },
+    {
+      "id": "15-15",
+      "slice": "edit-and-delete",
+      "title": "deleting target product P removes only P and preserves Q across reload",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P", "Q"],
+        "targetProduct": "P",
+        "nonTargetProduct": "Q"
+      },
+      "expected": {
+        "targetCount": 0,
+        "nonTargetCount": 1
+      }
     }
   ]
 }

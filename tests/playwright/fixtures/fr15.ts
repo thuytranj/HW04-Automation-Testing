@@ -28,6 +28,7 @@ export type Fr15Case = {
   inputs: {
     setupProducts?: ProductFixtureKey[];
     targetProduct?: ProductFixtureKey;
+    nonTargetProduct?: ProductFixtureKey;
     name?: string;
     price?: string;
     description?: string;
@@ -35,10 +36,12 @@ export type Fr15Case = {
     nameLength?: number;
     baseLength?: number;
     extraChar?: string;
+    updatedSuffix?: string;
   };
   expected: {
     rowCountPerProduct?: number;
     editFormHeading?: string;
+    formHeadingAfterSave?: string;
     persistedCount?: number;
     price?: number;
     nameLength?: number;
@@ -46,6 +49,8 @@ export type Fr15Case = {
     valueMissing?: boolean;
     invalidEvent?: boolean;
     requestCount?: number;
+    targetCount?: number;
+    nonTargetCount?: number;
   };
 };
 
@@ -76,6 +81,7 @@ export const fr15Cases = assertUniqueCases(dataset.cases);
 export const fr15Fixtures = dataset.fixtures;
 export const listAndCreateCases = fr15Cases.filter(item => item.slice === 'list-and-create');
 export const validationAndCategoryCases = fr15Cases.filter(item => item.slice === 'validation-and-category');
+export const editAndDeleteCases = fr15Cases.filter(item => item.slice === 'edit-and-delete');
 
 export type ProductSubmissionObservation = {
   invalidEvent: boolean;
@@ -85,11 +91,12 @@ export type ProductSubmissionObservation = {
   responseStatus: number | null;
 };
 
-export async function observeProductPostSubmission(
+export async function observeProductSubmission(
   page: Page,
   targetField: ReturnType<ReturnType<typeof adminUi>['nameInput']['first']>,
   submitBtn: ReturnType<ReturnType<typeof adminUi>['submitBtn']['first']>,
   productsUrl: string,
+  method: 'POST' | 'PUT' = 'POST',
 ): Promise<ProductSubmissionObservation> {
   await targetField.evaluate(el => {
     (window as unknown as { __hw04InvalidFired?: boolean }).__hw04InvalidFired = false;
@@ -105,7 +112,7 @@ export async function observeProductPostSubmission(
   let requestCount = 0;
   let responseStatus: number | null = null;
   const onResponse = (res: { url: () => string; request: () => { method: () => string }; status: () => number }) => {
-    if (res.url() === productsUrl && res.request().method() === 'POST') {
+    if (res.url() === productsUrl && res.request().method() === method) {
       requestCount += 1;
       responseStatus = res.status();
     }
@@ -138,6 +145,15 @@ export async function observeProductPostSubmission(
     requestCount,
     responseStatus,
   };
+}
+
+export async function observeProductPostSubmission(
+  page: Page,
+  targetField: ReturnType<ReturnType<typeof adminUi>['nameInput']['first']>,
+  submitBtn: ReturnType<ReturnType<typeof adminUi>['submitBtn']['first']>,
+  productsUrl: string,
+): Promise<ProductSubmissionObservation> {
+  return observeProductSubmission(page, targetField, submitBtn, productsUrl, 'POST');
 }
 
 export function parseStrictPrice(raw: unknown): number {
