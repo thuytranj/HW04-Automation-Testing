@@ -138,6 +138,15 @@
     "reportCheck": "9/9 passed (135 attempts, 150 attachment links)",
     "chromiumRender": "9/9 passed (0 pageErrors, Run by: 23120367 and ISO timestamps verified)",
     "gitleaks": "0 real leaks (6 false positives on SHA-256 hex digests of AuthContext.jsx and ForgotPassword.jsx in run.json)",
-    "localHomePathsRemaining": 0
+    "localHomePathsRemaining": 0,
+    "remoteVerification": {
+      "repository": "thuytranj/HW04-Automation-Testing",
+      "visibility": "PUBLIC",
+      "remoteCommit": "73dc5d9db68d0fc291e50cd25ba53a5318c021d4",
+      "remoteHtmlReportsVerified": 9,
+      "publishedIssuesCount": 20,
+      "issueRange": "https://github.com/thuytranj/HW04-Automation-Testing/issues/1..20",
+      "uniqueImageUrlsVerified": 23
+    }
   }
 }
