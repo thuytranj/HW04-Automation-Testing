@@ -1,0 +1,98 @@
+{
+  "feature": "FR-15",
+  "locale": "vi-VN",
+  "fixtures": {
+    "adminEmail": "admin@eshop.com",
+    "categories": {
+      "D1": "Điện thoại",
+      "D2": "Laptop"
+    },
+    "products": {
+      "P": {
+        "label": "P",
+        "price": 120000,
+        "description": "Mo ta san pham fixture P"
+      },
+      "Q": {
+        "label": "Q",
+        "price": 210000,
+        "description": "Mo ta san pham fixture Q"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "15-01",
+      "slice": "list-and-create",
+      "title": "admin product list renders owned products with exact names and prices",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P", "Q"]
+      },
+      "expected": {
+        "rowCountPerProduct": 1
+      }
+    },
+    {
+      "id": "15-02",
+      "slice": "list-and-create",
+      "title": "clicking edit prefills product form with selected product fields",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "setupProducts": ["P"],
+        "targetProduct": "P"
+      },
+      "expected": {
+        "editFormHeading": "Sửa sản phẩm"
+      }
+    },
+    {
+      "id": "15-03",
+      "slice": "list-and-create",
+      "title": "creating valid product persists across reload and matches entered fields",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "price": "120000",
+        "description": "San pham tao moi slice 1",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 1,
+        "price": 120000
+      }
+    },
+    {
+      "id": "15-05",
+      "slice": "list-and-create",
+      "title": "product name at exact 255-character boundary is accepted and persisted intact",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "nameLength": 255,
+        "price": "120000",
+        "description": "San pham ten dung 255 ky tu",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "persistedCount": 1,
+        "nameLength": 255,
+        "price": 120000
+      }
+    },
+    {
+      "id": "15-06",
+      "slice": "list-and-create",
+      "title": "product name exceeding 255 characters is blocked at input or rejected on submit",
+      "oracleRef": ["SRS FR-15"],
+      "inputs": {
+        "baseLength": 255,
+        "extraChar": "X",
+        "price": "120000",
+        "description": "San pham ten vuot 255 ky tu",
+        "categoryKey": "D1"
+      },
+      "expected": {
+        "maxAllowedLength": 255
+      }
+    }
+  ]
+}
