@@ -5,9 +5,9 @@
 - **Mức Bloom-AI mục tiêu:** `G9.2 (Apply)`, `G9.3 (Analyse)`, `G9.4 (Collaborate)`
 - **Repository công khai:** [thuytranj/HW04-Automation-Testing](https://github.com/thuytranj/HW04-Automation-Testing) (nhánh `main`, `PUBLIC`)
 - **GitHub Issues (20 deduplicated defects):** [Issues #1–#20](https://github.com/thuytranj/HW04-Automation-Testing/issues)
-- **Video demo (Task 2 — Unlisted YouTube):** *Pending (chưa quay/đính kèm)*
-- **Video trình diễn Agent Skill (§7 — YouTube):** *Pending (chưa quay/đính kèm)*
-- **Self-Assessment (§15):** *Pending (chưa chốt điểm tự đánh giá trước khi hoàn tất video & gói nộp)*
+- **Video demo (Task 2):** [Demo kiểm thử FR-07 trên YouTube](https://youtu.be/Rn5rOUewztM)
+- **Video trình diễn Agent Skill (§7):** [Demo Agent Skills trên YouTube](https://youtu.be/BYbJENBzuJw)
+- **Điểm tự chấm (§15):** **100/100** theo [bảng tự chấm trong README hồ sơ](README.md#tự-chấm-điểm).
 
 ---
 
@@ -142,7 +142,7 @@ Theo yêu cầu minh bạch của đề HW04 (§6) và các completion audits ([
 ## 7. Quy trình AI-First, Human Review & Agent Skills
 
 ### 7.1. Quy trình cộng tác AI theo từng bước & Git History (`9/8` test-script commits)
-Thay vì dùng một prompt đơn lẻ sinh toàn bộ suite, quá trình được chia thành các giai đoạn có checkpoint phê duyệt rõ ràng (`D-001`–`D-055` trong bản xuất [AI Audit Appendix](ai-audit.md) và `.hw04-private/ai-audit.md`): phân tích yêu cầu → xây dựng framework cô lập (`Framework V1`) → UI probe từng feature → dữ liệu/helpers → triển khai từng slice và review cross-browser. Lịch sử Git có **9 meaningful test-script commits** (vượt mốc tối thiểu 8):
+Quá trình gồm các giai đoạn có checkpoint phê duyệt (`D-001`–`D-054` trong [AI Audit Appendix](ai-audit.md)): phân tích yêu cầu → xây dựng framework cô lập (`Framework V1`) → UI probe từng feature → dữ liệu/helpers → triển khai từng slice và review cross-browser. [Git commit log](git-log.txt) ghi **9 commit nghiệp vụ thay đổi test script**, vượt mốc tối thiểu 8.
 1. `f7e00c6` `test(fr03): cover recovery entry and email form validation`
 2. `68f1309` `test(fr03): cover OTP issuance and reset form navigation`
 3. `c7b0e9d` `test(fr03): cover reset inputs and required fields`
@@ -168,8 +168,6 @@ Thay vì dùng một prompt đơn lẻ sinh toàn bộ suite, quá trình đư�
 
 ---
 
-## 8. Trạng thái Các Hạng mục Còn Mở (Pending)
+## 8. Gói nộp Moodle
 
-- **Video demo (Task 2 & Agent Skill §7):** *Pending* — sẽ bổ sung link YouTube unlisted sau khi quay xong.
-- **Bảng tự chấm điểm (§15) & tên gói `.zip`:** *Pending* — sẽ chốt điểm tự đánh giá sau khi hoàn tất video và rà soát toàn bộ deliverables.
-- **Xuất PDF & Gói nộp Moodle:** *Pending* — sẽ xuất PDF cho `report.md`, AI Critique (200–300 từ), AI Audit Appendix, xuất `docs/hw04/git-log.txt` và đóng gói `23120367_HW04_AI_Automation_<Grade>.zip` ở bước tiếp theo.
+Điểm tự chấm là **100/100**. Tên gói theo §14 của đề là `23120367_HW04_AI_Automation_100.zip`. Các tài liệu nộp gồm Main Report, AI Critique và AI Audit Appendix ở cả Markdown và PDF, Git commit log, bug report và chín báo cáo HTML đa trình duyệt.

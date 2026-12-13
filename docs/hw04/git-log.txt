@@ -1,0 +1,569 @@
+commit 057b68927cba9aa954ff91b24b20a39a9b4be2c2
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-13T11:24:16+07:00
+
+    feat(hw04): add AI critique and main report for automation testing
+
+A	docs/hw04/ai-audit.md
+A	docs/hw04/ai-critique.md
+A	docs/hw04/report.md
+
+commit 66cc71a4f0b3b1cf86b42225b0861ab8f2e0a4aa
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T22:37:33+07:00
+
+    docs(hw04): link published GitHub issues in defects and manifest
+
+M	docs/hw04/defects.md
+M	progress.md
+M	reports/hw04/publication-manifest.json
+
+commit 73dc5d9db68d0fc291e50cd25ba53a5318c021d4
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T22:16:34+07:00
+
+    docs(hw04): add GitHub publication plan and preflight status
+
+A	docs/hw04/github-publication-plan.md
+M	progress.md
+
+commit de94d3b3146a5f940b098088e2734d1f9dfef80b
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T22:04:49+07:00
+
+    docs(hw04): add 20 deduplicated defect reports and GitHub issue drafts
+
+A	docs/hw04/defects.md
+A	docs/hw04/github-issue-drafts.md
+A	reports/hw04/supplementary/FR-03/def-fr03-08-invalid-space-accepted.png
+A	reports/hw04/supplementary/FR-03/def-fr03-08-valid-special-blocked.png
+
+commit aaaf3d985f7724bd9c2b2d38d18a644a6ac2be04
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T21:40:44+07:00
+
+    docs(hw04): add publication-safe HTML reports and evidence review
+
+A	docs/hw04/publication-evidence-review.md
+M	progress.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/502c50da70d215bc005f94b05e0bc75902177cf5.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/5c999955264c1db6108aea0360b5b3e24fb2bd7b.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/6525f2349e4d81af4b5ea953362da994f432fc20.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/681894370a09abcae07656ddd3f66a2a4a05c89d.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/6cb50a6534d91f4099389f9228e444ad367dbf57.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/a68a15679b2af6e8f05e7020c25b03939b48c8e3.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/c1998f35036b7be109aabcea25ca8484de739960.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/cb60a7393803f2a6cfdce7ee08eb0105eb428b55.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/cc12d8826b85d9015d78ffcc00ebe0ce9cc1a129.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/d20d4fff8fbf9390bae1d2efcc1b23618885eb90.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/d686910244f05d9022ebcee71a7d13dc4625429c.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/e1a380697859866b9392463fdc53083a707fe515.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/f9b8244381dec3d53ce1bc223635af626776eef1.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/data/f9cffe3bfc9a0460620b17b83ce5283abfa59ec5.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/html/index.html
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/chromium/results.json
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/0bac1f9c34ba659cc2cb3327ccc1e729f7ded55d.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/22ec80315720031302e171684a63c35703114456.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/502c50da70d215bc005f94b05e0bc75902177cf5.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/59e686cce06dfca925810d191da9b39e81444705.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/5c999955264c1db6108aea0360b5b3e24fb2bd7b.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/6cb50a6534d91f4099389f9228e444ad367dbf57.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/76ce06ff06239ea2c41e8247ae4d25d1594b107a.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/97166b5f6beea1d28f37f86084aeb3d8155b6cf6.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/9d03236ed0723ccb91709f4920038c04df4e2b05.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/a68a15679b2af6e8f05e7020c25b03939b48c8e3.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/cf1f3b0b3740b31003c1a8a6184dda75e6b5c2e2.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/ed575d91b069bae1bf9181ecd04add333277c38f.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/f5fd2921b05888c87edd6d7f1d165bc7d626037e.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/data/fd882eafed083542f7994301c47da35615db6db7.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/html/index.html
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/firefox/results.json
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/1f89e08ad69b81b64aa327458c22e4dcc95a3bb6.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/2680341dc0425f18f70096e8d4648aa5b9416f64.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/502c50da70d215bc005f94b05e0bc75902177cf5.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/5c999955264c1db6108aea0360b5b3e24fb2bd7b.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/90c21f09ca2cebb503e2d0b7ffe66060ecfec374.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/91179153f90e69633fdbe2fc9f727e4417aa64cf.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/9fa7fdf5fb2f22bd64ffc083a86c23a9539b3f14.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/a68a15679b2af6e8f05e7020c25b03939b48c8e3.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/bbc30abdbab6bc4c92ce810e96ade04af58bff15.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/c82a778e48463d5164ddc756e6dbc2802ed87b36.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/d345f52e62fd4e7c0cdbce5d9eaf27a29c9afe43.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/edba033310a13d207f0711c0df576d0b27071235.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/f1bb356fdf08b51e6873cd95a6071ef644fd617e.md
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/data/fd4b26be4a01de0b179904ce9811433454f2faf3.png
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/html/index.html
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/FR-03/webkit/results.json
+A	reports/hw04/2026-12-09T04-05-16-973Z-5fb75878/run.json
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/1c25ef316592ceec43ef061d7dd383bc694c4558.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/2087d3f00058dd24e6e3e3a8dc9cb5d2231b50b6.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/3eec1fbd1377def6164d2c283b61386749c5eb47.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/407de2ffe0b2d0c15b5f3c96eb11c63ea40ae95f.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/55a380d1b25fb1c052940ebf305090e6b2982a42.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/5f3b27f1fa8c7a95caaae4b5a713e9d656b26b68.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/66ecc7346b9fe0b8b59be87cefc9d8c367162cbc.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/729cfab4787b6771227367d72dca0874424586b5.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/8e08f9c0dfa6f309da9bf1b552c32f629e94aa59.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/9278210c944f702435b525811e60d21d020d1349.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/947f432b7b681ec4526c7c934a6931d25b169df7.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/95908200fab1f1525fd5967c213f0ef82041e6b0.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/969784e758846b91e23375fd3b1def182a497809.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/abc28c1de8052e355491472d90d014d566b83388.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/d58ecbd323c02ef717cb6d60ee64edf6cf50fb8f.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/d6962bafe18cb0c8b6c7bc70a3b6bb109bc702ec.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/e2da2ab784fb86b4dd69000a330b79b31c10387a.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/data/ead6bd14fffb5899fdda114dea66de3c51a9a522.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/html/index.html
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/chromium/results.json
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/028a13e90d0bc98a78a9d6d814cfb6124cb0f42f.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/37d1c507a4017238c161d240f32e507558051387.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/3ca8d08ce8a3dcf388ea1724869383f58129a7c9.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/55a380d1b25fb1c052940ebf305090e6b2982a42.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/5f3b27f1fa8c7a95caaae4b5a713e9d656b26b68.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/66ecc7346b9fe0b8b59be87cefc9d8c367162cbc.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/729cfab4787b6771227367d72dca0874424586b5.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/9278210c944f702435b525811e60d21d020d1349.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/952f6bef12ef0ad583da4dbbf4d7708fac6b91ce.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/95908200fab1f1525fd5967c213f0ef82041e6b0.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/969784e758846b91e23375fd3b1def182a497809.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/b76ddadbb600e766ff823def77f5e832ff9d505d.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/c71a87ff2914781b3d40e668829a473db732e279.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/d58ecbd323c02ef717cb6d60ee64edf6cf50fb8f.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/e0e4196559363bc4a467f38214ce3fb371479ba9.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/e2da2ab784fb86b4dd69000a330b79b31c10387a.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/ead6bd14fffb5899fdda114dea66de3c51a9a522.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/data/f05efc5c0647c41051c914678b3558d424e20cde.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/html/index.html
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/firefox/results.json
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/0b37b41c53d79e065f3b16f6f00e4e4cfa79abba.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/0dec1b2013ce754e8e5d53985925d65c71e2ca96.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/371be33a0ebbe4e367a2d27de09bc0f41b677944.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/480c73ecda58b8f6a1a53defc3cd52dbc091a8ea.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/5f3b27f1fa8c7a95caaae4b5a713e9d656b26b68.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/729cfab4787b6771227367d72dca0874424586b5.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/7de11116b3e0d967ef60a8a2b514cf173ee74752.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/9278210c944f702435b525811e60d21d020d1349.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/95908200fab1f1525fd5967c213f0ef82041e6b0.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/969784e758846b91e23375fd3b1def182a497809.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/a5f55b6154b93e368c568a3f27189a81e13f67df.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/bf54dd5e29706cf2fe1d7fa1c1ffc0f2956bcaa9.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/c4de455918000ba43f2a23bd6d55147643e95df9.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/ca16d3006de989a85ec4017204738f09fb63bccc.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/d58ecbd323c02ef717cb6d60ee64edf6cf50fb8f.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/dbf41ec75373c1b7b4bedd3fa37c1301ede9945f.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/e2686c139155dfcd5d280044460700cfee7b3e92.png
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/data/ead6bd14fffb5899fdda114dea66de3c51a9a522.md
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/html/index.html
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/FR-07/webkit/results.json
+A	reports/hw04/2026-12-10T10-19-43-370Z-7f0a73ff/run.json
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/121ed802c7e6bf50c8c6e25724180b7a18578993.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/1ec461d3546977a2efaf0114f0fef0adf852d1c4.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/2c3d071a9ba7442f572cfd714b956855a7719584.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/58747142bf689158f2cc7c33c0fa820cd51ee76e.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/6a92422564c6a467b6d1e21f47d96721be46d34b.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/758757086106ac1a36bb2304720e836215bb7593.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/7815403ad2130b4014fef300bd6103e3399ad29d.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/80cf4a5764cf1049308aa02ac6a6cef74e4bfd43.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/827804d461e9ab5e62fd8a37b2eea305b123bdb5.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/bd3c27d3461e2a2aa4097aa1e014516cc67a32fa.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/c47ef65c490c6471d93ec622ff035d0fd66c3c0f.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/df1e627082f9592a20ad843f499d6559f8e3796d.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/eceef083270360c414019718d9624b865bc84333.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/data/ffa6a4a19b99cf0694d623af30dfcd4f192e1a7f.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/html/index.html
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/chromium/results.json
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/1cc7cdd9f234c75cc47a2b7930a5760f1c3e1351.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/36f178dd0c43c287717c8d6446027821092a173a.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/51c96859b1336fc1ed1867ec3188d715ed49f3cc.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/81f5a881d8ffb908183edab6122ba42d3840ffdc.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/8411fc1e1ef31b7c22b33e292f0b2ba353e3b5da.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/c2b46a4ffce74ad7a41449de62c8ae01e10b3b79.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/c995925641ca0a60cfe2bab08a35ad276fff5559.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/dcd011ddf95ad813fd5849518f4c05d9e44ca8f6.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/dfe49cf0c433c06a08e5dfa40c8da3d1e293d1e7.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/e1c5e07c0bb54c116222546adf1e907788e40936.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/e1f65b0869b3c814f74078adaeb39aef367f272d.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/ed0fd3cf4105ed44eb554bd1c5ff8e8d8baa83a2.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/fc49ab8d9d0ec9aabfe9f3656a4223b6c270aa72.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/data/fd287eed47baa46cd3856a9fcd242b2823aed470.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/html/index.html
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/firefox/results.json
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/151f6d72d4c39eedb07f06773993180231cf7f49.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/4c92c3fd00a6d342e732734be1f94a4069c8b7f2.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/4e7dd94ca4fe2ac9173030630b2bed7bfbc53b40.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/4f970530ee1e08209bcb223e4eb050e8ff4b4e05.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/6829ab09af52303e565f41de90f028e7ef5c4c7c.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/6acb813ef09f96655bb70462276ce693b6e4b820.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/6d399a30486f6540933d0f9e988c16c3db9a5b02.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/bd567793f1cfefc15eb6a67a155264c6d646cc7b.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/c3b81e2fc03d904bea608f077e28a8f1a3daf41f.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/cb8d70f7e10da9a4c623b0f0a3ec1a4e985f6391.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/d92debe12a8a204d6bd038f74f953a28a9462e79.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/db8d07fb12aecd09685842bad16eb8a057ae18f7.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/f78a30e8f61675093d953ddb7c50f51a1278eead.png
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/data/fb634ef71a18b76ec83da1a842f67fc547d8cbb5.md
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/html/index.html
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/FR-15/webkit/results.json
+A	reports/hw04/2026-12-10T13-44-57-529Z-baf876d0/run.json
+A	reports/hw04/publication-manifest.json
+
+commit 26996c738c2c47954137914030302b1168c95f4a
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T21:06:40+07:00
+
+    docs(hw04): add FR-15 completion audit and update progress
+
+A	docs/hw04/fr15-completion-audit.md
+M	progress.md
+
+commit e9b6569c29c9731438e3449c4707a6306e2379dc
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T20:53:29+07:00
+
+    test(fr15): cover product update isolation, edit boundary, and deletion
+
+A	docs/hw04/fr15-slice3-review.md
+M	tests/playwright/data/fr15.json
+M	tests/playwright/fixtures/fr15.ts
+A	tests/playwright/specs/FR-15/fr15-edit-and-delete.spec.ts
+
+commit 21bf73bdacb3d75f190d48c8b19d6b54c0d360c6
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T20:14:10+07:00
+
+    test(fr15): cover product validation, price boundaries, and category
+
+A	docs/hw04/fr15-slice2-review.md
+M	tests/playwright/data/fr15.json
+M	tests/playwright/fixtures/fr15.ts
+A	tests/playwright/specs/FR-15/fr15-validation-and-category.spec.ts
+
+commit 894f86affbffb1db57ca3f8ba5a1f8e2dccf4f27
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T20:03:51+07:00
+
+    test(fr15): cover product list, creation, and name length
+
+A	docs/hw04/fr15-slice1-review.md
+A	docs/hw04/fr15-test-plan.md
+A	tests/playwright/data/fr15.json
+A	tests/playwright/fixtures/fr15.ts
+A	tests/playwright/specs/FR-15/fr15-list-and-create.spec.ts
+
+commit 72afc0afdd5a352cda681949bcbcc92c03a32b4d
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T18:00:24+07:00
+
+    docs(hw04): add FR-07 completion audit
+
+A	docs/hw04/fr07-completion-audit.md
+M	progress.md
+
+commit b547b2e9b0226adac6500e82d379fd3136d73d14
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T17:49:24+07:00
+
+    test(fr07): cover quantity controls, total, and delete guard
+
+A	docs/hw04/fr07-slice3-review.md
+M	tests/playwright/data/fr07.json
+M	tests/playwright/fixtures/fr07.ts
+A	tests/playwright/specs/FR-07/fr07-quantity-total-and-delete.spec.ts
+
+commit 0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T17:11:30+07:00
+
+    test(fr07): cover cart item addition, merging, and badge
+
+A	docs/hw04/fr07-slice2-review.md
+M	tests/playwright/data/fr07.json
+M	tests/playwright/fixtures/fr07.ts
+A	tests/playwright/specs/FR-07/fr07-add-and-merge.spec.ts
+
+commit 366cc9f43091545da90682fe7ac1d32c506c50f8
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-10T00:35:41+07:00
+
+    test(fr07): cover empty state, navigation, and table structure
+
+A	docs/hw04/fr07-slice1-review.md
+A	docs/hw04/fr07-test-plan.md
+A	tests/playwright/data/fr07.json
+A	tests/playwright/fixtures/fr07.ts
+A	tests/playwright/specs/FR-07/fr07-empty-and-structure.spec.ts
+
+commit a3d6ff19aeab1415824e3df2d3a8d20bba8baa06
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-09T17:33:31+07:00
+
+    docs(skills): update playwright-automation and ai-audit to V2
+
+M	.agents/skills/ai-audit/references/records.md
+M	.agents/skills/playwright-automation/references/design.md
+M	.agents/skills/playwright-automation/references/implementation.md
+M	.agents/skills/playwright-automation/references/results.md
+
+commit d08797441ce0e3d6f2796f0578784a0764521063
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-09T17:33:17+07:00
+
+    docs(hw04): add FR-03 completion audit and cleanup manifest
+
+A	docs/hw04/artifacts-cleanup-manifest.md
+A	docs/hw04/fr03-completion-audit.md
+
+commit c7b0e9d608d26e3adc416c13d838a3ef8e81d8a3
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-09T16:29:02+07:00
+
+    test(fr03): cover reset inputs and required fields
+
+A	docs/hw04/fr03-matrix-review.md
+A	docs/hw04/fr03-slice3-review.md
+M	tests/playwright/data/fr03.json
+M	tests/playwright/fixtures/fr03.ts
+A	tests/playwright/specs/FR-03/fr03-reset.spec.ts
+
+commit 68f1309aeb38592e6035616fceaef58d3eef5f68
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-09T00:06:55+07:00
+
+    test(fr03): cover OTP issuance and reset form navigation
+
+A	docs/hw04/fr03-slice2-matrix-review.md
+A	docs/hw04/fr03-slice2-review.md
+A	tests/playwright/data/fr03-fixture.json
+M	tests/playwright/data/fr03.json
+M	tests/playwright/fixtures/fr03.ts
+A	tests/playwright/specs/FR-03/fr03-otp.spec.ts
+
+commit a00f0e96a0a568f6dc2ca5bb8776b67c46296793
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T21:43:46+07:00
+
+    docs(hw04): record Gemini Antigravity handoff
+
+M	progress.md
+
+commit f7e00c60026aa0323a266cfa5b61e91f976d8f20
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T21:34:04+07:00
+
+    test(fr03): cover recovery entry and email form validation
+
+M	docs/assignment-analysis.md
+A	docs/hw04/fr03-slice1-matrix-review.md
+A	docs/hw04/fr03-slice1-review.md
+A	docs/hw04/fr03-test-plan.md
+A	tests/playwright/data/fr03.json
+A	tests/playwright/fixtures/fr03.ts
+A	tests/playwright/specs/FR-03/fr03-request.spec.ts
+
+commit 8534c587be23e3f12c5b7ce126065f6802171bc4
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T21:32:37+07:00
+
+    fix(hw04): reconcile Playwright reports by case ID
+
+M	tests/playwright/checks/runner.test.mjs
+M	tests/playwright/scripts/report-reconciliation.mjs
+
+commit 9afa9417f0425bed4316ca3a5758d44d73f3be5b
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T15:22:20+07:00
+
+    docs(hw04): record Framework V1 acceptance
+
+M	progress.md
+
+commit fdac795faeb8f5a8349a22b62c3954ff392b113d
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T00:17:14+07:00
+
+    docs(hw04): record framework commits and verification
+
+M	progress.md
+
+commit ad89c78d686c303c068404411a72ab423a900941
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T00:16:37+07:00
+
+    fix(hw04): reconcile Playwright HTML and JSON reports
+
+M	tests/playwright/README.md
+M	tests/playwright/checks/runner.test.mjs
+M	tests/playwright/package.json
+A	tests/playwright/scripts/check-reports.mjs
+A	tests/playwright/scripts/report-reconciliation.mjs
+M	tests/playwright/scripts/run-matrix.mjs
+M	tests/playwright/scripts/run-provenance.mjs
+
+commit d0084e8f139e5538ac297de915103ed57a5f4daf
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T00:16:13+07:00
+
+    fix(hw04): preflight browsers and isolated SUT readiness
+
+A	tests/playwright/README.md
+M	tests/playwright/checks/runner.test.mjs
+M	tests/playwright/data/project.json
+M	tests/playwright/scripts/backend-loopback.cjs
+M	tests/playwright/scripts/isolated-sut.mjs
+A	tests/playwright/scripts/preflight.mjs
+M	tests/playwright/scripts/run-matrix.mjs
+M	tests/playwright/specs/framework.smoke.spec.ts
+
+commit 4eae0e6cd65aad624c3be3db5ed0791db35c99df
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-08T00:14:17+07:00
+
+    fix(hw04): record reproducible Playwright run inputs
+
+A	tests/playwright/checks/runner.test.mjs
+M	tests/playwright/package.json
+M	tests/playwright/scripts/isolated-sut.mjs
+M	tests/playwright/scripts/run-matrix.mjs
+A	tests/playwright/scripts/run-provenance.mjs
+
+commit 2747611a989d7369f54197d50a463815baa26475
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T23:46:06+07:00
+
+    docs(hw04): record approved snapshot commits and verification
+
+A	progress.md
+
+commit f8dd76448200930fcbafbbdb6cc30c8393d86cf6
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T23:45:27+07:00
+
+    test(hw04): add isolated Playwright runner and smoke checks
+
+A	tests/playwright/data/project.json
+A	tests/playwright/fixtures/test.ts
+A	tests/playwright/package-lock.json
+A	tests/playwright/package.json
+A	tests/playwright/playwright.config.ts
+A	tests/playwright/scripts/backend-loopback.cjs
+A	tests/playwright/scripts/isolated-sut.mjs
+A	tests/playwright/scripts/run-matrix.mjs
+A	tests/playwright/specs/framework.smoke.spec.ts
+A	tests/playwright/tsconfig.json
+
+commit be75014b2fb88a9a22f39422fbb538f54d98de18
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T23:43:25+07:00
+
+    docs(hw04): define project rules and ignore local evidence
+
+M	.gitignore
+A	AGENTS.md
+
+commit 2dcc13e4e4cf0e1b5be2cece57681db9df984ef5
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T23:42:58+07:00
+
+    docs(hw04): add Playwright automation and AI audit skills
+
+A	.agents/skills/ai-audit/SKILL.md
+A	.agents/skills/ai-audit/references/hw04-export.md
+A	.agents/skills/ai-audit/references/records.md
+A	.agents/skills/playwright-automation/SKILL.md
+A	.agents/skills/playwright-automation/references/design.md
+A	.agents/skills/playwright-automation/references/implementation.md
+A	.agents/skills/playwright-automation/references/results.md
+
+commit f13d65b8346263309e5daa95474357393c755dcd
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T23:41:57+07:00
+
+    docs(hw04): analyze requirements and design test coverage
+
+A	docs/2026.HW04.Automation Testing_En.pdf
+A	docs/assignment-analysis.md
+
+commit e0d3c99ac7d444fea553ffeb226ed515ae2d90d9
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-07T20:40:02+07:00
+
+    Initial commit: Import eShop SUT source code
+
+A	.dockerignore
+A	.env.example
+A	.gitignore
+A	README.md
+A	api_specification.md
+A	backend/.dockerignore
+A	backend/.gitignore
+A	backend/Dockerfile
+A	backend/database.js
+A	backend/database.sqlite
+A	backend/package-lock.json
+A	backend/package.json
+A	backend/server.js
+A	backend/test_profile.js
+A	docker-compose.yml
+A	frontend-admin/.dockerignore
+A	frontend-admin/.gitignore
+A	frontend-admin/Dockerfile
+A	frontend-admin/README.md
+A	frontend-admin/eslint.config.js
+A	frontend-admin/index.html
+A	frontend-admin/package-lock.json
+A	frontend-admin/package.json
+A	frontend-admin/postcss.config.js
+A	frontend-admin/public/favicon.svg
+A	frontend-admin/public/icons.svg
+A	frontend-admin/src/App.css
+A	frontend-admin/src/App.jsx
+A	frontend-admin/src/assets/hero.png
+A	frontend-admin/src/assets/react.svg
+A	frontend-admin/src/assets/vite.svg
+A	frontend-admin/src/index.css
+A	frontend-admin/src/main.jsx
+A	frontend-admin/tailwind.config.js
+A	frontend-admin/vite.config.js
+A	frontend-mobile/.gitignore
+A	frontend-mobile/App.js
+A	frontend-mobile/app.json
+A	frontend-mobile/assets/adaptive-icon.png
+A	frontend-mobile/assets/favicon.png
+A	frontend-mobile/assets/icon.png
+A	frontend-mobile/assets/splash-icon.png
+A	frontend-mobile/index.js
+A	frontend-mobile/package-lock.json
+A	frontend-mobile/package.json
+A	frontend-web/.dockerignore
+A	frontend-web/.gitignore
+A	frontend-web/Dockerfile
+A	frontend-web/README.md
+A	frontend-web/eslint.config.js
+A	frontend-web/index.html
+A	frontend-web/package-lock.json
+A	frontend-web/package.json
+A	frontend-web/postcss.config.js
+A	frontend-web/public/favicon.svg
+A	frontend-web/public/icons.svg
+A	frontend-web/src/App.css
+A	frontend-web/src/App.jsx
+A	frontend-web/src/assets/hero.png
+A	frontend-web/src/assets/react.svg
+A	frontend-web/src/assets/vite.svg
+A	frontend-web/src/config.js
+A	frontend-web/src/context/AuthContext.jsx
+A	frontend-web/src/context/CartContext.jsx
+A	frontend-web/src/index.css
+A	frontend-web/src/main.jsx
+A	frontend-web/src/pages/Cart.jsx
+A	frontend-web/src/pages/Checkout.jsx
+A	frontend-web/src/pages/ForgotPassword.jsx
+A	frontend-web/src/pages/Home.jsx
+A	frontend-web/src/pages/Login.jsx
+A	frontend-web/src/pages/ProductDetail.jsx
+A	frontend-web/src/pages/Profile.jsx
+A	frontend-web/src/pages/Register.jsx
+A	frontend-web/tailwind.config.js
+A	frontend-web/vite.config.js
+A	run_servers.sh
+A	setup_guide.md

@@ -1,13 +1,20 @@
 # HW04 — Progress
 
+## Chuẩn bị hồ sơ nộp — 2026-12-13
+
+- Người dùng đã cung cấp [video Task 2](https://youtu.be/Rn5rOUewztM) và [video Agent Skill](https://youtu.be/BYbJENBzuJw). Hai link có trong [Main Report](docs/hw04/report.md) và [README hồ sơ](docs/hw04/README.md). Đã mở và bắt đầu phát cả hai video trên YouTube. Cả hai hiển thị `Unlisted`, thời lượng lần lượt là `6:45` và `2:24`. Chưa rà soát toàn bộ nội dung video.
+- Main Report, AI Critique và AI Audit Markdown có trong commit `057b689`. Đã cập nhật điểm tự chấm **100/100** trong [README hồ sơ](docs/hw04/README.md) và Main Report. Đã xuất [Git commit log](docs/hw04/git-log.txt) từ 31 commit tới `057b689` và ba PDF trong `artifacts/hw04/submission/`.
+- PDF AI Audit theo bản Markdown hiện có (`AI-001`–`AI-060`, còn khoảng trống của `AI-008`). Còn rà soát bản audit trước khi nộp và đóng gói `23120367_HW04_AI_Automation_100.zip`.
+- Đã bổ sung mục HW04 vào [README gốc](README.md#hw04--kiểm-thử-tự-động-eshop) và mở rộng [README hồ sơ](docs/hw04/README.md) với phạm vi, lệnh chạy lại, 9 HTML report, tài liệu nộp và Agent Skills. Đã kiểm tra 44 liên kết nội bộ, đối chiếu số liệu theo từng report với manifest và kiểm tra `matrix:list` cùng `typecheck`.
+
 ## Handoff cho Gemini Antigravity — 2026-12-09
 
 - **Baseline triển khai.** Commit test-script **9/8**: `e9b6569c29c9731438e3449c4707a6306e2379dc` (FR-15 slice 3), `21bf73bdacb3d75f190d48c8b19d6b54c0d360c6` (FR-15 slice 2), `894f86affbffb1db57ca3f8ba5a1f8e2dccf4f27` (FR-15 slice 1), `b547b2e9b0226adac6500e82d379fd3136d73d14` (FR-07 slice 3), `0104bb70e7b7a37403ae07a4c1bbf75e43e81dd4` (FR-07 slice 2), `366cc9f43091545da90682fe7ac1d32c506c50f8` (FR-07 slice 1), `c7b0e9d608d26e3adc416c13d838a3ef8e81d8a3` (FR-03 slice 3), `68f1309aeb38592e6035616fceaef58d3eef5f68` (FR-03 slice 2), `f7e00c60026aa0323a266cfa5b61e91f976d8f20` (FR-03 slice 1). Đã push `main` lên `origin` (`thuytranj/HW04-Automation-Testing`, `PUBLIC`) tại `73dc5d9db68d0fc291e50cd25ba53a5318c021d4`.
-- **Đã duyệt.** `D-008` Framework V1; `D-010`–`D-030` (FR-03 & Skill V2); `D-031`–`D-040` (FR-07); `D-041`–`D-052` (FR-15, V-047–V-050, push `main` & publish 20 GitHub Issues). Audit quyết định nằm tại `.hw04-private/ai-audit.md`, ngoài Git.
-- **Đã hoàn tất.** Hoàn tất **3 features** (**135 combinations**, **9/8** business test-script commits, **9/9** HTML reports trên remote verified), push `main` sạch không force-push, và publish **20/20 GitHub Issues** (`#1`–`#20`, **23/23** permanent raw PNG URLs HTTP 200, 0 trùng lặp); cập nhật [defects.md](docs/hw04/defects.md) & [publication-manifest.json](reports/hw04/publication-manifest.json). `03-20/WebKit` giữ `environment issue`; raw `trace.zip` giữ riêng tư trong `artifacts/hw04/`.
-- **Còn mở.** Viết báo cáo tổng hợp (`docs/hw04/report.md`), xuất `docs/hw04/git-log.txt`, hoàn thiện **AI Audit Appendix** & **AI Critique (200–300 từ, Markdown + PDF)**, quay video demo unlisted và đóng gói ZIP nộp bài.
-- **Tệp tiếp tục.** [AGENTS.md](AGENTS.md) · [20 Defects](docs/hw04/defects.md) · [Publication Manifest](reports/hw04/publication-manifest.json) · [GitHub Publication Plan](docs/hw04/github-publication-plan.md).
-- **Checkpoint tiếp theo.** Chờ người dùng review `V-051` và phê duyệt giai đoạn hoàn thiện hồ sơ nộp HW04 (`report.md`, `git-log.txt`, AI Audit Appendix, AI Critique Markdown/PDF, video demo & ZIP).
+- **Đã duyệt.** `D-008` Framework V1; `D-010`–`D-030` (FR-03 & Skill V2); `D-031`–`D-040` (FR-07); `D-041`–`D-056` (FR-15, V-047–V-054, human review & chỉnh sửa 3 tài liệu Markdown `report.md`, `ai-critique.md`, `ai-audit.md`). Audit quyết định nằm tại `.hw04-private/ai-audit.md`, ngoài Git.
+- **Đã hoàn tất.** Hoàn tất **3 features** (**39 direct / 45 total cases**, **135 combinations**, `59 passed`, `75 SUT failed`, `1 environment issue`, **9/8** business test-script commits, **9/9** HTML reports trên remote verified, **20/20** GitHub Issues `#1`–`#20` published). Đã áp dụng toàn bộ human review cho **Main Report** ([report.md](docs/hw04/report.md): tách default vs dynamic ports, designed vs automated BVA, 19 matrix + 1 probe = 20 defects, SRS FR-01 cho `DEF-FR03-08`, corrections `07-02`/`07-17` & link `ai-audit.md`/`ai-critique.md`), **AI Critique** ([ai-critique.md](docs/hw04/ai-critique.md), **283 từ**) và **AI Audit Appendix** ([ai-audit.md](docs/hw04/ai-audit.md), **60/60** tương tác); **38/38** liên kết cục bộ hợp lệ, `0` gitleaks. Raw `trace.zip` và `.hw04-private/` giữ nguyên vẹn ở phạm vi riêng tư.
+- **Còn mở.** Chưa commit `report.md`/`ai-critique.md`/`ai-audit.md`/`progress.md`, chưa xuất `docs/hw04/git-log.txt`, chưa xuất PDF cho 3 tài liệu nộp, chưa quay video demo unlisted và chưa đóng gói ZIP nộp bài.
+- **Tệp tiếp tục.** [AGENTS.md](AGENTS.md) · [Main Report](docs/hw04/report.md) · [AI Critique](docs/hw04/ai-critique.md) · [AI Audit Appendix](docs/hw04/ai-audit.md).
+- **Checkpoint tiếp theo.** Chờ người dùng phê duyệt kết quả review 3 tài liệu (`V-055`) và cho phép bước tiếp theo (xuất `git-log.txt`, xuất PDF, tạo `docs/hw04/README.md`, hoặc commit/push). Chưa export PDF, chưa commit, chưa push.
 
 ## FR-07 — Human review checkpoint ngày 2026-12-09
 

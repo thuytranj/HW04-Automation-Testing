@@ -5,6 +5,17 @@
 > **Phạm vi tài liệu**: Mô tả **yêu cầu nghiệp vụ đúng** của hệ thống EShop.
 > Sinh viên sử dụng tài liệu này làm cơ sở thiết kế test case, sau đó kiểm thử hệ thống thực để tìm ra các điểm triển khai không tuân thủ đặc tả.
 
+## HW04 — Kiểm thử tự động EShop
+
+Bài làm của MSSV `23120367` dùng Playwright Test, TypeScript và dữ liệu JSON để kiểm thử ba chức năng web: [FR-03 Quên và đặt lại mật khẩu](#fr-03-quên-mật-khẩu--đặt-lại-mật-khẩu-2-bước), [FR-07 Giỏ hàng](#fr-07-giỏ-hàng-shopping-cart) và [FR-15 Quản lý sản phẩm](#fr-15-quản-lý-sản-phẩm-product-crud).
+
+Bộ test có **45 ca UI** chạy trên **Chromium, Firefox và WebKit**. Chín lượt chạy theo chức năng và trình duyệt ghi nhận **59 pass, 75 fail do SUT và 1 skip do môi trường**. Báo cáo lỗi tổng hợp **20 lỗi riêng biệt**.
+
+- [Hồ sơ nộp, bảng tự chấm và hướng dẫn chạy](docs/hw04/README.md)
+- [Main Report](docs/hw04/report.md) · [HTML reports](docs/hw04/README.md#báo-cáo-html-theo-trình-duyệt) · [Bug report](docs/hw04/defects.md)
+- [Video demo FR-07](https://youtu.be/Rn5rOUewztM) · [Video Agent Skills](https://youtu.be/BYbJENBzuJw)
+- [Đề HW04](docs/2026.HW04.Automation%20Testing_En.pdf) · [Đặc tả API](api_specification.md) · [Hướng dẫn cài đặt EShop](setup_guide.md)
+
 ---
 
 ## 1. Tổng quan Hệ thống
