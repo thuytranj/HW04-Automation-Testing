@@ -1,3 +1,15 @@
+commit fa38ffeda02bc4806c47926cf6a6da35b1f943ba
+Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
+Date:   2026-12-13T16:21:34+07:00
+
+    docs(hw04): update submission guides and add git log
+
+M	README.md
+A	docs/hw04/README.md
+A	docs/hw04/git-log.txt
+M	docs/hw04/report.md
+M	progress.md
+
 commit 057b68927cba9aa954ff91b24b20a39a9b4be2c2
 Author: 23120367 <158675897+thuytranj@users.noreply.github.com>
 Date:   2026-12-13T11:24:16+07:00

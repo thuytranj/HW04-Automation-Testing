@@ -3,8 +3,8 @@
 ## Chuẩn bị hồ sơ nộp — 2026-12-13
 
 - Người dùng đã cung cấp [video Task 2](https://youtu.be/Rn5rOUewztM) và [video Agent Skill](https://youtu.be/BYbJENBzuJw). Hai link có trong [Main Report](docs/hw04/report.md) và [README hồ sơ](docs/hw04/README.md). Đã mở và bắt đầu phát cả hai video trên YouTube. Cả hai hiển thị `Unlisted`, thời lượng lần lượt là `6:45` và `2:24`. Chưa rà soát toàn bộ nội dung video.
-- Main Report, AI Critique và AI Audit Markdown có trong commit `057b689`. Đã cập nhật điểm tự chấm **100/100** trong [README hồ sơ](docs/hw04/README.md) và Main Report. Đã xuất [Git commit log](docs/hw04/git-log.txt) từ 31 commit tới `057b689` và ba PDF trong `artifacts/hw04/submission/`.
-- PDF AI Audit theo bản Markdown hiện có (`AI-001`–`AI-060`, còn khoảng trống của `AI-008`). Còn rà soát bản audit trước khi nộp và đóng gói `23120367_HW04_AI_Automation_100.zip`.
+- Đã chốt điểm tự chấm **100/100** trong [README hồ sơ](docs/hw04/README.md) và Main Report. Đã cập nhật [Git commit log](docs/hw04/git-log.txt) tới `fa38ffe` gồm 32 commit và đóng gói `artifacts/hw04/submission/23120367_HW04_AI_Automation_100.zip`.
+- Đã giải nén thử gói và xác minh ba cặp Markdown/PDF, README, Git log, bug report, hai skill, 9/9 HTML report và 150 liên kết đính kèm. AI Audit trong ZIP dùng bản xuất hiện có (`AI-001`–`AI-060`, còn khoảng trống của `AI-008`). Gói chưa được nộp Moodle.
 - Đã bổ sung mục HW04 vào [README gốc](README.md#hw04--kiểm-thử-tự-động-eshop) và mở rộng [README hồ sơ](docs/hw04/README.md) với phạm vi, lệnh chạy lại, 9 HTML report, tài liệu nộp và Agent Skills. Đã kiểm tra 44 liên kết nội bộ, đối chiếu số liệu theo từng report với manifest và kiểm tra `matrix:list` cùng `typecheck`.
 
 ## Handoff cho Gemini Antigravity — 2026-12-09

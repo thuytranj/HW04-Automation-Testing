@@ -73,7 +73,7 @@ npm --prefix tests/playwright run report:check -- artifacts/hw04/runs/RUN_ID
 | Main Report | [Markdown](report.md) · `report.pdf`. Phạm vi, cách thực thi, kết quả và các chỉnh sửa sau human review. |
 | AI Critique | [Markdown](ai-critique.md) · `ai-critique.pdf`. Phân tích các thiếu sót thực tế của mã AI sinh và bài học khi review. |
 | AI Audit Appendix | [Markdown](ai-audit.md) · `ai-audit.pdf`. Bản xuất hiện có đến `AI-060`; khoảng trống ở `AI-008` được ghi trong phụ lục. |
-| Lịch sử Git | [Git commit log](git-log.txt). Bản xuất đến `057b689`, có 31 commit, gồm 9 commit nghiệp vụ thay đổi test script. |
+| Lịch sử Git | [Git commit log](git-log.txt). Bản xuất đến `fa38ffe`, có 32 commit, gồm 9 commit nghiệp vụ thay đổi test script. |
 | Agent Skills | [Playwright Automation](../../.agents/skills/playwright-automation/SKILL.md) hướng dẫn thiết kế, triển khai và đối soát test. [AI Audit](../../.agents/skills/ai-audit/SKILL.md) ghi nguồn prompt, phản hồi, phê duyệt và kết quả kiểm chứng. |
 
 ## Tự chấm điểm
